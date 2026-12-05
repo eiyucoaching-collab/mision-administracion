@@ -4,6 +4,7 @@
  */
 
 import { getMadridDateKey, getYesterdayMadridDateKey } from '../storage/migration.js';
+import { getFinalSprintDayByDateKey } from '../config/final_sprint_plan.js';
 
 export const STORAGE_KEY_MISSIONS = 'opo_e1_daily_missions_v1';
 export const EXAM_DATE = new Date('2026-12-19T10:00:00+01:00');
@@ -146,7 +147,40 @@ export class DailyMissionsManager {
 
   ensureTodayMission() {
     const todayKey = this.getTodayKey();
-    if (!this.state.history[todayKey]) {
+    const sprintDay = getFinalSprintDayByDateKey(todayKey);
+    const existing = this.state.history[todayKey];
+
+    // Si existe un día concreto en el Plan Final 14 Días (05/12 -> 19/12),
+    // lo aplicamos si no hay misión hoy o si la misión genérica de hoy aún está a 0.
+    const shouldUpgradeToSprint = sprintDay && (
+      !existing ||
+      (!existing.isFinalSprintPlan && Array.isArray(existing.tareas) && existing.tareas.every(t => (t.actual || 0) === 0))
+    );
+
+    if (shouldUpgradeToSprint) {
+      this.state.history[todayKey] = {
+        date: todayKey,
+        isFinalSprintPlan: true,
+        dayNum: sprintDay.day,
+        daysLeft: sprintDay.daysLeft,
+        phase: sprintDay.phase,
+        titulo: sprintDay.title,
+        ventana: sprintDay.ventana,
+        objetivoPlaza: sprintDay.objetivoPlaza,
+        primaryAction: sprintDay.primaryAction,
+        secondaryAction: sprintDay.secondaryAction,
+        notificaciones: [
+          { hora: '09:30', msg: `🎯 ${sprintDay.title} — ${sprintDay.objetivoPlaza}` },
+          { hora: '19:30', msg: `⏳ Cierre de jornada (Faltan ${sprintDay.daysLeft} días para el 19-D): verifica tu Bóveda SRS.` }
+        ],
+        tareas: JSON.parse(JSON.stringify(sprintDay.tareas)),
+        completada: false
+      };
+      this.saveState();
+      return;
+    }
+
+    if (!existing) {
       const now = this.customDate ? new Date(this.customDate) : new Date();
       const dayOfWeek = now.getDay();
       const template = SCHEDULE_TEMPLATES[dayOfWeek] || SCHEDULE_TEMPLATES[1];
@@ -184,16 +218,21 @@ export class DailyMissionsManager {
   /**
    * Actualiza el progreso automáticamente cuando el usuario hace tests, SRS o literalidad
    */
-  recordProgress(tipo, cantidad = 1) {
+  recordProgress(tipo, cantidad = 1, filterValue = null) {
     const mission = this.getTodayMission();
     let changed = false;
 
     mission.tareas.forEach(t => {
-      if (t.tipo === tipo && t.actual < t.meta) {
-        t.actual = Math.min(t.meta, t.actual + cantidad);
-        this.state.totalXp += (cantidad * 10);
-        changed = true;
+      if (t.tipo !== tipo || t.actual >= t.meta) return;
+      if (tipo === 'tema_test' && filterValue && t.actionMode) {
+        if (t.actionMode.toLowerCase() !== String(filterValue).toLowerCase()) return;
       }
+      if (tipo === 'estudio' && filterValue && t.actionTopicId) {
+        if (Number(t.actionTopicId) !== Number(filterValue)) return;
+      }
+      t.actual = Math.min(t.meta, t.actual + cantidad);
+      this.state.totalXp += (cantidad * 10);
+      changed = true;
     });
 
     const todasCompletas = mission.tareas.every(t => t.actual >= t.meta);
@@ -252,7 +291,8 @@ export class DailyMissionsManager {
 
     window.addEventListener('opo:test-finished', (e) => {
       const { mode, questionsCount } = e.detail || {};
-      if (mode === 'simulacro' || mode === 'oficial' || mode === 'real2025') {
+      const officialModes = ['simulacro', 'oficial', 'real2025', 'inedito', 'oficial_age_2025', 'oficial_defensa_2025', 'evaluacion_final'];
+      if (officialModes.includes(mode)) {
         this.recordProgress('simulacro', 1);
       } else if (mode === 'sprint' || mode === 'sprint45') {
         this.recordProgress('sprint', questionsCount || 45);
@@ -260,11 +300,21 @@ export class DailyMissionsManager {
         this.recordProgress('trampas', questionsCount || 20);
       } else if (mode === 'srs') {
         this.recordProgress('srs', questionsCount || 10);
+      } else if (typeof mode === 'string' && (mode.startsWith('tema:') || mode.toLowerCase().startsWith('tema ') || ['comun', 'especifico', 'falladas'].includes(mode))) {
+        this.recordProgress('tema_test', 1, mode);
       }
     });
 
     window.addEventListener('opo:cloze-completed', (e) => {
       this.recordProgress('cloze', e.detail?.count || 1);
+    });
+
+    window.addEventListener('opo:cifras-finished', () => {
+      this.recordProgress('cifras', 1);
+    });
+
+    window.addEventListener('opo:study-guide-opened', (e) => {
+      this.recordProgress('estudio', 1, e.detail?.topicId || null);
     });
 
     window.addEventListener('opo:backup-synced', () => {

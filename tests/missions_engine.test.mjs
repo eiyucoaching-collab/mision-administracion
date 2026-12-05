@@ -6,6 +6,7 @@ import {
   STORAGE_KEY_MISSIONS,
   SUBSANACION_LIMIT
 } from '../src/modules/missions_engine.js';
+import { FINAL_SPRINT_14_PLAN, getFinalSprintDayByDateKey } from '../src/config/final_sprint_plan.js';
 
 // Mock simple de LocalStorage para pruebas en Node
 class MockLocalStorage {
@@ -187,5 +188,50 @@ describe('Misiones Diarias y Motor de Persistencia (MissionsEngine)', () => {
     const manager2 = new DailyMissionsManager(null, day2);
     manager2.updateStreak('2026-10-26');
     assert.equal(manager2.state.streak, 2);
+  });
+
+  it('Plan Final 14 Días (05/12 -> 19/12) cubre los 15 hitos y actualiza misiones del 05/12 y 06/12', () => {
+    assert.equal(FINAL_SPRINT_14_PLAN.length, 15, 'Debe cubrir del 5 al 19 de diciembre (15 días)');
+    assert.equal(FINAL_SPRINT_14_PLAN[0].dateKey, '2026-12-05');
+    assert.equal(FINAL_SPRINT_14_PLAN[14].dateKey, '2026-12-19');
+
+    // Simular un estado previo con misión genérica a 0 del 05/12 (como un backup importado antes del despliegue)
+    mockStorage.setItem(STORAGE_KEY_MISSIONS, JSON.stringify({
+      streak: 1,
+      lastCompletedDate: '2026-11-06',
+      totalXp: 9000,
+      notificationsEnabled: false,
+      notifiedTimestamps: {},
+      history: {
+        '2026-12-05': {
+          date: '2026-12-05',
+          titulo: 'Sábado genérico',
+          tareas: [{ id: 'sim_sat', tipo: 'simulacro', meta: 1, actual: 0, desc: 'Vieja' }],
+          completada: false
+        }
+      }
+    }));
+
+    const dec5 = new Date('2026-12-05T19:00:00+01:00');
+    const manager5 = new DailyMissionsManager(null, dec5);
+    const mission5 = manager5.getTodayMission();
+
+    assert.equal(mission5.isFinalSprintPlan, true, 'Debe actualizar la misión sin empezar del 05/12 al Plan Final');
+    assert.ok(mission5.titulo.includes('Inédito'), 'La misión del 05/12 debe enfocarse en el Simulacro Inédito');
+
+    // Probar disparo de evento en modo 'inedito'
+    window.dispatchEvent(new CustomEvent('opo:test-finished', { detail: { mode: 'inedito', questionsCount: 66 } }));
+    const simTask = mission5.tareas.find(t => t.tipo === 'simulacro');
+    assert.equal(simTask.actual, 1, 'El modo inédito debe completar la tarea de simulacro');
+
+    // Probar día 06/12 (Cirugía Tema 2) y evento 'tema:2'
+    const dec6 = new Date('2026-12-06T10:00:00+01:00');
+    const manager6 = new DailyMissionsManager(null, dec6);
+    const mission6 = manager6.getTodayMission();
+    assert.ok(mission6.titulo.includes('Tema 2'));
+
+    window.dispatchEvent(new CustomEvent('opo:test-finished', { detail: { mode: 'tema:2', questionsCount: 34 } }));
+    const t2Task = mission6.tareas.find(t => t.tipo === 'tema_test');
+    assert.equal(t2Task.actual, 1, 'El modo tema:2 debe completar la tarea de Tema 2 del día 06/12');
   });
 });

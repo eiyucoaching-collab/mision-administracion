@@ -29,6 +29,7 @@ import {
   EXAM_MODES
 } from './exam/engine.js';
 import { OFFICIAL_EXAM_CONFIG, EXAM_MODES_CONFIG } from './config/exam_config.js';
+import { FINAL_SPRINT_14_PLAN, getFinalSprintDayByDateKey } from './config/final_sprint_plan.js';
 import {
   STORAGE_KEYS,
   CURRENT_STORAGE_VERSION,
@@ -851,7 +852,7 @@ class OpoDefensaApp {
     let navTarget = tabName;
     if (tabName === 'tests') navTarget = 'simulador';
     if (tabName === 'falladas') navTarget = 'errores';
-    if (tabName === 'temario') navTarget = 'estudio';
+    if (tabName === 'temario' || tabName === 'cifras') navTarget = 'estudio';
     if (tabName === 'podcasts') navTarget = 'podcast';
 
     document.querySelectorAll('[data-tab-target]').forEach(btn => {
@@ -956,6 +957,44 @@ class OpoDefensaApp {
   }
 
   getCurrentScheduleBlock() {
+    const todayKey = getMadridDateKey();
+    const sprintDay = getFinalSprintDayByDateKey(todayKey);
+
+    if (sprintDay) {
+      // Detectar automáticamente el tema más débil con datos reales (por debajo de 75%)
+      const tStats = this.calculateTopicStats ? this.calculateTopicStats() : {};
+      let weakestTopicId = null;
+      let weakestPct = 101;
+      for (let t = 1; t <= 10; t++) {
+        const st = tStats[t];
+        if (st && st.answered >= 5) {
+          const pct = Math.round((st.correct / st.answered) * 100);
+          if (pct < weakestPct) {
+            weakestPct = pct;
+            weakestTopicId = t;
+          }
+        }
+      }
+
+      const pendingSRS = this.getPendingSRSItems ? this.getPendingSRSItems().length : 0;
+      const weakAlert = (weakestTopicId && weakestPct < 75)
+        ? ` • Alerta real: Tema ${weakestTopicId} al ${weakestPct}%`
+        : '';
+      const srsAlert = pendingSRS > 0 ? ` • ${pendingSRS} pendientes en SRS` : '';
+
+      return {
+        badge: `📅 PLAN PLAZA 19-D • FALTAN ${sprintDay.daysLeft} DÍAS`,
+        badgeClass: sprintDay.phaseBadge || 'bg-sky-500/20 text-sky-300 border-sky-500/40',
+        title: sprintDay.title,
+        description: `${sprintDay.objetivoPlaza}${weakAlert}${srsAlert}.`,
+        actionText: sprintDay.primaryAction?.label || '📅 Abrir Plan 14 Días',
+        actionCall: sprintDay.primaryAction?.call || "window.app.setTab('plan')",
+        nextAction: sprintDay.secondaryAction
+          ? `Siguiente paso hoy: ${sprintDay.secondaryAction.label}`
+          : `Ventana sugerida: ${sprintDay.ventana}`
+      };
+    }
+
     const now = new Date();
     const day = now.getDay(); // 0 Dom, 1 Lun, 2 Mar, 3 Mié, 4 Jue, 5 Vie, 6 Sáb
     const hours = now.getHours();
@@ -1145,6 +1184,11 @@ class OpoDefensaApp {
 
         <!-- BARRA DE PROGRESO DE MISIÓN -->
         <div class="space-y-2">
+          ${mission.objetivoPlaza ? `
+            <div class="p-3 rounded-2xl bg-sky-950/50 border border-sky-500/30 text-xs text-sky-200 leading-relaxed">
+              <strong class="text-sky-300 uppercase tracking-wide">🎯 Objetivo Plaza Hoy:</strong> ${mission.objetivoPlaza}
+            </div>
+          ` : ''}
           <div class="flex items-center justify-between text-xs">
             <span class="text-slate-300 font-bold">
               Progreso del objetivo (${completedTasks} de ${totalTasks} tareas)
@@ -1168,23 +1212,57 @@ class OpoDefensaApp {
           ${tareas.map(tarea => {
             const isDone = tarea.actual >= tarea.meta;
             let actionBtn = '';
-            if (tarea.tipo === 'admin') {
+            if (tarea.actionMode) {
+              const lbl = tarea.actionLabel || 'Iniciar';
               actionBtn = `
-                <a href="https://ips.redsara.es" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs rounded-xl shadow transition-all shrink-0 flex items-center gap-1">
-                  <span>Portal IPS</span>
-                  <span>&rarr;</span>
-                </a>
+                <button type="button" onclick="window.app.startNewExam('${tarea.actionMode}')" class="px-3 py-1.5 bg-sky-500 hover:bg-sky-400 text-slate-950 font-black text-xs rounded-xl shadow transition-all shrink-0">
+                  ${lbl} &rarr;
+                </button>
               `;
+            } else if (tarea.actionTopicId) {
+              const lbl = tarea.actionLabel || 'Abrir Guía';
+              actionBtn = `
+                <button type="button" onclick="window.app.openStudyTopic(${tarea.actionTopicId})" class="px-3 py-1.5 bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-300 border border-indigo-500/40 font-bold text-xs rounded-xl transition-all shrink-0">
+                  ${lbl} &rarr;
+                </button>
+              `;
+            } else if (tarea.tipo === 'admin') {
+              if (tarea.actionTab) {
+                actionBtn = `
+                  <button type="button" onclick="window.app.setTab('${tarea.actionTab}')" class="px-3 py-1.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs rounded-xl shadow transition-all shrink-0">
+                    ${tarea.actionLabel || 'Ver Plan'} &rarr;
+                  </button>
+                `;
+              } else {
+                actionBtn = `
+                  <a href="https://ips.redsara.es" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs rounded-xl shadow transition-all shrink-0 flex items-center gap-1">
+                    <span>Portal IPS</span>
+                    <span>&rarr;</span>
+                  </a>
+                `;
+              }
             } else if (tarea.tipo === 'cloze') {
               actionBtn = `
                 <button type="button" onclick="window.app.setTab('literalidad')" class="px-3 py-1.5 bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-300 border border-indigo-500/40 font-bold text-xs rounded-xl transition-all shrink-0">
-                  Entrenar &rarr;
+                  ${tarea.actionLabel || 'Entrenar'} &rarr;
+                </button>
+              `;
+            } else if (tarea.tipo === 'cifras') {
+              actionBtn = `
+                <button type="button" onclick="window.app.setTab('cifras')" class="px-3 py-1.5 bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/40 font-bold text-xs rounded-xl transition-all shrink-0">
+                  ${tarea.actionLabel || '50 Cifras'} &rarr;
+                </button>
+              `;
+            } else if (tarea.tipo === 'estudio') {
+              actionBtn = `
+                <button type="button" onclick="window.app.setTab('${tarea.actionTab || 'estudio'}')" class="px-3 py-1.5 bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-300 border border-indigo-500/40 font-bold text-xs rounded-xl transition-all shrink-0">
+                  ${tarea.actionLabel || 'Estudiar'} &rarr;
                 </button>
               `;
             } else if (tarea.tipo === 'simulacro') {
               actionBtn = `
-                <button type="button" onclick="window.app.startNewExam('oficial')" class="px-3 py-1.5 bg-sky-500 hover:bg-sky-400 text-slate-950 font-black text-xs rounded-xl shadow transition-all shrink-0">
-                  Simulacro &rarr;
+                <button type="button" onclick="window.app.startNewExam('inedito')" class="px-3 py-1.5 bg-sky-500 hover:bg-sky-400 text-slate-950 font-black text-xs rounded-xl shadow transition-all shrink-0">
+                  ${tarea.actionLabel || 'Simulacro'} &rarr;
                 </button>
               `;
             } else if (tarea.tipo === 'sprint') {
@@ -1201,8 +1279,8 @@ class OpoDefensaApp {
               `;
             } else if (tarea.tipo === 'srs') {
               actionBtn = `
-                <button type="button" onclick="window.app.setTab('errores')" class="px-3 py-1.5 bg-rose-500/20 hover:bg-rose-500/30 text-rose-300 border border-rose-500/40 font-bold text-xs rounded-xl transition-all shrink-0">
-                  Bóveda SRS &rarr;
+                <button type="button" onclick="window.app.startSRSSession(15)" class="px-3 py-1.5 bg-rose-500/20 hover:bg-rose-500/30 text-rose-300 border border-rose-500/40 font-bold text-xs rounded-xl transition-all shrink-0">
+                  ${tarea.actionLabel || 'Tanda 15 SRS'} &rarr;
                 </button>
               `;
             } else if (tarea.tipo === 'backup') {
@@ -1503,10 +1581,13 @@ class OpoDefensaApp {
             </div>
 
             <div class="pt-4 flex flex-wrap gap-3">
-              <button onclick="window.app.startNewExam('oficial')" class="px-6 py-3.5 bg-sky-500 hover:bg-sky-400 active:scale-95 text-slate-950 font-extrabold rounded-xl shadow-lg shadow-sky-500/25 transition-all flex items-center gap-2 text-sm sm:text-base">
-                <span>🎯</span> Simulacro Oficial (60 + 6 Reserva)
+              <button onclick="window.app.setTab('plan')" class="px-6 py-3.5 bg-emerald-500 hover:bg-emerald-400 active:scale-95 text-slate-950 font-black rounded-xl shadow-lg shadow-emerald-500/25 transition-all flex items-center gap-2 text-sm sm:text-base">
+                <span>📅</span> Plan Día a Día Rumbo a Plaza
               </button>
-              <button onclick="window.app.setTab('errores')" class="px-5 py-3.5 bg-rose-500/20 hover:bg-rose-500/30 text-rose-300 font-bold rounded-xl border border-rose-500/40 transition-all text-sm flex items-center gap-2">
+              <button onclick="window.app.startNewExam('inedito')" class="px-5 py-3.5 bg-sky-500 hover:bg-sky-400 active:scale-95 text-slate-950 font-extrabold rounded-xl shadow-lg shadow-sky-500/20 transition-all flex items-center gap-2 text-sm">
+                <span>🎖️</span> Simulacro Inédito (60+6)
+              </button>
+              <button onclick="window.app.startSRSSession(15)" class="px-5 py-3.5 bg-rose-500/20 hover:bg-rose-500/30 text-rose-300 font-bold rounded-xl border border-rose-500/40 transition-all text-sm flex items-center gap-2">
                 <span>🗄️</span> Bóveda SRS (${srsPendingCount} pendientes)
               </button>
               <button onclick="window.app.setTab('literalidad')" class="px-5 py-3.5 bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-300 font-bold rounded-xl border border-indigo-500/40 transition-all text-sm flex items-center gap-2">
@@ -2190,78 +2271,169 @@ class OpoDefensaApp {
     `;
   }
 
-  // CALENDARIO DE ESTUDIO TÁCTICO 14 DÍAS (REGLA 33% / 67%)
+  // CALENDARIO DE ESTUDIO TÁCTICO 14 DÍAS RUMBO A LA PLAZA (05/12 -> 19/12/2026)
   renderStudyPlanView() {
-    const planDays = [
-      { day: 1, block: "Común (33%)", title: "Tema 1: Constitución Española de 1978", tasks: "Estructura formal, Título Preliminar, valores del 1.1, principios 9.3, Título I y garantías del art. 53.", badge: "bg-indigo-500/20 text-indigo-400" },
-      { day: 2, block: "Común (33%)", title: "Tema 1 bis: Reformas Constitucionales", tasks: "Reforma 1992 (art. 13.2), Reforma 2011 (art. 135) y Reforma febrero 2024 (art. 49 personas con discapacidad). Procedimientos arts. 167 y 168.", badge: "bg-indigo-500/20 text-indigo-400" },
-      { day: 3, block: "Común (33%)", title: "Tema 2: El Gobierno y la AGE", tasks: "Ley 50/1997, moción censura (1/10 y 5 días) y cuestión confianza. Ley 40/2015: Órganos Superiores, Directivos (Subdirectores NO altos cargos), Delegados y Subdelegados.", badge: "bg-indigo-500/20 text-indigo-400" },
-      { day: 4, block: "Común (33%)", title: "Tema 3 y 4: Laboral CUAGE e Igualdad", tasks: "Contrato escrito, periodo de prueba E1 (1 mes CUAGE), despido disciplinario (art. 54 ET). LO 3/2007, LO 1/2004, discapacidad 33% y dependencia.", badge: "bg-indigo-500/20 text-indigo-400" },
-      { day: 5, block: "Específico (67%)", title: "Tema 5 (1 Esp): Control de Accesos", tasks: "Identificación obligatoria (DNI/Pasaporte/TIE), Libro de Visitas, pases visibles, límites del conserje E1 (cero fuerza) y custodia de llaves en clavero.", badge: "bg-emerald-500/20 text-emerald-400" },
-      { day: 6, block: "Específico (67%)", title: "Tema 6 (2 Esp): Paquetería y Valija", tasks: "Albaranes y salvedades por daños externos, valija oficial MINISDEF con precintos y hoja de ruta. Protocolo TEDAX ante paquetes sospechosos.", badge: "bg-emerald-500/20 text-emerald-400" },
-      { day: 7, block: "Específico (67%)", title: "Tema 7 (3 Esp): Reprografía y DIN 476", tasks: "Norma ISO 216 / DIN 476: medidas exactas A0 a A5, relación de escalas, gramaje 80 g/m² (peso folio 5 g), alimentador ADF, bypass y desatascos.", badge: "bg-emerald-500/20 text-emerald-400" },
-      { day: 8, block: "Específico (67%)", title: "Tema 8 (4 Esp): Correspondencia Correos", tasks: "Carta ordinaria, certificada (15 días naturales en oficina), Burofax probatorio (Q32 práctica), Paquete Azul (20 kg). Oficios vs Notas Interiores.", badge: "bg-emerald-500/20 text-emerald-400" },
-      { day: 9, block: "Específico (67%)", title: "Tema 9 (5 Esp): Recados Oficiales", tasks: "Recados interiores y exteriores, recibí por duplicado. Actuación ante firmas (Q53: solo firmar recibí material). Ley 9/1968 Secretos: doble sobre neutro.", badge: "bg-emerald-500/20 text-emerald-400" },
-      { day: 10, block: "Específico (67%)", title: "Tema 10 (6 Esp): Averías y PRL", tasks: "Partes de avería y avisos urgentes. RD 486/1997: techos 3 m, superficie libre 2 m², pasillos 1 m, temperaturas 17 a 27 ºC. Prohibido ascensor en incendio.", badge: "bg-emerald-500/20 text-emerald-400" },
-      { day: 11, block: "Específico (67%)", title: "Entrenamiento Específico Intensivo", tasks: "Realizar test exclusivo de 40 preguntas del Bloque Específico. Repaso de las 50 Cifras Sagradas y tablas mnemotécnicas.", badge: "bg-emerald-500/20 text-emerald-400" },
-      { day: 12, block: "Específico (67%)", title: "Caza-Trampas Funcional", tasks: "Revisión de las 10 trampas lingüísticas recurrentes de los tribunales de oposición de conserjería militar.", badge: "bg-emerald-500/20 text-emerald-400" },
-      { day: 13, block: "Consolidación", title: "Simulacro Oficial Completo (60+6)", tasks: "Realizar el simulacro de 60 ordinarias + 6 de reserva bajo cronómetro de 60 minutos con penalización de -0,33.", badge: "bg-sky-500/20 text-sky-400" },
-      { day: 14, block: "Consolidación", title: "Vaciado del Cuaderno de Fallos", tasks: "Reentrenar exclusivamente las preguntas erradas hasta lograr el 100% de acierto y consolidar el aprobado.", badge: "bg-rose-500/20 text-rose-400" }
-    ];
+    const todayKey = getMadridDateKey();
+    const planDays = FINAL_SPRINT_14_PLAN;
+    const todayPlan = getFinalSprintDayByDateKey(todayKey);
+    const topicStats = this.calculateTopicStats ? this.calculateTopicStats() : {};
+    const readiness = calculateReadinessMetrics(this.examHistory, this.allQuestions || this.questionBank, {
+      srsVault: this.srsVault,
+      failedQuestionsSet: this.failedQuestions,
+      seenQuestionIds: this.getSeenQuestionIds()
+    });
 
-    const completedCount = Object.values(this.planChecklist).filter(Boolean).length;
-    const progressPct = Math.round((completedCount / 14) * 100);
+    const completedCount = planDays.filter(p => !!this.planChecklist[p.day]).length;
+    const progressPct = Math.round((completedCount / planDays.length) * 100);
 
     return `
       <div class="space-y-6">
-        <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 space-y-4">
+        <!-- CABECERA DEL PLAN FINAL RUMBO A LA PLAZA -->
+        <div class="bg-gradient-to-br from-slate-900 via-slate-900 to-emerald-950/30 border border-emerald-500/30 rounded-3xl p-6 sm:p-8 space-y-5 shadow-xl">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div>
-              <span class="text-xs font-black uppercase px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/30">
-                Plan Guiado de Alto Rendimiento
+              <span class="text-xs font-black uppercase px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">
+                🏆 Plan Rumbo a la Plaza &bull; 05 Dic &rarr; 19 Dic 2026 (Murcia)
               </span>
-              <h2 class="text-2xl font-black text-white mt-2">
-                Plan Táctico en 14 Días (Regla 33% / 67%)
+              <h2 class="text-2xl sm:text-3xl font-black text-white mt-2">
+                Hoja de Ruta Día a Día para Asegurar Plaza
               </h2>
             </div>
-            <div class="text-right">
-              <span class="text-xs text-slate-400 font-bold">Progreso del Plan</span>
-              <div class="text-xl font-black text-emerald-400">${progressPct}% (${completedCount}/14 días)</div>
+            <div class="text-left sm:text-right">
+              <span class="text-xs text-slate-400 font-bold">Avance del Sprint Final</span>
+              <div class="text-xl font-black text-emerald-400">${progressPct}% (${completedCount}/${planDays.length} días)</div>
             </div>
           </div>
 
-          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-3xl">
-            Este itinerario distribuye exactamente **1/3 del esfuerzo para los 4 temas comunes (Días 1 a 4)** y **2/3 del esfuerzo para los 6 temas específicos (Días 5 a 12)**, asegurando que dedicas el mayor tiempo donde se concentran las 40 preguntas determinantes del examen.
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-3xl">
+            Itinerario personalizado sobre tus resultados reales: ataca <strong>Tema 2 (punto crítico)</strong>, cierra <strong>T1 / T3 / T8</strong>, liquida la <strong>Bóveda SRS en tandas de 15</strong> sin vaciados precipitados y frena el ritmo a <strong>42–45 s/preg</strong> para elevar tus respuestas seguras [🟢] por encima del 90%.
           </p>
+
+          <!-- BARRA DE ESTADO REAL (CORTE VS PLAZA) -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+            <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-3">
+              <div class="text-slate-400 font-bold">Mediana Simulacros</div>
+              <div class="text-lg font-black ${readiness.medianScore !== null && readiness.medianScore >= 42 ? 'text-emerald-400' : 'text-amber-400'}">
+                ${readiness.medianScore !== null ? `${readiness.medianScore} / 60` : '—'}
+              </div>
+            </div>
+            <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-3">
+              <div class="text-slate-400 font-bold">Racha &ge; 42 Netos</div>
+              <div class="text-lg font-black text-sky-400">${readiness.consecutiveAbove42} de 3</div>
+            </div>
+            <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-3">
+              <div class="text-slate-400 font-bold">Calibración [🟢 Segura]</div>
+              <div class="text-lg font-black ${readiness.calibration.segura.accuracyPct >= 85 ? 'text-emerald-400' : 'text-amber-400'}">
+                ${readiness.calibration.segura.accuracyPct !== null ? `${readiness.calibration.segura.accuracyPct}%` : '—'} <span class="text-[10px] font-normal text-slate-400">(meta &ge;85%)</span>
+              </div>
+            </div>
+            <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-3">
+              <div class="text-slate-400 font-bold">Inéditas Restantes</div>
+              <div class="text-lg font-black text-emerald-400">${readiness.bankCoverage.unseenCount} <span class="text-[10px] font-normal text-slate-400">de ${readiness.bankCoverage.totalBank}</span></div>
+            </div>
+          </div>
 
           <div class="w-full bg-slate-950 rounded-full h-3 border border-slate-800 overflow-hidden">
             <div class="bg-emerald-500 h-full rounded-full transition-all duration-300" style="width: ${progressPct}%"></div>
           </div>
         </div>
 
-        <!-- LISTA DE LOS 14 DÍAS CON CHECKBOX INTERACTIVO -->
+        ${todayPlan ? `
+          <!-- TARJETA DESTACADA DE HOY -->
+          <div class="bg-gradient-to-r from-sky-950/80 via-slate-900 to-emerald-950/50 border-2 border-sky-400/60 rounded-3xl p-5 sm:p-6 shadow-xl flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="space-y-1.5">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-black uppercase bg-sky-500 text-slate-950">
+                  ⚡ TOCA HOY (${todayPlan.dateLabel})
+                </span>
+                <span class="text-xs font-mono text-sky-300 font-bold">
+                  Faltan ${todayPlan.daysLeft} días para el 19-D
+                </span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-black text-white">${todayPlan.title}</h3>
+              <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">${todayPlan.objetivoPlaza}</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 shrink-0">
+              ${todayPlan.primaryAction ? `
+                <button onclick="${todayPlan.primaryAction.call}" class="px-4 py-2.5 bg-sky-500 hover:bg-sky-400 text-slate-950 font-black text-xs rounded-xl shadow transition-all">
+                  ${todayPlan.primaryAction.label} &rarr;
+                </button>
+              ` : ''}
+              ${todayPlan.secondaryAction ? `
+                <button onclick="${todayPlan.secondaryAction.call}" class="px-4 py-2.5 bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs rounded-xl border border-slate-700 transition-all">
+                  ${todayPlan.secondaryAction.label}
+                </button>
+              ` : ''}
+            </div>
+          </div>
+        ` : ''}
+
+        <!-- LISTA CRONOLÓGICA DE LOS 15 HITOS (05/12 -> 19/12) -->
         <div class="space-y-3">
           ${planDays.map(p => {
             const isDone = !!this.planChecklist[p.day];
+            const isToday = p.dateKey === todayKey;
+            const isPast = p.dateKey < todayKey;
+            const focusChips = (p.focusTopics || []).map(tid => {
+              const st = topicStats[tid];
+              const pct = st && st.answered > 0 ? Math.round((st.correct / st.answered) * 100) : null;
+              const chipColor = pct === null ? 'bg-slate-800 text-slate-400' : pct >= 80 ? 'bg-emerald-500/20 text-emerald-300' : pct >= 65 ? 'bg-amber-500/20 text-amber-300' : 'bg-rose-500/20 text-rose-300';
+              return `<span class="px-1.5 py-0.5 rounded text-[10px] font-mono font-bold ${chipColor}">T${tid}${pct !== null ? ` (${pct}%)` : ''}</span>`;
+            }).join(' ');
+
             return `
-              <div onclick="window.app.togglePlanDay(${p.day})" class="cursor-pointer bg-slate-900 border ${isDone ? 'border-emerald-500/40 bg-emerald-950/10' : 'border-slate-800'} hover:border-slate-700 rounded-2xl p-5 transition-all flex items-start gap-4">
+              <div onclick="window.app.togglePlanDay(${p.day})" class="cursor-pointer bg-slate-900 border ${
+                isToday ? 'border-2 border-sky-400 shadow-lg shadow-sky-500/10' :
+                isDone ? 'border-emerald-500/40 bg-emerald-950/10' :
+                'border-slate-800'
+              } hover:border-slate-700 rounded-2xl p-5 transition-all flex items-start gap-4">
                 <div class="w-6 h-6 shrink-0 mt-0.5 rounded-lg border flex items-center justify-center font-black text-xs transition-colors ${isDone ? 'bg-emerald-500 border-emerald-400 text-slate-950' : 'bg-slate-950 border-slate-700 text-transparent'}">
                   ✓
                 </div>
-                <div class="flex-1 space-y-1">
+                <div class="flex-1 space-y-2">
                   <div class="flex flex-wrap items-center gap-2">
-                    <span class="text-xs font-black text-white">DÍA ${p.day}</span>
-                    <span class="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded ${p.badge}">
-                      ${p.block}
+                    <span class="text-xs font-black px-2 py-0.5 rounded bg-slate-950 text-white border border-slate-700 font-mono">
+                      ${p.dateLabel}
                     </span>
-                    ${isDone ? '<span class="text-[10px] font-bold text-emerald-400 uppercase ml-auto">Completado</span>' : ''}
+                    <span class="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded ${p.phaseBadge}">
+                      ${p.phase}
+                    </span>
+                    ${isToday ? '<span class="text-[10px] font-black uppercase px-2 py-0.5 rounded bg-sky-500 text-slate-950">HOY</span>' : ''}
+                    ${!isToday && isPast && !isDone ? '<span class="text-[10px] font-bold text-amber-400 uppercase">Pendiente</span>' : ''}
+                    ${isDone ? '<span class="text-[10px] font-bold text-emerald-400 uppercase ml-auto">Completado ✓</span>' : ''}
                   </div>
+
                   <h4 class="text-sm sm:text-base font-bold text-white ${isDone ? 'line-through text-slate-400' : ''}">
                     ${p.title}
                   </h4>
-                  <p class="text-xs text-slate-400 leading-relaxed">
-                    ${p.tasks}
+
+                  <p class="text-xs text-slate-300 leading-relaxed">
+                    ${p.objetivoPlaza}
                   </p>
+
+                  ${p.tareas && p.tareas.length > 0 ? `
+                    <ul class="space-y-1 text-xs text-slate-400 pt-1">
+                      ${p.tareas.map(t => `<li>• ${t.desc}</li>`).join('')}
+                    </ul>
+                  ` : ''}
+
+                  <div class="pt-2 flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex flex-wrap items-center gap-1.5">
+                      ${focusChips}
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2" onclick="event.stopPropagation()">
+                      ${p.primaryAction ? `
+                        <button type="button" onclick="${p.primaryAction.call}" class="px-3 py-1.5 bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 border border-sky-500/40 font-bold text-[11px] rounded-lg transition-all">
+                          ${p.primaryAction.label} &rarr;
+                        </button>
+                      ` : ''}
+                      ${p.secondaryAction ? `
+                        <button type="button" onclick="${p.secondaryAction.call}" class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-bold text-[11px] rounded-lg transition-all">
+                          ${p.secondaryAction.label}
+                        </button>
+                      ` : ''}
+                    </div>
+                  </div>
                 </div>
               </div>
             `;
@@ -2493,6 +2665,10 @@ class OpoDefensaApp {
       try {
         localStorage.setItem(STORAGE_KEYS.CIFRAS_DRILL, JSON.stringify(this.cifrasBestScore));
       } catch (e) {}
+    }
+
+    if (typeof window !== 'undefined' && typeof CustomEvent !== 'undefined') {
+      window.dispatchEvent(new CustomEvent('opo:cifras-finished', { detail: this.cifrasDrillState.score }));
     }
 
     this.setTab('estudio');
@@ -2740,6 +2916,15 @@ class OpoDefensaApp {
 
   selectTopic(topicId) {
     this.selectedTopicId = topicId;
+    this.setTab('estudio');
+  }
+
+  openStudyTopic(topicId) {
+    this.selectedTopicId = Number(topicId) || 1;
+    this.studySubTab = 'temas';
+    if (typeof window !== 'undefined' && typeof CustomEvent !== 'undefined') {
+      window.dispatchEvent(new CustomEvent('opo:study-guide-opened', { detail: { topicId: this.selectedTopicId } }));
+    }
     this.setTab('estudio');
   }
 
@@ -3083,7 +3268,7 @@ class OpoDefensaApp {
     `;
   }
 
-  startNewExam(mode) {
+  startNewExam(mode, examOptions = {}) {
     if (mode === 'evaluacion_final') {
       const confirmFinal = typeof window !== 'undefined' && typeof window.confirm === 'function'
         ? window.confirm('⚠️ ADVERTENCIA DE EVALUACIÓN FINAL 19-D:\n\nEste simulacro está reservado como prueba oficial de diagnóstico final antes del 19-D para medir si tienes plaza asegurada (>= 42 netos).\n\n¿Deseas iniciarlo ahora?')
@@ -3093,15 +3278,20 @@ class OpoDefensaApp {
 
     const isExcluding = this.excludeUnverified !== false;
     const pendingSRS = this.getPendingSRSItems ? this.getPendingSRSItems() : [];
-    const srsSet = new Set(
-      pendingSRS.length > 0
-        ? pendingSRS.map(it => Number(it.qId))
-        : Object.values(this.srsVault || {}).filter(it => !it.graduated).map(it => Number(it.qId))
-    );
+    const sortedPending = [...pendingSRS].sort((a, b) => (a.box || 1) - (b.box || 1));
+    const srsSource = sortedPending.length > 0
+      ? sortedPending
+      : Object.values(this.srsVault || {}).filter(it => !it.graduated).sort((a, b) => (a.box || 1) - (b.box || 1));
+
+    const limitedSrs = (examOptions.srsLimit && srsSource.length > examOptions.srsLimit)
+      ? srsSource.slice(0, examOptions.srsLimit)
+      : srsSource;
+    const srsSet = new Set(limitedSrs.map(it => Number(it.qId)));
 
     const session = initExamSessionState(this.allQuestions || this.questionBank, mode, {
       failedQuestionsSet: this.failedQuestions,
       srsQuestionIds: srsSet,
+      srsLimit: examOptions.srsLimit || null,
       seenQuestionIds: this.getSeenQuestionIds(),
       allowUnverified: !isExcluding
     });
@@ -3632,10 +3822,15 @@ class OpoDefensaApp {
   }
 
   confirmFinishExam() {
-    const unanswered = this.examState.questions.length - Object.keys(this.examState.userAnswers).length;
-    const msg = unanswered > 0
+    const total = this.examState.questions.length;
+    const unanswered = total - Object.keys(this.examState.userAnswers).length;
+    let msg = unanswered > 0
       ? `Tienes ${unanswered} preguntas en blanco. ¿Deseas finalizar y calificar ahora?`
       : '¿Deseas finalizar y calificar el simulacro ahora?';
+
+    if (this.examState.mode === 'srs' && unanswered > Math.floor(total / 2)) {
+      msg = `⚠️ AVISO BÓVEDA SRS: Tienes ${unanswered} de ${total} tarjetas sin responder.\n\nSi finalizas dejándolas en blanco, volverán automáticamente a la Caja 1 (repaso diario) y perderán su progreso de graduación.\n\n¿Seguro que quieres finalizar ahora?`;
+    }
 
     if (confirm(msg)) {
       this.finishExam(false);
@@ -3840,6 +4035,20 @@ class OpoDefensaApp {
                   <div><strong>Dictamen Táctico:</strong> ${res.tacticalAdvice}</div>
                 </div>
               ` : ''}
+
+              ${(() => {
+                const secPerQ = res.totalGraded > 0 ? Math.round((res.timeSpentSecs || 0) / res.totalGraded) : 0;
+                const seguraWrong = res.confidenceBreakdown?.segura?.wrong || 0;
+                if (res.mode !== 'srs' && res.totalGraded >= 20 && secPerQ > 0 && secPerQ < 38 && seguraWrong >= 3) {
+                  return `
+                    <div class="p-3 bg-rose-500/15 border border-rose-500/40 rounded-xl text-xs text-rose-200 flex items-start gap-2">
+                      <span class="text-base shrink-0">⏱️</span>
+                      <div><strong>Alerta de Precipitación (${secPerQ} s/preg):</strong> Has terminado demasiado rápido y cometido <strong>${seguraWrong} fallos marcados como [🟢 Segura]</strong>. En el examen oficial dispones de 54 s/preg: frena a 42–45 s/preg y relee negaciones ("NO / INCORRECTA").</div>
+                    </div>
+                  `;
+                }
+                return '';
+              })()}
             </div>
           ` : ''}
 
@@ -4048,7 +4257,7 @@ class OpoDefensaApp {
     });
   }
 
-  startSRSSession() {
+  startSRSSession(limit = null) {
     const pending = this.getPendingSRSItems();
     if (pending.length === 0) {
       const ungraduated = Object.values(this.srsVault || {}).filter(item => !item.graduated);
@@ -4057,7 +4266,7 @@ class OpoDefensaApp {
         return;
       }
     }
-    this.startNewExam('srs');
+    this.startNewExam('srs', limit ? { srsLimit: Number(limit) } : {});
   }
 
   removeSRSItem(qId) {
@@ -4174,9 +4383,16 @@ class OpoDefensaApp {
               ${pendingItems.length > 0 ? 'Repásalas ahora para afianzar el intervalo antes de que se desvanezca en la curva de retención.' : 'Puedes entrenar la Caja 1 o hacer una sesión de mantenimiento preventivo.'}
             </p>
           </div>
-          <button onclick="window.app.startSRSSession()" class="px-5 py-2.5 rounded-xl bg-rose-500 hover:bg-rose-400 text-slate-950 font-extrabold text-xs sm:text-sm shadow transition-all active:scale-95 shrink-0">
-            🚀 Iniciar Sesión de Limpieza SRS
-          </button>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <button onclick="window.app.startSRSSession(15)" class="px-5 py-2.5 rounded-xl bg-rose-500 hover:bg-rose-400 text-slate-950 font-extrabold text-xs sm:text-sm shadow transition-all active:scale-95">
+              🚀 Tanda Táctica (15 • Prioridad Caja 1)
+            </button>
+            ${pendingItems.length > 15 ? `
+              <button onclick="window.app.startSRSSession()" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-bold text-xs transition-all">
+                Todas (${pendingItems.length})
+              </button>
+            ` : ''}
+          </div>
         </div>
 
         <!-- FILTROS DE VISTA -->

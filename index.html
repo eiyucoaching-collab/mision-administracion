@@ -48,6 +48,9 @@
       <button data-tab-target="dashboard" onclick="window.app.setTab('dashboard')" class="px-3 py-2 rounded-xl text-slate-400 hover:text-white transition-all flex items-center gap-1.5">
         <span>🏛️</span> Inicio
       </button>
+      <button data-tab-target="plan" onclick="window.app.setTab('plan')" class="px-3 py-2 rounded-xl text-emerald-300 hover:text-white transition-all flex items-center gap-1.5">
+        <span>📅</span> Plan 14D
+      </button>
       <button data-tab-target="simulador" onclick="window.app.setTab('simulador')" class="px-3 py-2 rounded-xl text-slate-400 hover:text-white transition-all flex items-center gap-1.5">
         <span>🎯</span> Test &bull; EV
       </button>
@@ -84,8 +87,8 @@
         <span>🖨️</span>
         <span class="hidden sm:inline">Modo Imprimir / PDF</span>
       </button>
-      <button onclick="window.app.startNewExam('oficial')" class="hidden sm:flex px-4 py-2 bg-sky-500 hover:bg-sky-400 active:scale-95 text-slate-950 font-extrabold text-xs rounded-xl shadow-md transition-all items-center gap-1.5">
-        <span>⚡</span> Simulacro
+      <button onclick="window.app.startNewExam('inedito')" class="hidden sm:flex px-4 py-2 bg-sky-500 hover:bg-sky-400 active:scale-95 text-slate-950 font-extrabold text-xs rounded-xl shadow-md transition-all items-center gap-1.5">
+        <span>⚡</span> Inédito
       </button>
     </div>
   </header>
@@ -119,6 +122,10 @@
     <button data-tab-target="dashboard" onclick="window.app.setTab('dashboard')" class="flex flex-col items-center gap-0.5 text-[10px] font-bold text-slate-400 hover:text-white px-1.5 py-1 rounded-xl transition-all shrink-0">
       <span class="text-base leading-none">🏛️</span>
       <span>Inicio</span>
+    </button>
+    <button data-tab-target="plan" onclick="window.app.setTab('plan')" class="flex flex-col items-center gap-0.5 text-[10px] font-bold text-emerald-300 hover:text-white px-1.5 py-1 rounded-xl transition-all shrink-0">
+      <span class="text-base leading-none">📅</span>
+      <span>Plan 14D</span>
     </button>
     <button data-tab-target="simulador" onclick="window.app.setTab('simulador')" class="flex flex-col items-center gap-0.5 text-[10px] font-bold text-slate-400 hover:text-white px-1.5 py-1 rounded-xl transition-all relative shrink-0">
       <span class="text-base leading-none">🎯</span>

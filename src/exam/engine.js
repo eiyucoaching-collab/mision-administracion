@@ -228,7 +228,10 @@ export function createExamPool(questionBank, mode, options = {}) {
       };
     }
     const srsPool = validBank.filter(q => targetSet.has(Number(q.id)));
-    selectedQuestions = shuffleArray(srsPool, rng);
+    const shuffledSrs = shuffleArray(srsPool, rng);
+    selectedQuestions = (typeof options.srsLimit === 'number' && options.srsLimit > 0)
+      ? shuffledSrs.slice(0, options.srsLimit)
+      : shuffledSrs;
   } else if (mode === 'real2025') {
     // Simulacro priorizando preguntas identificadas de convocatoria (60 ordinarias + 6 reservas)
     const realComun = shuffleArray(validBank.filter(q => q.block === 'comun' && (q.sourceType === 'real_exam' || q.isRealExam2025)), rng);
@@ -434,6 +437,8 @@ export function calculateExamScore(sessionState) {
   // Calcular rendimiento neto empírico por nivel de confianza
   ['segura', 'duda', 'riesgo'].forEach(cat => {
     const b = confidenceBreakdown[cat];
+    const answered = b.correct + b.wrong;
+    b.pct = answered > 0 ? Math.round((b.correct / answered) * 100) : null;
     b.net = +(b.correct - (b.wrong * effectivePenalty)).toFixed(2);
     b.empiricalYield = b.net;
   });
