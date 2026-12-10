@@ -15,6 +15,7 @@ export const EXAM_MODES = {
   EVALUACION_FINAL: 'evaluacion_final',  // Examen de Evaluación Final (Diagnóstico de corte 19-D)
   SPRINT_45: 'sprint45',                 // 45 preguntas (15 común + 30 específica) en 45 min
   TRAMPAS: 'trampas',                    // 20 preguntas trampa en 20 min
+  SPRINT_FUGAS: 'fugas',                 // Ataque Quirúrgico Ponderado (T2·T8·T1·T3)
   SRS: 'srs',                            // Repaso de Bóveda Leitner SRS
   COMUN: 'comun',                        // 20 preguntas bloque común
   ESPECIFICO: 'especifico',              // 40 preguntas bloque específico
@@ -66,6 +67,105 @@ export function shuffleQuestionOptions(question, rng = Math.random) {
   };
 }
 
+export const FUGAS_TOPIC_WEIGHTS = {
+  2: 0.35, // Ley 40/2015 y Gobierno (Mayor fuga)
+  8: 0.30, // Correspondencia, Notificaciones y Correos
+  3: 0.20, // IV CUAGE vs TREBEP
+  1: 0.15  // Constitución Española 1978
+};
+
+/**
+ * Calcula cuotas enteras por tema usando el método de resto mayor (Hamilton)
+ * respetando exactamente el total solicitado y desempate por peso mayor.
+ */
+export function computeWeightedTopicTargets(totalCount, weights = FUGAS_TOPIC_WEIGHTS) {
+  const safeTotal = Math.max(1, Math.round(totalCount));
+  const entries = Object.entries(weights).map(([topicId, weight]) => {
+    const exact = safeTotal * weight;
+    const floor = Math.floor(exact);
+    return {
+      topicId: Number(topicId),
+      weight,
+      floor,
+      remainder: +(exact - floor).toFixed(8)
+    };
+  });
+
+  const targets = {};
+  let assigned = 0;
+  entries.forEach(e => {
+    targets[e.topicId] = e.floor;
+    assigned += e.floor;
+  });
+
+  const remaining = safeTotal - assigned;
+  if (remaining > 0) {
+    const sorted = [...entries].sort((a, b) => {
+      if (Math.abs(b.remainder - a.remainder) > 1e-6) return b.remainder - a.remainder;
+      return b.weight - a.weight;
+    });
+    for (let i = 0; i < remaining; i++) {
+      const targetEntry = sorted[i % sorted.length];
+      targets[targetEntry.topicId] += 1;
+    }
+  }
+
+  return targets;
+}
+
+/**
+ * Construye el conjunto de IDs prioritarios (falladas históricas + Bóveda SRS no graduadas).
+ */
+export function buildPriorityQuestionSet(failedQuestionsSet = new Set(), srsVault = {}) {
+  const prioritySet = new Set();
+  if (failedQuestionsSet) {
+    Array.from(failedQuestionsSet).forEach(id => {
+      const num = Number(id);
+      if (Number.isFinite(num)) prioritySet.add(num);
+    });
+  }
+  if (srsVault && typeof srsVault === 'object') {
+    Object.entries(srsVault).forEach(([id, entry]) => {
+      if (entry && !entry.graduated && entry.box !== 'graduated') {
+        const num = Number(id);
+        if (Number.isFinite(num)) prioritySet.add(num);
+      }
+    });
+  }
+  return prioritySet;
+}
+
+/**
+ * Muestreo ponderado sin reemplazo que asigna peso extra (por defecto x3)
+ * a las preguntas registradas como falladas o pendientes en Bóveda SRS.
+ */
+export function weightedSampleWithoutReplacement(pool, count, priorityIdsSet = new Set(), rng = Math.random, priorityWeight = 3) {
+  if (!Array.isArray(pool) || pool.length === 0 || count <= 0) return [];
+  const targetCount = Math.min(count, pool.length);
+  const candidates = pool.map(q => ({
+    q,
+    weight: priorityIdsSet && priorityIdsSet.has(Number(q.id)) ? Math.max(1, priorityWeight) : 1
+  }));
+
+  const selected = [];
+  for (let i = 0; i < targetCount; i++) {
+    const totalWeight = candidates.reduce((acc, item) => acc + item.weight, 0);
+    if (totalWeight <= 0) break;
+    let roll = rng() * totalWeight;
+    let chosenIdx = candidates.length - 1;
+    for (let j = 0; j < candidates.length; j++) {
+      roll -= candidates[j].weight;
+      if (roll <= 0) {
+        chosenIdx = j;
+        break;
+      }
+    }
+    selected.push(candidates[chosenIdx].q);
+    candidates.splice(chosenIdx, 1);
+  }
+  return selected;
+}
+
 /**
  * Determina el límite de tiempo en segundos según el modo y número de preguntas
  */
@@ -73,6 +173,11 @@ export function getTimeLimitForMode(mode, questionCount = 60) {
   if (isOfficialMode(mode)) return 3600; // 60 minutos oficiales Anexo V
   if (mode === 'sprint45') return 2700; // 45 preguntas = 45 minutos
   if (mode === 'trampas') return 1200;  // 20 preguntas trampa = 20 minutos
+  if (typeof mode === 'string' && mode.startsWith('fugas')) {
+    const parsed = mode.includes(':') ? parseInt(mode.split(':')[1], 10) : questionCount;
+    const effectiveCount = Number.isFinite(parsed) && parsed > 0 ? parsed : 20;
+    return Math.max(600, effectiveCount * 60);
+  }
   if (mode === 'comun') return 1200;   // 20 preguntas = 20 minutos
   if (mode === 'especifico') return 2400; // 40 preguntas = 40 minutos
   if (mode === 'srs') return Math.max(600, questionCount * 60);
@@ -109,7 +214,16 @@ export function normalizeQuestion(q) {
  * Crea el pool de preguntas para una sesión de examen con opciones barajadas
  */
 export function createExamPool(questionBank, mode, options = {}) {
-  const { failedQuestionsSet = new Set(), srsQuestionIds = new Set(), allowUnverified = false, rng = Math.random } = options;
+  const {
+    failedQuestionsSet = new Set(),
+    srsQuestionIds = new Set(),
+    srsVault = {},
+    allowUnverified = false,
+    rng = Math.random,
+    questionCount
+  } = options;
+
+  const priorityIdsSet = buildPriorityQuestionSet(failedQuestionsSet, srsVault);
 
   // Normalizar esquema de todas las preguntas
   const normalizedBank = (questionBank || []).map(normalizeQuestion);
@@ -146,20 +260,30 @@ export function createExamPool(questionBank, mode, options = {}) {
     let comunRes = unseenComun.slice(20, 22);
     let espRes = unseenEsp.slice(40, 44);
 
-    // Si faltan inéditas en común para completar 22, rellenar con las vistas del banco común
+    // Si faltan inéditas en común para completar 22, rellenar priorizando falladas/trampas (peso x3)
     if (comunOrd.length + comunRes.length < 22) {
       const remainingNeeded = 22 - (comunOrd.length + comunRes.length);
-      const seenComun = shuffleArray(validBank.filter(q => q.block === 'comun' && seenSet.has(Number(q.id))), rng);
-      const combinedComun = [...comunOrd, ...comunRes, ...seenComun.slice(0, remainingNeeded)];
+      const seenComunPool = validBank.filter(q => q.block === 'comun' && seenSet.has(Number(q.id)));
+      const boostIds = new Set([
+        ...priorityIdsSet,
+        ...seenComunPool.filter(q => q.isTrap).map(q => Number(q.id))
+      ]);
+      const seenComun = weightedSampleWithoutReplacement(seenComunPool, remainingNeeded, boostIds, rng, 3);
+      const combinedComun = [...comunOrd, ...comunRes, ...seenComun];
       comunOrd = combinedComun.slice(0, 20);
       comunRes = combinedComun.slice(20, 22);
     }
 
-    // Si faltan inéditas en específico para completar 44, rellenar con las vistas del banco específico
+    // Si faltan inéditas en específico para completar 44, rellenar priorizando falladas/trampas (peso x3)
     if (espOrd.length + espRes.length < 44) {
       const remainingNeeded = 44 - (espOrd.length + espRes.length);
-      const seenEsp = shuffleArray(validBank.filter(q => q.block === 'especifico' && seenSet.has(Number(q.id))), rng);
-      const combinedEsp = [...espOrd, ...espRes, ...seenEsp.slice(0, remainingNeeded)];
+      const seenEspPool = validBank.filter(q => q.block === 'especifico' && seenSet.has(Number(q.id)));
+      const boostIds = new Set([
+        ...priorityIdsSet,
+        ...seenEspPool.filter(q => q.isTrap).map(q => Number(q.id))
+      ]);
+      const seenEsp = weightedSampleWithoutReplacement(seenEspPool, remainingNeeded, boostIds, rng, 3);
+      const combinedEsp = [...espOrd, ...espRes, ...seenEsp];
       espOrd = combinedEsp.slice(0, 40);
       espRes = combinedEsp.slice(40, 44);
     }
@@ -263,10 +387,74 @@ export function createExamPool(questionBank, mode, options = {}) {
     }
     const failedPool = validBank.filter(q => failedQuestionsSet.has(q.id));
     selectedQuestions = shuffleArray(failedPool, rng);
+  } else if (mode === 'fugas' || (typeof mode === 'string' && mode.startsWith('fugas:'))) {
+    // Ataque Quirúrgico a Fugas Críticas: 35% T2, 30% T8, 20% T3, 15% T1 (20 o 30 preg)
+    // Con prioridad x3 para preguntas falladas en Bóveda / historial
+    const parsedCount = mode.includes(':') ? parseInt(mode.split(':')[1], 10) : (questionCount || 20);
+    const totalTarget = Number.isFinite(parsedCount) && parsedCount > 0 ? parsedCount : 20;
+    const targets = computeWeightedTopicTargets(totalTarget, FUGAS_TOPIC_WEIGHTS);
+
+    const chosenIds = new Set();
+    const picked = [];
+    Object.entries(targets).forEach(([tIdStr, quota]) => {
+      const tId = Number(tIdStr);
+      const topicPool = validBank.filter(q => q.topicId === tId && !chosenIds.has(Number(q.id)));
+      const sampled = weightedSampleWithoutReplacement(topicPool, quota, priorityIdsSet, rng, 3);
+      sampled.forEach(q => {
+        chosenIds.add(Number(q.id));
+        picked.push(q);
+      });
+    });
+
+    if (picked.length < totalTarget) {
+      const fugasTopics = new Set([2, 8, 3, 1]);
+      const remainderPool = validBank.filter(q => fugasTopics.has(q.topicId) && !chosenIds.has(Number(q.id)));
+      const extra = weightedSampleWithoutReplacement(remainderPool, totalTarget - picked.length, priorityIdsSet, rng, 3);
+      picked.push(...extra);
+    }
+    selectedQuestions = shuffleArray(picked, rng);
+  } else if (typeof mode === 'string' && mode.startsWith('temas:')) {
+    // Modo combinado multi-tema con límite opcional: "temas:2,8:40", "temas:1,4:30"
+    const match = mode.match(/^temas:([\d,]+)(?::(\d+))?$/i);
+    if (match) {
+      const topicIds = Array.from(new Set(
+        match[1].split(',').map(s => parseInt(s.trim(), 10)).filter(n => !isNaN(n))
+      ));
+      const limit = match[2] ? parseInt(match[2], 10) : null;
+      if (topicIds.length === 0) {
+        return { questions: [], error: 'No se especificaron temas válidos.' };
+      }
+      if (limit && limit > 0) {
+        const perTopicWeight = 1 / topicIds.length;
+        const weights = {};
+        topicIds.forEach(id => { weights[id] = perTopicWeight; });
+        const targets = computeWeightedTopicTargets(limit, weights);
+        const picked = [];
+        const chosenIds = new Set();
+        topicIds.forEach(tId => {
+          const topicPool = validBank.filter(q => q.topicId === tId && !chosenIds.has(Number(q.id)));
+          const sampled = weightedSampleWithoutReplacement(topicPool, targets[tId] || 0, priorityIdsSet, rng, 3);
+          sampled.forEach(q => {
+            chosenIds.add(Number(q.id));
+            picked.push(q);
+          });
+        });
+        if (picked.length < limit) {
+          const fallbackPool = validBank.filter(q => topicIds.includes(q.topicId) && !chosenIds.has(Number(q.id)));
+          picked.push(...weightedSampleWithoutReplacement(fallbackPool, limit - picked.length, priorityIdsSet, rng, 3));
+        }
+        selectedQuestions = shuffleArray(picked, rng);
+      } else {
+        const combinedPool = validBank.filter(q => topicIds.includes(q.topicId));
+        selectedQuestions = shuffleArray(combinedPool, rng);
+      }
+    }
   } else if (typeof mode === 'string' && (mode.startsWith('tema:') || mode.toLowerCase().startsWith('tema '))) {
-    // Modo por tema específico: "tema:1", "tema:5", "Tema 3"
-    const topicIdStr = mode.replace(/^tema:?/i, '').trim();
-    const topicId = parseInt(topicIdStr, 10);
+    // Modo por tema específico con límite opcional: "tema:1", "tema:2:30", "Tema 3"
+    const cleanMode = mode.replace(/^tema:?/i, '').trim();
+    const parts = cleanMode.split(':');
+    const topicId = parseInt(parts[0], 10);
+    const limit = parts[1] ? parseInt(parts[1], 10) : null;
     const topicPool = validBank.filter(q => q.topicId === topicId);
     if (topicPool.length === 0) {
       return {
@@ -274,7 +462,9 @@ export function createExamPool(questionBank, mode, options = {}) {
         error: `No hay preguntas disponibles para el Tema ${topicId}.`
       };
     }
-    selectedQuestions = shuffleArray(topicPool, rng);
+    selectedQuestions = (limit && limit > 0)
+      ? weightedSampleWithoutReplacement(topicPool, limit, priorityIdsSet, rng, 3)
+      : shuffleArray(topicPool, rng);
   } else {
     // Fallback genérico barajado
     selectedQuestions = shuffleArray(validBank, rng).slice(0, 20);
@@ -309,10 +499,12 @@ export function calculateExamScore(sessionState) {
     questions,
     userAnswers = {},
     confidenceLevels = {},
+    flagged = [],
     penaltyRate = (1 / 3),
     timeRemaining = 0,
     initialTime = 3600
   } = sessionState;
+  const flaggedSet = new Set(Array.from(flagged || []).map(Number));
 
   let questionsToGrade = [];
 
@@ -402,7 +594,8 @@ export function calculateExamScore(sessionState) {
     const userAns = userAnswers[q.id];
     const isBlank = userAns === undefined || userAns === null;
     const isCorrect = !isBlank && userAns === q.correct;
-    const conf = confidenceLevels[q.id] || (isBlank ? 'riesgo' : 'segura');
+    const explicitConf = confidenceLevels[q.id];
+    const conf = explicitConf || (isBlank ? 'riesgo' : 'segura');
     const bucket = confidenceBreakdown[conf] || confidenceBreakdown.segura;
 
     bucket.count++;
@@ -422,6 +615,8 @@ export function calculateExamScore(sessionState) {
       newlyFailedIds.push(q.id);
     }
 
+    const isDudaMarked = flaggedSet.has(Number(q.id)) || explicitConf === 'riesgo' || explicitConf === 'duda';
+
     reviewList.push({
       id: q.id,
       num: item.num,
@@ -430,9 +625,33 @@ export function calculateExamScore(sessionState) {
       isCorrect: isCorrect,
       isBlank: isBlank,
       confidence: conf,
+      isDudaMarked,
       isAnnulled: item.isAnnulled
     });
   });
+
+  // Disciplina de Blanco (-0,33): análisis de dudas (<50%) contestadas y falladas
+  const dudaDiscipline = reviewList.reduce((acc, item) => {
+    if (!item.isDudaMarked) return acc;
+    acc.markedCount++;
+    if (item.isBlank) {
+      acc.leftBlank++;
+    } else if (item.isCorrect) {
+      acc.answeredCorrect++;
+    } else {
+      acc.answeredWrong++;
+    }
+    return acc;
+  }, {
+    markedCount: 0,
+    answeredWrong: 0,
+    answeredCorrect: 0,
+    leftBlank: 0,
+    recoverableIfBlank: 0,
+    netImpactOnDudas: 0
+  });
+  dudaDiscipline.recoverableIfBlank = +(dudaDiscipline.answeredWrong * effectivePenalty).toFixed(2);
+  dudaDiscipline.netImpactOnDudas = +(dudaDiscipline.answeredCorrect - (dudaDiscipline.answeredWrong * effectivePenalty)).toFixed(2);
 
   // Calcular rendimiento neto empírico por nivel de confianza
   ['segura', 'duda', 'riesgo'].forEach(cat => {
@@ -456,6 +675,20 @@ export function calculateExamScore(sessionState) {
   const netScore = Math.max(0, rawNetScore);
   const cutoffScore = +(totalGraded * 0.5).toFixed(2);
   const passed = netScore >= cutoffScore;
+
+  // Meta de Plaza Fija: >= 50,00 puntos netos sobre escala 60 preguntas
+  const scoreOutOf60 = totalGraded > 0 ? +((netScore / totalGraded) * 60).toFixed(2) : 0;
+  const isOfficial60Scale = totalGraded >= 59 && totalGraded <= 60;
+  const plazaTarget = 50.00;
+  const plazaReferenceScore = isOfficial60Scale ? netScore : scoreOutOf60;
+  const plazaMeta = {
+    target: plazaTarget,
+    referenceScore: plazaReferenceScore,
+    scoreOutOf60,
+    isOfficial60Scale,
+    distance: +(plazaTarget - plazaReferenceScore).toFixed(2),
+    achieved: plazaReferenceScore >= plazaTarget
+  };
 
   // Rentabilidad del Riesgo: puntos netos generados en dudas y riesgos frente a dejar en blanco (0)
   const doubtNet = confidenceBreakdown.duda.net;
@@ -503,6 +736,8 @@ export function calculateExamScore(sessionState) {
     newlyFailedIds,
     newlySucceededIds,
     confidenceBreakdown,
+    dudaDiscipline,
+    plazaMeta,
     totalRiskNet,
     tacticalAdvice
   };

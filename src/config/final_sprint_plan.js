@@ -4,6 +4,211 @@
  * Diseñado sobre la auditoría real de rendimiento (Grupo E1 Servicios Administrativos - Defensa Murcia).
  */
 
+export const EXAM_DATETIME_ISO = '2026-12-19T10:00:00+01:00';
+
+export const AGA_LOGISTICS_CHECKLIST = [
+  { id: 'aga_dni', label: 'DNI / NIE físico en vigor (imprescindible para acceso militar)', critical: true },
+  { id: 'aga_pens', label: '2 bolígrafos azul o negro comprobados (trazo limpio)', critical: true },
+  { id: 'aga_route', label: 'Ruta y llegada a Academia General del Aire (San Javier, Murcia) a las 09:00 h', critical: true },
+  { id: 'aga_watch', label: 'Reloj analógico (sin conectividad/smartwatch) + botella de agua sin etiqueta', critical: false }
+];
+
+/**
+ * Cronograma oficial Sprint Final 8D (11–18 Dic 2026) calibrado sobre analíticas reales:
+ * Base 47,03/59 netos -> Objetivo Plaza Fija >= 50,00 netos el 19/12/2026 a las 10:00 h.
+ */
+export const SPRINT_FINAL_8D_PLAN = [
+  {
+    day: 1,
+    dateKey: '2026-12-11',
+    dateLabel: 'Vie 11 Dic',
+    daysLeft: 8,
+    isSprint8D: true,
+    phase: 'FASE 1 • Rescate de Fugas Críticas (T2)',
+    phaseBadge: 'bg-rose-500/20 text-rose-300 border border-rose-500/40',
+    title: 'Día 1 — Rescate T2 (Parte I: Órganos AGE)',
+    ventana: 'Bloque Intensivo T2 (60–75 min)',
+    objetivoPlaza: 'Frenar la mayor fuga neta (T2 al 44%: +68/-66). Dominar literalidad Ley 40/2015: Ministros, Secretarios de Estado, Subsecretarios y Directores Generales.',
+    focusTopics: [2],
+    testAction: { label: 'Iniciar Test del Día (30 preg. T2)', mode: 'tema:2:30' },
+    studyAction: { label: 'Literalidad Ley 40/2015', tab: 'cloze' },
+    primaryAction: { label: '🎯 Iniciar Test del Día', call: "window.app.startNewExam('tema:2:30')" },
+    secondaryAction: { label: '✍️ Literalidad Ley 40/2015', call: "window.app.setTab('cloze')" },
+    tareas: [
+      { id: 's8_d1_lit', tipo: 'cloze', meta: 6, actual: 0, desc: 'Repasar literalidad Ley 40/2015: nombramientos (RD vs OM), jerarquía AGE y órganos directivos', actionTab: 'cloze', actionLabel: 'Literalidad' },
+      { id: 's8_d1_t2', tipo: 'tema_test', meta: 1, actual: 0, desc: 'Test 30 preguntas solo T2 (priorizando fallos históricos de Bóveda x3)', actionMode: 'tema:2:30', actionLabel: 'Test 30p T2' }
+    ]
+  },
+  {
+    day: 2,
+    dateKey: '2026-12-12',
+    dateLabel: 'Sáb 12 Dic',
+    daysLeft: 7,
+    isSprint8D: true,
+    phase: 'FASE 1 • Rescate T2 Territorial + T8',
+    phaseBadge: 'bg-rose-500/20 text-rose-300 border border-rose-500/40',
+    title: 'Día 2 — Rescate T2 (Parte II: Territorial y Colegiados) + T8',
+    ventana: 'Hora Oficial Examen 10:00 h (75 min)',
+    objetivoPlaza: 'Blindar Delegados/Subdelegados del Gobierno y órganos colegiados (Ley 40/2015) junto a plazos de notificaciones (Ley 39/2015) y Correos.',
+    focusTopics: [2, 8],
+    testAction: { label: 'Iniciar Test del Día (40 preg. T2+T8)', mode: 'temas:2,8:40' },
+    studyAction: { label: 'Esquemas T2 + T8', tab: 'esquemas' },
+    primaryAction: { label: '🎯 Iniciar Test del Día', call: "window.app.startNewExam('temas:2,8:40')" },
+    secondaryAction: { label: '🗺️ Esquemas T2/T8', call: "window.app.setTab('esquemas')" },
+    tareas: [
+      { id: 's8_d2_esq', tipo: 'estudio', meta: 1, actual: 0, desc: 'Repasar Delegados/Subdelegados, órganos colegiados (arts. 16-19 Ley 40) y plazos Correos/Ley 39', actionTab: 'esquemas', actionTopicId: 2, actionLabel: 'Ver Esquemas' },
+      { id: 's8_d2_test', tipo: 'tema_test', meta: 1, actual: 0, desc: 'Test combinado T2 + T8 (40 preguntas) con foco en plazos y competencia territorial', actionMode: 'temas:2,8:40', actionLabel: 'Test 40p T2+T8' }
+    ]
+  },
+  {
+    day: 3,
+    dateKey: '2026-12-13',
+    dateLabel: 'Dom 13 Dic',
+    daysLeft: 6,
+    isSprint8D: true,
+    phase: 'FASE 2 • Blindaje Bloque Específico (66,7%)',
+    phaseBadge: 'bg-amber-500/20 text-amber-300 border border-amber-500/40',
+    title: 'Día 3 — Blindaje T8 y T6 (Bloque Específico 66,7%)',
+    ventana: 'Bloque Específico (60 min)',
+    objetivoPlaza: 'Superar el 90% en el Bloque Específico (peso doble en examen): Lista 15d, 2.º intento >15:00 (+3h), notificaciones 10d, Valija y Paquetería.',
+    focusTopics: [8, 6],
+    testAction: { label: 'Iniciar Test del Día (40 preg. Específico)', mode: 'especifico' },
+    studyAction: { label: 'Repaso Literal T8/T6', tab: 'cloze' },
+    primaryAction: { label: '🎯 Iniciar Test del Día', call: "window.app.startNewExam('especifico')" },
+    secondaryAction: { label: '✍️ Repaso Literal', call: "window.app.setTab('cloze')" },
+    tareas: [
+      { id: 's8_d3_lit', tipo: 'cloze', meta: 6, actual: 0, desc: 'Repaso Literal de Correos, Valija Oficial y Paquetería (T8 y T6)', actionTab: 'cloze', actionLabel: 'Literal' },
+      { id: 's8_d3_esp', tipo: 'tema_test', meta: 1, actual: 0, desc: 'Test Bloque Específico 40 preguntas (objetivo > 90% precisión)', actionMode: 'especifico', actionLabel: 'Específico 40p' }
+    ]
+  },
+  {
+    day: 4,
+    dateKey: '2026-12-14',
+    dateLabel: 'Lun 14 Dic',
+    daysLeft: 5,
+    isSprint8D: true,
+    phase: 'FASE 2 • Choque Normativo T3',
+    phaseBadge: 'bg-amber-500/20 text-amber-300 border border-amber-500/40',
+    title: 'Día 4 — Choque T3 (CUAGE vs TREBEP)',
+    ventana: 'Día Libre • Carga Profunda (60 min)',
+    objetivoPlaza: 'Subir T3 de 64% a >85%: clavar tabla comparativa de prescripción de faltas (10/20/60 días vs 6m/2a/3a), permisos, excedencias y clasificación.',
+    focusTopics: [3],
+    testAction: { label: 'Iniciar Test del Día (30 preg. T3)', mode: 'tema:3:30' },
+    studyAction: { label: 'Guía Comparativa T3', tab: 'guia' },
+    primaryAction: { label: '🎯 Iniciar Test del Día', call: "window.app.startNewExam('tema:3:30')" },
+    secondaryAction: { label: '📖 Tabla CUAGE/TREBEP', call: "window.app.setTab('esquemas')" },
+    tareas: [
+      { id: 's8_d4_tab', tipo: 'estudio', meta: 1, actual: 0, desc: 'Tabla comparativa T3: faltas y prescripción (10/20/60d vs 6m/2a/3a), permisos y excedencias', actionTab: 'esquemas', actionTopicId: 3, actionLabel: 'Comparativa T3' },
+      { id: 's8_d4_t3', tipo: 'tema_test', meta: 1, actual: 0, desc: 'Test 30 preguntas T3 enfocando diferencias literales IV CUAGE vs TREBEP', actionMode: 'tema:3:30', actionLabel: 'Test 30p T3' }
+    ]
+  },
+  {
+    day: 5,
+    dateKey: '2026-12-15',
+    dateLabel: 'Mar 15 Dic',
+    daysLeft: 4,
+    isSprint8D: true,
+    phase: 'FASE 2 • Blindaje T1 y T4',
+    phaseBadge: 'bg-sky-500/20 text-sky-300 border border-sky-500/40',
+    title: 'Día 5 — Blindaje T1 (CE 1978) y T4 (Igualdad)',
+    ventana: 'Pre/Post Autoescuela (55 min)',
+    objetivoPlaza: 'Subir T1 del 60% al 85% y rematar T4 (78%): artículos trampa CE (art. 53 garantías, art. 116 estados, arts. 167-168 reforma) y LO 3/2007.',
+    focusTopics: [1, 4],
+    testAction: { label: 'Iniciar Test del Día (30 preg. T1+T4)', mode: 'temas:1,4:30' },
+    studyAction: { label: 'Esquema Mayorías CE', tab: 'esquemas' },
+    primaryAction: { label: '🎯 Iniciar Test del Día', call: "window.app.startNewExam('temas:1,4:30')" },
+    secondaryAction: { label: '📐 50 Cifras / Mayorías', call: "window.app.setTab('cifras')" },
+    tareas: [
+      { id: 's8_d5_ce', tipo: 'cifras', meta: 1, actual: 0, desc: 'Repasar artículos trampa CE (53, 116, 167-168) y umbrales LO 3/2007 (40%-60%, 30 días)', actionTab: 'cifras', actionLabel: 'Cifras CE/Igualdad' },
+      { id: 's8_d5_test', tipo: 'tema_test', meta: 1, actual: 0, desc: 'Test 30 preguntas combinado T1 + T4', actionMode: 'temas:1,4:30', actionLabel: 'Test 30p T1+T4' }
+    ]
+  },
+  {
+    day: 6,
+    dateKey: '2026-12-16',
+    dateLabel: 'Mié 16 Dic',
+    daysLeft: 3,
+    isSprint8D: true,
+    phase: 'FASE 3 • Calibración de Plaza (Simulacro #1)',
+    phaseBadge: 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40',
+    title: 'Día 6 — Simulacro Oficial Completo #1 (60 preg. / 60 min)',
+    ventana: 'Bloque Matinal Pre-Turno (60 min cronometrados)',
+    objetivoPlaza: 'Aplicar REGLA ESTRICTA DE BLANCO: usar botón ⚠️ Duda (<50%) y dejar en blanco si no descartas 2 opciones. Meta: ≥ 49,5 netos.',
+    focusTopics: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    targetNet: 49.5,
+    testAction: { label: 'Iniciar Test del Día (Simulacro #1)', mode: 'oficial' },
+    studyAction: { label: 'Sprint Fugas 20p (Opcional)', tab: 'test' },
+    primaryAction: { label: '🎯 Iniciar Test del Día', call: "window.app.startNewExam('oficial')" },
+    secondaryAction: { label: '🗄️ Auditar Duda/Fallos', call: "window.app.setTab('errores')" },
+    tareas: [
+      { id: 's8_d6_sim', tipo: 'simulacro', meta: 1, actual: 0, desc: 'Simulacro Oficial Completo #1 (60+6) con regla estricta de blanco ante dudas <50% (Meta ≥ 49,5 netos)', actionMode: 'oficial', actionLabel: 'Simulacro #1' }
+    ]
+  },
+  {
+    day: 7,
+    dateKey: '2026-12-17',
+    dateLabel: 'Jue 17 Dic',
+    daysLeft: 2,
+    isSprint8D: true,
+    phase: 'FASE 3 • Vaciado Bóveda + Simulacro #2',
+    phaseBadge: 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40',
+    title: 'Día 7 — Vaciado de Bóveda + Simulacro Oficial Completo #2',
+    ventana: 'Mañana Bóveda + Simulacro Oficial (75 min)',
+    objetivoPlaza: 'Repaso exclusivo de los errores acumulados en la semana + segundo Simulacro Oficial Inédito. Meta de consolidación: ≥ 50,5 netos.',
+    focusTopics: [2, 8, 3, 1],
+    targetNet: 50.5,
+    testAction: { label: 'Iniciar Test del Día (Simulacro #2)', mode: 'inedito' },
+    studyAction: { label: 'Vaciar Bóveda SRS', tab: 'errores' },
+    primaryAction: { label: '🎯 Iniciar Test del Día', call: "window.app.startNewExam('inedito')" },
+    secondaryAction: { label: '🗄️ Vaciar Bóveda SRS', call: 'window.app.startSRSSession()' },
+    tareas: [
+      { id: 's8_d7_srs', tipo: 'srs', meta: 15, actual: 0, desc: 'Vaciado exclusivo de errores acumulados en la semana (Bóveda SRS)', actionTab: 'errores', actionLabel: 'Vaciar Bóveda' },
+      { id: 's8_d7_sim', tipo: 'simulacro', meta: 1, actual: 0, desc: 'Simulacro Oficial Completo #2 (Inédito 60+6) buscando ≥ 50,5 puntos netos', actionMode: 'inedito', actionLabel: 'Simulacro #2' }
+    ]
+  },
+  {
+    day: 8,
+    dateKey: '2026-12-18',
+    dateLabel: 'Vie 18 Dic',
+    daysLeft: 1,
+    isSprint8D: true,
+    phase: 'FASE 4 • Descarga Cognitiva y Logística AGA',
+    phaseBadge: 'bg-purple-500/20 text-purple-300 border border-purple-500/40',
+    title: 'Día 8 — Descarga Cognitiva y Logística AGA (San Javier)',
+    ventana: 'Máximo 30 min por la mañana • SIN SIMULACROS',
+    objetivoPlaza: 'Descarga cognitiva total: solo lectura rápida de Tarjetas/Audio (máx. 30 min). Cerrar checklist logístico AGA (llegada 09:00 h) y descansar.',
+    focusTopics: [],
+    noSimulacros: true,
+    testAction: { label: 'Iniciar Repaso Ligero (Tarjetas 30m)', mode: 'tab:flashcards' },
+    studyAction: { label: 'Audio Repaso Ligero', tab: 'podcast' },
+    primaryAction: { label: '🃏 Iniciar Tarjetas (Máx. 30m)', call: "window.app.setTab('flashcards')" },
+    secondaryAction: { label: '🎧 Audio Express', call: "window.app.setTab('podcast')" },
+    tareas: [
+      { id: 's8_d8_cards', tipo: 'estudio', meta: 1, actual: 0, desc: '[Mañana • máx. 30 min] Lectura rápida de Tarjetas o Audio (prohibido hacer simulacros)', actionTab: 'flashcards', actionLabel: 'Tarjetas/Audio' },
+      { id: 's8_d8_aga', tipo: 'admin', meta: 1, actual: 0, desc: 'Checklist logístico AGA: DNI en vigor, 2 bolígrafos azul/negro, ruta San Javier (llegada 09:00 h)', actionTab: 'plan', actionLabel: 'Checklist AGA' }
+    ]
+  }
+];
+
+export const EXAM_DAY_CONFIG = {
+  day: 9,
+  dateKey: '2026-12-19',
+  dateLabel: 'Sáb 19 Dic',
+  daysLeft: 0,
+  isSprint8D: true,
+  phase: 'DÍA D • 10:00 h AGA SAN JAVIER (MURCIA)',
+  phaseBadge: 'bg-emerald-500 text-slate-950 font-black',
+  title: 'DÍA DEL EXAMEN (19/12 • 10:00 h AGA San Javier): ¡A POR LA PLAZA!',
+  ventana: 'Llegada 09:00 h • Examen 10:00 h (60 min)',
+  objetivoPlaza: '1.ª vuelta 35 min (seguras leyendo "INCORRECTA/NO") • 2.ª vuelta 15 min (50/50 sí rentan, <50% en blanco para no perder -0,33) • Últimos 8 min: R1 a R6.',
+  focusTopics: [],
+  primaryAction: { label: '📋 Checklist Logístico AGA', call: "window.app.setTab('plan')" },
+  secondaryAction: null,
+  tareas: [
+    { id: 's8_d9_go', tipo: 'admin', meta: 1, actual: 0, desc: 'Estar a las 09:00 h en AGA San Javier con DNI y 2 bolígrafos. ¡Meta ≥ 50,00 netos!', actionTab: 'plan', actionLabel: 'Ver Táctica' }
+  ]
+};
+
 export const FINAL_SPRINT_14_PLAN = [
   {
     day: 1,
@@ -288,5 +493,8 @@ export const FINAL_SPRINT_14_PLAN = [
 ];
 
 export function getFinalSprintDayByDateKey(dateKey) {
+  const s8 = SPRINT_FINAL_8D_PLAN.find(d => d.dateKey === dateKey);
+  if (s8) return s8;
+  if (EXAM_DAY_CONFIG.dateKey === dateKey) return EXAM_DAY_CONFIG;
   return FINAL_SPRINT_14_PLAN.find(d => d.dateKey === dateKey) || null;
 }

@@ -6,7 +6,7 @@ import {
   STORAGE_KEY_MISSIONS,
   SUBSANACION_LIMIT
 } from '../src/modules/missions_engine.js';
-import { FINAL_SPRINT_14_PLAN, getFinalSprintDayByDateKey } from '../src/config/final_sprint_plan.js';
+import { FINAL_SPRINT_14_PLAN, SPRINT_FINAL_8D_PLAN, getFinalSprintDayByDateKey } from '../src/config/final_sprint_plan.js';
 
 // Mock simple de LocalStorage para pruebas en Node
 class MockLocalStorage {
@@ -233,5 +233,26 @@ describe('Misiones Diarias y Motor de Persistencia (MissionsEngine)', () => {
     window.dispatchEvent(new CustomEvent('opo:test-finished', { detail: { mode: 'tema:2', questionsCount: 34 } }));
     const t2Task = mission6.tareas.find(t => t.tipo === 'tema_test');
     assert.equal(t2Task.actual, 1, 'El modo tema:2 debe completar la tarea de Tema 2 del día 06/12');
+  });
+
+  it('Sprint Final 8D (11/12 -> 18/12) cubre los 8 días y registra progreso para fugas, temas combinados y día 1', () => {
+    assert.equal(SPRINT_FINAL_8D_PLAN.length, 8);
+    assert.equal(SPRINT_FINAL_8D_PLAN[0].dateKey, '2026-12-11');
+    assert.equal(SPRINT_FINAL_8D_PLAN[7].dateKey, '2026-12-18');
+    assert.equal(SPRINT_FINAL_8D_PLAN[0].testAction.mode, 'tema:2:30');
+    assert.equal(SPRINT_FINAL_8D_PLAN[1].testAction.mode, 'temas:2,8:40');
+    assert.equal(SPRINT_FINAL_8D_PLAN[2].testAction.mode, 'especifico');
+    assert.equal(SPRINT_FINAL_8D_PLAN[3].testAction.mode, 'tema:3:30');
+    assert.equal(SPRINT_FINAL_8D_PLAN[4].testAction.mode, 'temas:1,4:30');
+
+    const dec11 = new Date('2026-12-11T10:00:00+01:00');
+    const manager11 = new DailyMissionsManager(null, dec11);
+    const mission11 = manager11.getTodayMission();
+    assert.equal(mission11.isSprint8D, true);
+    assert.ok(mission11.titulo.includes('Rescate T2'));
+
+    window.dispatchEvent(new CustomEvent('opo:test-finished', { detail: { mode: 'tema:2:30', questionsCount: 30 } }));
+    const t2Task11 = mission11.tareas.find(t => t.tipo === 'tema_test');
+    assert.equal(t2Task11.actual, 1, 'El modo tema:2:30 debe completar el test del Día 1 del Sprint 8D');
   });
 });

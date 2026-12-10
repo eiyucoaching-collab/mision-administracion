@@ -8,6 +8,7 @@ import {
   initExamSessionState,
   calculateDashboardMetrics,
   calculateReadinessMetrics,
+  computeWeightedTopicTargets,
   EXAM_MODES,
   isOfficialMode
 } from '../src/exam/engine.js';
@@ -581,9 +582,91 @@ describe('P0 Exam Engine Tests', () => {
     assert.equal(metrics.targetPlazaAchieved, true, 'Objetivo de 3 simulacros >= 42 conseguido');
     assert.equal(metrics.readinessLevel, 'PLAZA_BLINDADA');
 
-    // Comprobamos la cobertura del banco
+    // Comprobamos la cobertura del banco (310 iniciales + 25 nuevas Fugas T2/T8 = 335)
     assert.ok(metrics.bankCoverage);
-    assert.equal(metrics.bankCoverage.totalBank, 310);
+    assert.equal(metrics.bankCoverage.totalBank, 335);
+  });
+
+  it('SPRINT FUGAS: distribución ponderada exacta (35% T2, 30% T8, 20% T3, 15% T1) para 20 y 30 preguntas', () => {
+    const pool20 = createExamPool(QUESTION_BANK, 'fugas:20');
+    assert.equal(pool20.questions.length, 20);
+    const counts20 = pool20.questions.reduce((acc, q) => {
+      acc[q.topicId] = (acc[q.topicId] || 0) + 1;
+      return acc;
+    }, {});
+    assert.equal(counts20[2], 7, 'T2 debe ser 35% de 20 = 7');
+    assert.equal(counts20[8], 6, 'T8 debe ser 30% de 20 = 6');
+    assert.equal(counts20[3], 4, 'T3 debe ser 20% de 20 = 4');
+    assert.equal(counts20[1], 3, 'T1 debe ser 15% de 20 = 3');
+
+    const targets30 = computeWeightedTopicTargets(30);
+    assert.deepEqual(targets30, { 1: 4, 2: 11, 3: 6, 8: 9 });
+    const pool30 = createExamPool(QUESTION_BANK, 'fugas:30');
+    assert.equal(pool30.questions.length, 30);
+    assert.equal(getTimeLimitForMode('fugas:30', 30), 1800);
+    assert.equal(getTimeLimitForMode('fugas:20', 20), 1200);
+  });
+
+  it('SPRINT FUGAS & BÓVEDA: prioriza preguntas falladas con peso x3 frente a acertadas', () => {
+    // Escenario controlado en T2 (tema de 49 preguntas): elegimos un subconjunto de 30 con 1 fallada
+    const t2Questions = QUESTION_BANK.filter(q => q.topicId === 2).slice(0, 10);
+    const targetFailedId = t2Questions[0].id;
+    let pickedWithPriority = 0;
+    const trials = 120;
+    for (let i = 0; i < trials; i++) {
+      const sample = createExamPool(QUESTION_BANK, 'tema:2:5', {
+        failedQuestionsSet: new Set([targetFailedId])
+      });
+      if (sample.questions.some(q => q.id === targetFailedId)) pickedWithPriority++;
+    }
+    // Con peso x3 en un pool de 49 preguntas, probabilidad de selección por iteración ~3x frente a uniforme (~10% vs ~30%)
+    assert.ok(pickedWithPriority >= 15, `Esperada prioridad estadística para la pregunta fallada (salió ${pickedWithPriority}/${trials})`);
+
+    // Modos de Sprint 8D: tema:2:30 y temas:2,8:40
+    const poolT2_30 = createExamPool(QUESTION_BANK, 'tema:2:30');
+    assert.equal(poolT2_30.questions.length, 30);
+    assert.ok(poolT2_30.questions.every(q => q.topicId === 2));
+
+    const poolT2T8_40 = createExamPool(QUESTION_BANK, 'temas:2,8:40');
+    assert.equal(poolT2T8_40.questions.length, 40);
+    assert.ok(poolT2T8_40.questions.every(q => q.topicId === 2 || q.topicId === 8));
+  });
+
+  it('DISCIPLINA DE BLANCO (-0,33) & META PLAZA (>= 50,00): calcula ahorro si dudas falladas se dejan en blanco', () => {
+    const pool = createExamPool(QUESTION_BANK, EXAM_MODES.OFICIAL);
+    const userAnswers = {};
+    const flagged = new Set();
+    const confidenceLevels = {};
+
+    // 50 aciertos seguros, 3 dudas marcadas con '⚠️ Duda (<50%)' respondidas y falladas, 7 en blanco
+    for (let i = 0; i < 50; i++) {
+      const q = pool.questions[i];
+      userAnswers[q.id] = q.correct;
+      confidenceLevels[q.id] = 'segura';
+    }
+    for (let i = 50; i < 53; i++) {
+      const q = pool.questions[i];
+      userAnswers[q.id] = (q.correct + 1) % 4;
+      flagged.add(q.id);
+      confidenceLevels[q.id] = 'riesgo';
+    }
+
+    const res = calculateExamScore({
+      mode: 'oficial',
+      questions: pool.questions,
+      userAnswers,
+      confidenceLevels,
+      flagged,
+      penaltyRate: 1 / 3
+    });
+
+    assert.equal(res.netScore, 49.00);
+    assert.equal(res.dudaDiscipline.markedCount, 3);
+    assert.equal(res.dudaDiscipline.answeredWrong, 3);
+    assert.equal(res.dudaDiscipline.recoverableIfBlank, 1.00, '3 fallos * 1/3 = 1,00 punto neto recuperable en blanco');
+    assert.equal(res.plazaMeta.target, 50.00);
+    assert.equal(res.plazaMeta.distance, 1.00);
+    assert.equal(res.plazaMeta.achieved, false);
   });
 
 });

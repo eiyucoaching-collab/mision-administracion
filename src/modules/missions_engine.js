@@ -150,17 +150,19 @@ export class DailyMissionsManager {
     const sprintDay = getFinalSprintDayByDateKey(todayKey);
     const existing = this.state.history[todayKey];
 
-    // Si existe un día concreto en el Plan Final 14 Días (05/12 -> 19/12),
-    // lo aplicamos si no hay misión hoy o si la misión genérica de hoy aún está a 0.
+    // Si existe un día concreto en el Sprint Final (05/12 -> 19/12),
+    // lo aplicamos si no hay misión hoy o si aún está sin progreso y hay actualización de plan (Sprint 8D).
+    const noProgressToday = existing && Array.isArray(existing.tareas) && existing.tareas.every(t => (t.actual || 0) === 0);
     const shouldUpgradeToSprint = sprintDay && (
       !existing ||
-      (!existing.isFinalSprintPlan && Array.isArray(existing.tareas) && existing.tareas.every(t => (t.actual || 0) === 0))
+      (noProgressToday && (!existing.isFinalSprintPlan || (sprintDay.isSprint8D && !existing.isSprint8D)))
     );
 
     if (shouldUpgradeToSprint) {
       this.state.history[todayKey] = {
         date: todayKey,
         isFinalSprintPlan: true,
+        isSprint8D: Boolean(sprintDay.isSprint8D),
         dayNum: sprintDay.day,
         daysLeft: sprintDay.daysLeft,
         phase: sprintDay.phase,
@@ -225,7 +227,11 @@ export class DailyMissionsManager {
     mission.tareas.forEach(t => {
       if (t.tipo !== tipo || t.actual >= t.meta) return;
       if (tipo === 'tema_test' && filterValue && t.actionMode) {
-        if (t.actionMode.toLowerCase() !== String(filterValue).toLowerCase()) return;
+        const taskMode = String(t.actionMode).toLowerCase();
+        const eventMode = String(filterValue).toLowerCase();
+        const exactMatch = taskMode === eventMode;
+        const fugasMatch = eventMode.startsWith('fugas') && (taskMode.startsWith('tema:') || taskMode.startsWith('temas:') || taskMode === 'especifico');
+        if (!exactMatch && !fugasMatch) return;
       }
       if (tipo === 'estudio' && filterValue && t.actionTopicId) {
         if (Number(t.actionTopicId) !== Number(filterValue)) return;
@@ -300,8 +306,17 @@ export class DailyMissionsManager {
         this.recordProgress('trampas', questionsCount || 20);
       } else if (mode === 'srs') {
         this.recordProgress('srs', questionsCount || 10);
-      } else if (typeof mode === 'string' && (mode.startsWith('tema:') || mode.toLowerCase().startsWith('tema ') || ['comun', 'especifico', 'falladas'].includes(mode))) {
+      } else if (typeof mode === 'string' && (
+        mode.startsWith('tema:') ||
+        mode.startsWith('temas:') ||
+        mode.startsWith('fugas') ||
+        mode.toLowerCase().startsWith('tema ') ||
+        ['comun', 'especifico', 'falladas'].includes(mode)
+      )) {
         this.recordProgress('tema_test', 1, mode);
+        if (mode.startsWith('fugas')) {
+          this.recordProgress('trampas', questionsCount || 20);
+        }
       }
     });
 

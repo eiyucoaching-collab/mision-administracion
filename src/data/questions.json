@@ -5944,5 +5944,505 @@
     "sourceType": "norma_verificada",
     "isTrap": false,
     "examSource": "Examen Oficial E1 Defensa 2025"
+  },
+  {
+    "id": 311,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Según el artículo 57.3 de la Ley 40/2015, ¿mediante qué norma se determinan el número, la denominación y el ámbito de competencia respectivo de los Ministerios y las Secretarías de Estado?",
+    "options": [
+      "Real Decreto del Presidente del Gobierno.",
+      "Real Decreto acordado en Consejo de Ministros.",
+      "Ley Orgánica de organización ministerial.",
+      "Orden de la Presidencia del Gobierno."
+    ],
+    "correct": 0,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 57.3 Ley 40/2015",
+    "explanation": "El artículo 57.3 de la Ley 40/2015 establece que el número, denominación y ámbito de competencia de los Ministerios y las Secretarías de Estado se determinan mediante Real Decreto del Presidente del Gobierno (a diferencia de las Subsecretarías o Direcciones Generales, que corresponden al Consejo de Ministros).",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 312,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "De acuerdo con el artículo 59.1 de la Ley 40/2015, ¿cómo se crean, modifican y suprimen las Subdirecciones Generales?",
+    "options": [
+      "Por Orden del Ministro titular del Departamento sin autorización previa.",
+      "Por Real Decreto del Consejo de Ministros, a iniciativa del Ministro interesado y a propuesta del Ministro competente en Hacienda y Administraciones Públicas.",
+      "Por Resolución del Subsecretario competente en servicios comunes.",
+      "Mediante las Relaciones de Puestos de Trabajo (RPT) del Ministerio."
+    ],
+    "correct": 1,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 59.1 Ley 40/2015",
+    "explanation": "Trampa clásica: aunque los Subdirectores Generales son nombrados por el Ministro, Secretario de Estado o Subsecretario, la creación, modificación y supresión del órgano Subdirección General exige Real Decreto del Consejo de Ministros (Art. 59.1). Solo los órganos inferiores a Subdirección General se crean por Orden Ministerial.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 313,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Conforme al artículo 59.2 de la Ley 40/2015, los órganos administrativos de nivel inferior a Subdirección General se crean, modifican y suprimen mediante:",
+    "options": [
+      "Real Decreto del Presidente del Gobierno.",
+      "Acuerdo de la Subsecretaría correspondiente.",
+      "Orden del Ministro respectivo, previa autorización del Ministro competente en Hacienda y Administraciones Públicas.",
+      "Decreto legislativo de desarrollo estructural."
+    ],
+    "correct": 2,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 59.2 Ley 40/2015",
+    "explanation": "El artículo 59.2 dispone que los órganos de nivel inferior a Subdirección General se crean, modifican y suprimen por orden del Ministro respectivo, previa autorización del Ministro de Hacienda y Administraciones Públicas. Las meras unidades administrativas que no son órganos se crean vía RPT (Art. 59.3).",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 314,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Según los artículos 60.2 y 65.2 de la Ley 40/2015, ¿bajo la inmediata dependencia de quién actúan los Secretarios Generales Técnicos y qué categoría ostentan a todos los efectos?",
+    "options": [
+      "Dependen del Ministro y tienen categoría de Subsecretario.",
+      "Dependen de un Secretario de Estado y tienen categoría de Subdirector General.",
+      "Dependen del Consejo de Ministros con categoría de Alto Comisionado.",
+      "Dependen inmediatamente del Subsecretario y tienen categoría de Director General."
+    ],
+    "correct": 3,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Arts. 60.2, 65.1 y 65.2 Ley 40/2015",
+    "explanation": "Los Secretarios Generales Técnicos actúan bajo la inmediata dependencia del Subsecretario (competencias sobre producción normativa, asistencia jurídica y publicaciones) y tienen a todos los efectos la categoría de Director General.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 315,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Respecto al nombramiento de los Secretarios Generales en un Ministerio (artículo 64.3 de la Ley 40/2015), señale la afirmación correcta:",
+    "options": [
+      "Se nombran por Real Decreto del Consejo de Ministros entre personas con cualificación y experiencia, sin exigir necesariamente la condición de funcionario A1.",
+      "Deben ser obligatoriamente funcionarios de carrera del Subgrupo A1 en activo.",
+      "Son nombrados por Orden del Ministro titular con rango de Director General.",
+      "Tienen la condición legal de órgano superior de la organización central."
+    ],
+    "correct": 0,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 64.3 Ley 40/2015",
+    "explanation": "Excepción muy preguntada: los Secretarios Generales son órganos directivos con categoría de Subsecretario nombrados por Real Decreto del Consejo de Ministros entre personas con cualificación y experiencia en el desempeño de puestos de responsabilidad en la gestión pública o privada; a diferencia de Subsecretarios, SGT y Directores Generales, no requieren ser funcionarios A1.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 316,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Conforme al artículo 67.2 de la Ley 40/2015, ¿por quién son nombrados y cesados los Subdirectores Generales?",
+    "options": [
+      "Por Real Decreto del Consejo de Ministros a propuesta del Ministro.",
+      "Por el Ministro, Secretario de Estado o Subsecretario del que dependan, entre funcionarios de carrera del Subgrupo A1.",
+      "Por el Presidente del Gobierno mediante concurso general de méritos.",
+      "Por el Secretario General Técnico mediante resolución interna."
+    ],
+    "correct": 1,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 67.2 Ley 40/2015",
+    "explanation": "Los Subdirectores Generales (que son órganos directivos pero NO altos cargos) son nombrados y cesados por el Ministro, Secretario de Estado o Subsecretario del que dependan, entre funcionarios de carrera del Subgrupo A1.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 317,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "En la estructura de un Departamento ministerial, ¿qué órgano ostenta la representación ordinaria del Ministerio y desempeña la jefatura superior de todo su personal (art. 63.1 Ley 40/2015)?",
+    "options": [
+      "El Secretario General Técnico.",
+      "El Director General de Servicios.",
+      "El Subsecretario del Departamento.",
+      "El Secretario de Estado de Administración."
+    ],
+    "correct": 2,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 63.1.f) Ley 40/2015",
+    "explanation": "El artículo 63.1 asigna al Subsecretario ostentar la representación ordinaria del Ministerio, dirigir los servicios comunes y desempeñar la jefatura superior de todo el personal del Departamento (apartado f).",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 318,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Según el artículo 72.3 de la Ley 40/2015, ¿qué rango ostentan los Delegados del Gobierno en las Comunidades Autónomas y de quién dependen orgánicamente?",
+    "options": [
+      "Rango de Secretario de Estado, dependiendo orgánicamente del Ministro de Política Territorial.",
+      "Rango de Director General, dependiendo orgánicamente del Consejo de Ministros.",
+      "Rango de Subdirector General, dependiendo orgánicamente del Ministro del Interior.",
+      "Rango de Subsecretario, dependiendo orgánicamente del Presidente del Gobierno y funcionalmente del Ministerio competente."
+    ],
+    "correct": 3,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 72.3 Ley 40/2015",
+    "explanation": "Los Delegados del Gobierno son órganos directivos con rango de Subsecretario que dependen orgánicamente del Presidente del Gobierno y funcionalmente del Ministerio competente por razón de la materia.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 319,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "De acuerdo con el artículo 72.5 de la Ley 40/2015, en las Comunidades Autónomas uniprovinciales en las que no exista Subdelegado del Gobierno, ¿a quién corresponde suplir al Delegado del Gobierno en caso de ausencia, vacante o enfermedad?",
+    "options": [
+      "Al Secretario General de la Delegación del Gobierno.",
+      "Al Presidente de la Comunidad Autónoma respectiva.",
+      "Al Abogado del Estado jefe en la provincia.",
+      "Al Alcalde de la capital autonómica."
+    ],
+    "correct": 0,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 72.5 Ley 40/2015",
+    "explanation": "El artículo 72.5 establece que en las Comunidades Autónomas pluriprovinciales le suple el Subdelegado que designe (o el de la provincia sede), y en las uniprovinciales sin Subdelegado la suplencia corresponde al Secretario General.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 320,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Conforme al artículo 74 de la Ley 40/2015, ¿por quién y mediante qué procedimiento se nombra al Subdelegado del Gobierno en la provincia?",
+    "options": [
+      "Por el Consejo de Ministros mediante Real Decreto entre altos cargos.",
+      "Por el Delegado del Gobierno mediante libre designación entre funcionarios de carrera del Subgrupo A1.",
+      "Por el Ministro del Interior por oposición restringida.",
+      "Por el Presidente de la Diputación Provincial entre funcionarios A2 o A1."
+    ],
+    "correct": 1,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 74 Ley 40/2015",
+    "explanation": "El Subdelegado del Gobierno tiene nivel de Subdirector General y es nombrado por el Delegado del Gobierno en la respectiva Comunidad Autónoma mediante libre designación entre funcionarios de carrera del Subgrupo A1.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 321,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Según el artículo 17.2 de la Ley 40/2015, para la válida constitución de un órgano colegiado a efectos de celebración de sesiones, deliberaciones y toma de acuerdos, se requerirá la asistencia de:",
+    "options": [
+      "Solo la mayoría simple de los vocales asistentes sin necesidad de Secretario.",
+      "Todos los miembros titulares en primera convocatoria sin excepción.",
+      "El Presidente y el Secretario (o quienes les suplan) y la de la mitad, al menos, de sus miembros.",
+      "Un tercio de los miembros siempre que esté presente el Presidente."
+    ],
+    "correct": 2,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 17.2 Ley 40/2015",
+    "explanation": "El artículo 17.2 exige la asistencia, presencial o a distancia, del Presidente y Secretario o de quienes les suplan, y la de la mitad, al menos, de sus miembros.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 322,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "En los órganos colegiados de la Administración General del Estado (artículo 19.3.a Ley 40/2015), ¿con qué antelación mínima deberán recibir sus miembros la convocatoria conteniendo el orden del día?",
+    "options": [
+      "Con veinticuatro horas de antelación.",
+      "Con cinco días hábiles de antelación.",
+      "Con diez días naturales de antelación.",
+      "Con una antelación mínima de dos días."
+    ],
+    "correct": 3,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 19.3.a) Ley 40/2015",
+    "explanation": "El artículo 19.3.a) de la Ley 40/2015 fija expresamente que los miembros del órgano colegiado de la AGE deberán recibir con una antelación mínima de dos días la convocatoria con el orden del día.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 323,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Conforme al artículo 19.4 de la Ley 40/2015, ¿cómo asiste a las reuniones el Secretario de un órgano colegiado de la AGE?",
+    "options": [
+      "Con voz pero sin voto, y con voz y voto si la Secretaría la ostenta un miembro del propio órgano.",
+      "Siempre con voz y con doble voto dirimente en caso de empate.",
+      "Sin voz ni voto en ningún supuesto posible.",
+      "Con derecho a voto únicamente cuando sustituye al Vicepresidente."
+    ],
+    "correct": 0,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 19.4.a) Ley 40/2015",
+    "explanation": "Según el artículo 19.4.a), corresponde al Secretario asistir a las reuniones con voz pero sin voto, y con voz y voto si la Secretaría del órgano la ostenta un miembro del mismo.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 324,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "En los órganos colegiados de la AGE (artículo 19.3.c y 19.5 Ley 40/2015), ¿pueden abstenerse en las votaciones quienes tengan la condición de miembros natos por su cualidad de autoridades o personal al servicio de las AAPP?",
+    "options": [
+      "Sí, pueden abstenerse libremente en cualquier acuerdo.",
+      "No podrán abstenerse en las votaciones cuando actúen como miembros natos en virtud del cargo que desempeñan.",
+      "Solo pueden abstenerse si formulan voto particular en cinco días.",
+      "Únicamente pueden abstenerse cuando la sesión sea a distancia."
+    ],
+    "correct": 1,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 19.3.c) Ley 40/2015",
+    "explanation": "El artículo 19.3.c) prohíbe expresamente abstenerse en las votaciones a quienes por su cualidad de autoridades o personal al servicio de las AAPP tengan la condición de miembros natos en virtud del cargo. Si discrepan, pueden formular voto particular escrito en el plazo de dos días (Art. 19.5).",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 325,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "De acuerdo con el artículo 21 de la Ley 50/1997, del Gobierno, ¿cuál de las siguientes facultades NO puede ejercer el Gobierno en funciones como órgano colegiado?",
+    "options": [
+      "Despachar los asuntos ordinarios de trámite.",
+      "Adoptar medidas ante casos de urgencia debidamente acreditados.",
+      "Aprobar el Proyecto de Ley de Presupuestos Generales del Estado ni presentar proyectos de ley al Congreso o al Senado.",
+      "Facilitar el normal desarrollo del proceso de formación del nuevo Gobierno."
+    ],
+    "correct": 2,
+    "law": "Ley 50/1997 del Gobierno",
+    "article": "Art. 21.5 Ley 50/1997",
+    "explanation": "El artículo 21.5 de la Ley 50/1997 distingue entre las limitaciones del Presidente en funciones (proponer disolución, cuestión de confianza o referéndum) y las del Gobierno en funciones: no podrá aprobar el Proyecto de Ley de Presupuestos Generales del Estado ni presentar proyectos de ley a las Cortes.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 326,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia, Paquetería y Correos",
+    "question": "En materia de notificaciones administrativas (artículo 41.6 de la Ley 39/2015), ¿qué ocurre si la Administración omite el envío del aviso informativo de puesta a disposición en sede electrónica o dispositivo móvil?",
+    "options": [
+      "La notificación es nula de pleno derecho por indefensión.",
+      "Se abre automáticamente un nuevo plazo de quince días naturales.",
+      "El plazo para recurrir queda suspendido indefinidamente.",
+      "La falta de práctica de este aviso no impedirá que la notificación sea considerada plenamente válida."
+    ],
+    "correct": 3,
+    "law": "Ley 43/2010 del Servicio Postal Universal",
+    "article": "Art. 41.6 Ley 39/2015 / Normativa de Notificaciones",
+    "explanation": "Trampa habitual: el aviso enviado al dispositivo electrónico o correo electrónico es meramente informativo. El artículo 41.6 de la Ley 39/2015 establece tajantemente que la falta de práctica de este aviso no impedirá que la notificación sea considerada plenamente válida.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 327,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia, Paquetería y Correos",
+    "question": "Si el primer intento de una notificación administrativa en papel en el domicilio se realiza el martes a las 16:45 horas y nadie puede hacerse cargo, ¿qué segundo intento cumple la regla del artículo 42.2 de la Ley 39/2015?",
+    "options": [
+      "El jueves a las 11:00 horas (antes de las 15:00 h, con más de tres horas de diferencia y dentro de los tres días siguientes).",
+      "El miércoles a las 17:15 horas en la misma franja vespertina.",
+      "El lunes de la semana siguiente a las 10:00 horas.",
+      "El viernes a las 15:30 horas porque supera el margen de una hora."
+    ],
+    "correct": 0,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 42.2 Ley 39/2015 / Art. 42 RD 1829/1999",
+    "explanation": "Cuando el primer intento es después de las 15:00 h (16:45 h), el segundo intento debe efectuarse dentro de los tres días siguientes antes de las 15:00 h y dejando al menos un margen de diferencia de tres horas respecto al primero.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 328,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia, Paquetería y Correos",
+    "question": "De conformidad con el artículo 42.2 de la Ley 39/2015, cuando la notificación se practique en el domicilio del interesado y éste no se halle presente en el momento de entregarse, ¿quién podrá hacerse cargo de la misma?",
+    "options": [
+      "Únicamente el cónyuge o un familiar de primer grado acreditado ante notario.",
+      "Cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad.",
+      "Cualquier vecino del inmueble aunque sea menor de edad.",
+      "Exclusivamente el propio interesado en oficina postal tras quince días."
+    ],
+    "correct": 1,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 42.2 Ley 39/2015 / Art. 42 RD 1829/1999",
+    "explanation": "El artículo 42.2 de la Ley 39/2015 dispone que, de no hallarse presente el interesado en el momento de entregarse la notificación, podrá hacerse cargo cualquier persona mayor de 14 años (trampa: no exige mayoría de edad de 18 años) que se encuentre en el domicilio y haga constar su identidad.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 329,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia, Paquetería y Correos",
+    "question": "Según el artículo 43.2 de la Ley 39/2015, en las notificaciones por medios electrónicos, ¿cuándo se entenderá rechazada la notificación si el interesado no accede a su contenido?",
+    "options": [
+      "Transcurridos quince días naturales como en la lista de Correos.",
+      "Transcurridos cinco días hábiles desde la recepción del aviso.",
+      "Transcurridos diez días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido.",
+      "A las cuarenta y ocho horas del envío automático en sede."
+    ],
+    "correct": 2,
+    "law": "Ley 43/2010 del Servicio Postal Universal",
+    "article": "Art. 43.2 Ley 39/2015",
+    "explanation": "No confundir los 15 días naturales de permanencia de una carta certificada en Lista de Correos con los 10 días naturales de la notificación electrónica (Art. 43.2 Ley 39/2015): transcurridos 10 días naturales desde su puesta a disposición sin acceso, se entiende rechazada.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 330,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia, Paquetería y Correos",
+    "question": "De acuerdo con el artículo 41.5 de la Ley 39/2015 y el artículo 43 del RD 1829/1999, ¿qué procede cuando el interesado o su representante rechaza la notificación de una actuación administrativa?",
+    "options": [
+      "Se practica un segundo intento al día siguiente por ser requisito obligatorio.",
+      "Se deposita el sobre abierto en el casillero domiciliario del edificio.",
+      "Se archiva el expediente administrativo por imposibilidad de entrega.",
+      "Se hace constar en el expediente con las circunstancias del intento y se tiene por efectuado el trámite siguiéndose el procedimiento."
+    ],
+    "correct": 3,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 41.5 Ley 39/2015 / Art. 43 RD 1829/1999",
+    "explanation": "El artículo 43.a) del RD 1829/1999 y el artículo 41.5 de la Ley 39/2015 indican que cuando la notificación es rehusada o rechazada por el interesado o su representante, no procede segundo intento: se hace constar por escrito y se tiene por efectuado el trámite, siguiendo adelante el procedimiento.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 331,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia, Paquetería y Correos",
+    "question": "Conforme al artículo 44 de la Ley 39/2015, cuando los interesados en un procedimiento sean desconocidos, se ignore el lugar de la notificación o, intentada ésta, no se hubiese podido practicar, la notificación se hará obligatoriamente por medio de:",
+    "options": [
+      "Un anuncio publicado en el Boletín Oficial del Estado (BOE).",
+      "Un edicto publicado únicamente en la prensa diaria local.",
+      "Un tercer intento domiciliario en fin de semana.",
+      "Carta ordinaria sin certificar enviada al Ayuntamiento."
+    ],
+    "correct": 0,
+    "law": "Ley 43/2010 del Servicio Postal Universal",
+    "article": "Art. 44 Ley 39/2015 (Notificación Infructuosa)",
+    "explanation": "El artículo 44 de la Ley 39/2015 establece que, tras resultar infructuosos los intentos reglamentarios o desconocerse el lugar/interesado, la notificación se realizará mediante anuncio publicado en el Boletín Oficial del Estado (BOE), siendo facultativa la publicación previa o adicional en tablones o boletines territoriales.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 332,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia, Paquetería y Correos",
+    "question": "Según el artículo 21 de la Ley 43/2010 del Servicio Postal Universal, ¿cuáles son los pesos máximos comprendidos en el ámbito del Servicio Postal Universal para cartas/tarjetas postales y para paquetes postales?",
+    "options": [
+      "Hasta 5 kilogramos para cartas y hasta 30 kilogramos para paquetes.",
+      "Hasta 2 kilogramos para cartas y tarjetas postales, y hasta 20 kilogramos para paquetes postales.",
+      "Hasta 1 kilogramo para cartas y hasta 10 kilogramos para paquetes.",
+      "Hasta 500 gramos para cartas y hasta 15 kilogramos para paquetes."
+    ],
+    "correct": 1,
+    "law": "Ley 43/2010 del Servicio Postal Universal",
+    "article": "Art. 21.1 Ley 43/2010",
+    "explanation": "El artículo 21.1 de la Ley 43/2010 delimita el Servicio Postal Universal a cartas y tarjetas postales de hasta 2 kg de peso y paquetes postales (con o sin valor comercial) de hasta 20 kg.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 333,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia, Paquetería y Correos",
+    "question": "De acuerdo con el artículo 30 del Reglamento Postal (RD 1829/1999), ¿qué envíos postales pueden depositarse en los buzones públicos instalados en la vía pública?",
+    "options": [
+      "Todos los envíos certificados urgentes con acuse de recibo.",
+      "Cualquier paquete postal inferior a 5 kg aunque carezca de franqueo.",
+      "Los envíos postales que no necesiten expedición de recibo justificativo de su admisión, siempre que sus dimensiones lo permitan y hayan sido previamente franqueados.",
+      "Únicamente las notificaciones administrativas de órganos judiciales."
+    ],
+    "correct": 2,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 30 RD 1829/1999",
+    "explanation": "El artículo 30 del RD 1829/1999 limita el depósito en buzones a los envíos que no requieran expedición de recibo justificativo de admisión (es decir, envíos ordinarios), siempre que quepan por sus dimensiones y estén franqueados.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 334,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia, Paquetería y Correos",
+    "question": "En relación con los envíos postales certificados frente al burofax con certificación de contenido (Ley 43/2010 y RD 1829/1999), indique cuál es la diferencia probatoria clave:",
+    "options": [
+      "Ninguno de los dos requiere firma en el acto de entrega.",
+      "La carta certificada da fe del texto exacto del escrito pero no de su fecha.",
+      "El burofax solo es válido entre particulares pero carece de validez administrativa.",
+      "La carta certificada acredita la entrega del envío cerrado, mientras que el burofax con certificación de texto acredita además el contenido literal íntegro remitido."
+    ],
+    "correct": 3,
+    "law": "Reglamento Postal / Ley 43/2010",
+    "article": "Art. 22.4 Ley 43/2010 / Art. 32 RD 1829/1999",
+    "explanation": "Mientras la carta certificada con acuse de recibo prueba la entrega de un sobre cerrado en una fecha al destinatario, el burofax con acuse y certificación de texto otorga prueba fehaciente tanto de la entrega como del contenido literal íntegro del documento.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 335,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia, Paquetería y Correos",
+    "question": "De acuerdo con el artículo 32 y 34 del Reglamento Postal (RD 1829/1999), ¿pueden depositarse envíos postales certificados o con declaración de valor en los casilleros domiciliarios?",
+    "options": [
+      "No, requieren entrega personal bajo firma del destinatario o persona autorizada.",
+      "Sí, siempre que el casillero esté homologado por la comunidad de vecinos.",
+      "Sí, cuando el cartero verifique que el timbre está averiado.",
+      "Solo si el envío pesa menos de 50 gramos y procede de otro Ministerio."
+    ],
+    "correct": 0,
+    "law": "Real Decreto 1829/1999",
+    "article": "Arts. 32 y 34 RD 1829/1999",
+    "explanation": "En los casilleros domiciliarios solo se depositan envíos ordinarios que no requieran firma o recibo de entrega. Los envíos certificados, notificaciones y envíos con valor declarado exigen entrega personal bajo firma.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Sprint Fugas 8D - Nivel Oficial"
   }
 ]
