@@ -1,5 +1,5 @@
 // Service Worker - Misión Administración (Opo-Defensa E1)
-const CACHE_NAME = 'opo-defensa-e1-v4.8';
+const CACHE_NAME = 'opo-defensa-e1-v4.9';
 
 const STATIC_ASSETS = [
   './',

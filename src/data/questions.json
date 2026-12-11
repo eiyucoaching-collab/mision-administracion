@@ -508,17 +508,17 @@
     "block": "comun",
     "topicId": 2,
     "topic": "Tema 2: El Gobierno y la AGE",
-    "question": "¿Cuál de los siguientes órganos de la Administración General del Estado es un ÓRGANO DIRECTIVO?",
+    "question": "Según el artículo 55 de la Ley 40/2015, ¿cuál de los siguientes órganos de la Administración General del Estado NO es un ÓRGANO DIRECTIVO?",
     "options": [
-      "Subdirector General",
-      "Secretario de Estado del departamento",
-      "Subsecretario del ministerio",
-      "Director General de servicios"
+      "El Subdirector General",
+      "El Subsecretario del ministerio",
+      "El Director General de servicios",
+      "El Secretario de Estado"
     ],
-    "correct": 0,
+    "correct": 3,
     "law": "Ley 40/2015",
-    "article": "Art. 55.3 Ley 40/2015",
-    "explanation": "Son órganos directivos: los Subsecretarios y Secretarios Generales, los Secretarios Generales Técnicos y Directores Generales, y los Subdirectores Generales.",
+    "article": "Art. 55.2 y 55.3 Ley 40/2015",
+    "explanation": "Los Secretarios de Estado (junto con los Ministros) son ÓRGANOS SUPERIORES de la AGE (art. 55.2). Son órganos directivos centrales: los Subsecretarios y Secretarios Generales, los Secretarios Generales Técnicos y Directores Generales, y los Subdirectores Generales (art. 55.3.a).",
     "sourceType": "norma_verificada"
   },
   {
