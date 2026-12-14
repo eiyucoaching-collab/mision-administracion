@@ -203,9 +203,9 @@ export const CLOZE_BANK = [
 export const CLOZE_EXPANSION_PACK = [
   {
     id: "cloze-l39-notificaciones-42",
-    topicId: 7,
-    temaId: 7,
-    topicName: "Tema 7: Tratamiento de la Correspondencia y Envíos Postales",
+    topicId: 8,
+    temaId: 8,
+    topicName: "Tema 8: Correspondencia y Correos",
     titulo: "Ley 39/2015 (Art. 42.2) - Práctica de notificaciones en papel",
     preguntaGuia: "Práctica de notificaciones en papel y reglas horarias",
     referencia: "Art. 42.2 Ley 39/2015 LPACAP",
@@ -255,9 +255,9 @@ export const CLOZE_EXPANSION_PACK = [
   },
   {
     id: "cloze-iso216-formatos-papel",
-    topicId: 8,
-    temaId: 8,
-    topicName: "Tema 8: Reprografía, Encuadernación y Formatos Normalizados",
+    topicId: 7,
+    temaId: 7,
+    topicName: "Tema 7: Reprografía y Formatos DIN",
     titulo: "Norma ISO 216 / DIN 476 - Dimensiones Serie A y Peso Base",
     preguntaGuia: "Formatos de papel normalizados ISO 216 / DIN 476",
     referencia: "Norma UNE-EN ISO 216 (DIN 476)",
@@ -268,9 +268,9 @@ export const CLOZE_EXPANSION_PACK = [
   },
   {
     id: "cloze-correos-pesos-dimensiones",
-    topicId: 7,
-    temaId: 7,
-    topicName: "Tema 7: Tratamiento de la Correspondencia y Envíos Postales",
+    topicId: 8,
+    temaId: 8,
+    topicName: "Tema 8: Correspondencia y Correos",
     titulo: "Servicios Postales - Pesos y Dimensiones de Cartas y Paquetería",
     preguntaGuia: "Límites de peso y dimensiones en cartas de Correos",
     referencia: "Condiciones Generales de Productos de Correos",

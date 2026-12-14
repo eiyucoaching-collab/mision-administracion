@@ -6444,5 +6444,1222 @@
     "sourceType": "norma_verificada",
     "isTrap": true,
     "examSource": "Sprint Fugas 8D - Nivel Oficial"
+  },
+  {
+    "id": 336,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "Según el artículo 116.2 de la Constitución Española, ¿quién declara el estado de alarma y cuál es su duración máxima inicial sin prórroga?",
+    "options": [
+      "El Gobierno en Consejo de Ministros por quince días máximo",
+      "El Congreso por mayoría absoluta durante treinta días iniciales",
+      "El Presidente del Gobierno previa consulta vinculante al Senado por veinte días",
+      "El Rey mediante Real Decreto a propuesta conjunta de Defensa e Interior"
+    ],
+    "correct": 0,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 116.2 CE",
+    "explanation": "El estado de alarma es declarado por el Gobierno mediante decreto acordado en Consejo de Ministros por un plazo máximo de 15 días, dando cuenta al Congreso, sin cuya autorización no podrá prorrogarse.",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 337,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "Conforme al artículo 116.3 de la Constitución Española, para declarar el estado de excepción se requiere:",
+    "options": [
+      "Acuerdo ordinario del Senado publicado sin refrendo en el Boletín Oficial",
+      "Decreto del Gobierno previa autorización del Congreso (máximo 30 días prorrogables)",
+      "Mayoría absoluta del Congreso de los Diputados sin intervención previa del Ejecutivo",
+      "Resolución conjunta del Tribunal Constitucional y Consejo de Ministros por sesenta días"
+    ],
+    "correct": 1,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 116.3 CE",
+    "explanation": "El estado de excepción lo declara el Gobierno mediante decreto en Consejo de Ministros, previa autorización del Congreso de los Diputados, con duración máxima de 30 días prorrogables por otros 30.",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 338,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "De acuerdo con el artículo 116.4 de la Constitución Española, ¿qué órgano y con qué mayoría declara el estado de sitio?",
+    "options": [
+      "El Gobierno por decreto acordado en Consejo de Ministros",
+      "El Congreso y el Senado en sesión conjunta por mayoría simple",
+      "La mayoría absoluta del Congreso de los Diputados, a propuesta exclusiva del Gobierno",
+      "El Rey mediante Real Decreto refrendado por el Presidente del Senado"
+    ],
+    "correct": 2,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 116.4 CE",
+    "explanation": "El estado de sitio es declarado por la mayoría absoluta del Congreso de los Diputados, a propuesta exclusiva del Gobierno.",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 339,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "Según el artículo 169 de la Constitución Española, ¿cuándo NO podrá iniciarse una reforma constitucional?",
+    "options": [
+      "Durante el último año de mandato ordinario de las Cortes Generales",
+      "En los periodos ordinarios de sesiones parlamentarias de verano",
+      "Mientras esté en tramitación una moción de censura constructiva",
+      "En tiempo de guerra o de vigencia de alguno de los estados previstos en el artículo 116"
+    ],
+    "correct": 3,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 169 CE",
+    "explanation": "El artículo 169 CE prohíbe iniciar la reforma constitucional en tiempo de guerra o durante la vigencia de los estados de alarma, excepción o sitio (art. 116).",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 340,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "Según el artículo 81.2 de la Constitución Española, la aprobación, modificación o derogación de las leyes orgánicas exige:",
+    "options": [
+      "Mayoría absoluta del Congreso en votación final sobre el conjunto",
+      "Mayoría simple en el Congreso y mayoría de tres quintos en ambas Cámaras",
+      "Mayoría de dos tercios del Congreso de los Diputados en primera y segunda lectura",
+      "Unanimidad de la Comisión Constitucional del Congreso y del Senado reunidos"
+    ],
+    "correct": 0,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 81.2 CE",
+    "explanation": "Las leyes orgánicas requieren mayoría absoluta del Congreso en una votación final sobre el conjunto del proyecto (art. 81.2 CE).",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 341,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "Conforme al artículo 18.2 de la Constitución Española, ninguna entrada o registro podrá hacerse en un domicilio sin consentimiento del titular o resolución judicial, salvo en caso de:",
+    "options": [
+      "Infracción administrativa grave",
+      "Flagrante delito",
+      "Requerimiento verbal de la autoridad municipal",
+      "Impago reiterado de tributos estatales"
+    ],
+    "correct": 1,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 18.2 CE",
+    "explanation": "El domicilio es inviolable; solo cabe entrada o registro con consentimiento del titular, resolución judicial o en caso de flagrante delito (art. 18.2 CE).",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 342,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "De acuerdo con el artículo 53.3 de la Constitución Española, los principios rectores de la política social y económica (Capítulo III del Título I):",
+    "options": [
+      "Son directamente exigibles mediante recurso de amparo ante el Tribunal Constitucional",
+      "Carecen de valor orientador para la práctica judicial ordinaria",
+      "Solo podrán ser alegados ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen",
+      "Vinculan exclusivamente a las entidades locales y nunca al legislador estatal"
+    ],
+    "correct": 2,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 53.3 CE",
+    "explanation": "El reconocimiento, respeto y protección de los principios del Capítulo III informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos, pero solo podrán ser alegados ante la Jurisdicción ordinaria conforme a las leyes que los desarrollen.",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 343,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Según el artículo 70 de la Ley 40/2015, ¿quién nombra a los Directores Insulares de la Administración General del Estado y por qué procedimiento?",
+    "options": [
+      "El Consejo de Ministros mediante Real Decreto acordado en sesión ordinaria",
+      "El Ministro competente en función pública mediante concurso de méritos específico",
+      "El Presidente del Cabildo o Consejo Insular por elección directa del pleno insular",
+      "El Delegado del Gobierno por libre designación entre funcionarios de carrera"
+    ],
+    "correct": 3,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 70 Ley 40/2015",
+    "explanation": "Los Directores Insulares son nombrados por el Delegado del Gobierno mediante libre designación entre funcionarios de carrera del Estado, CCAA o Entidades Locales (art. 70 Ley 40/2015).",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 344,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Conforme al artículo 9.2 de la Ley 40/2015, ¿cuál de las siguientes competencias NO puede ser objeto de delegación en ningún caso?",
+    "options": [
+      "La adopción de disposiciones de carácter general",
+      "La firma de contratos menores de suministro ordinario",
+      "La tramitación de expedientes internos de personal laboral",
+      "La gestión ordinaria de ayudas previamente convocadas"
+    ],
+    "correct": 0,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 9.2.b) Ley 40/2015",
+    "explanation": "El artículo 9.2 de la Ley 40/2015 prohíbe delegar, entre otras materias, la adopción de disposiciones de carácter general y la resolución de recursos en el órgano que dictó el acto impugnado.",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 345,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "De acuerdo con el artículo 9.5 de la Ley 40/2015, ¿pueden delegarse las competencias que ya se ejercen por delegación?",
+    "options": [
+      "Sí, siempre que el órgano delegante inicial no se oponga por escrito",
+      "No, salvo autorización expresa de una Ley",
+      "Sí, automáticamente cuando se trata de órganos del mismo Ministerio",
+      "Solo en casos de vacante o enfermedad del titular superior"
+    ],
+    "correct": 1,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 9.5 Ley 40/2015",
+    "explanation": "El artículo 9.5 establece que, salvo autorización expresa de una Ley, no podrán delegarse las competencias que se ejerzan por delegación (prohibición de subdelegación).",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 346,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Según el artículo 6.1 de la Ley 50/1997, del Gobierno, ¿quién acuerda la creación, modificación y supresión de las Comisiones Delegadas del Gobierno?",
+    "options": [
+      "El Ministro de la Presidencia mediante Orden Ministerial comunicada al Parlamento",
+      "Las Cortes Generales mediante Ley orgánica aprobada por mayoría absoluta",
+      "El Consejo de Ministros por Real Decreto a propuesta del Presidente",
+      "La Comisión General de Secretarios de Estado y Subsecretarios por acuerdo motivado"
+    ],
+    "correct": 2,
+    "law": "Ley 50/1997 del Gobierno",
+    "article": "Art. 6.1 Ley 50/1997",
+    "explanation": "Las Comisiones Delegadas del Gobierno se crean, modifican o suprimen por Real Decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno (art. 6.1 Ley 50/1997).",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 347,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Conforme al artículo 101.1 de la Constitución Española, el Gobierno cesa tras la celebración de elecciones generales, en los casos de pérdida de confianza parlamentaria previstos en la Constitución, o por:",
+    "options": [
+      "Acuerdo de la mayoría simple del Senado en debate presupuestario",
+      "Declaración del estado de alarma en todo el territorio nacional",
+      "Reprobación individual de un Vicepresidente en Comisión parlamentaria",
+      "Dimisión o fallecimiento de su Presidente"
+    ],
+    "correct": 3,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 101.1 CE",
+    "explanation": "El artículo 101.1 CE dispone que el Gobierno cesa tras elecciones generales, por pérdida de confianza constitucional o por dimisión o fallecimiento de su Presidente.",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 348,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Según el artículo 66 de la Ley 40/2015, los Directores Generales de un Departamento ministerial:",
+    "options": [
+      "Órganos directivos encargados de áreas homogéneas del Ministerio",
+      "Órganos superiores ministeriales equivalentes al rango de los Secretarios de Estado",
+      "Sustitutos automáticos del Presidente del Gobierno cuando este cesa o está en funciones",
+      "Cargos territoriales excluidos legalmente de recibir competencias por desconcentración"
+    ],
+    "correct": 0,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 66.1 Ley 40/2015",
+    "explanation": "Los Directores Generales son órganos directivos titulares de la gestión de áreas funcionalmente homogéneas del Ministerio (art. 66.1 Ley 40/2015).",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 349,
+    "block": "comun",
+    "topicId": 3,
+    "topic": "Tema 3: Personal Laboral y IV CUAGE",
+    "question": "Según el IV Convenio Único para el personal laboral de la AGE, ¿qué antigüedad continuada mínima exige la excedencia voluntaria por interés particular para el personal laboral fijo?",
+    "options": [
+      "Cinco años continuados inmediatamente anteriores a la solicitud en el sector público",
+      "Al menos un año continuado inmediatamente anterior en la AGE",
+      "Tres años de servicios efectivos acreditados previamente en empresa privada o pública",
+      "Seis meses completos computados desde la superación del periodo de prueba"
+    ],
+    "correct": 1,
+    "law": "IV Convenio Único para el personal laboral de la AGE (IV CUAGE)",
+    "article": "Art. 81 IV CUAGE",
+    "explanation": "A diferencia de los cinco años exigidos a funcionarios de carrera en el TREBEP, el IV CUAGE exige al personal laboral fijo al menos un año de antigüedad continuada inmediatamente anterior a la solicitud (con un mes de preaviso).",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 350,
+    "block": "comun",
+    "topicId": 3,
+    "topic": "Tema 3: Personal Laboral y IV CUAGE",
+    "question": "Según el artículo 75 del IV Convenio Único de la AGE, ¿cuántos días naturales de permiso retribuido corresponden por matrimonio del personal laboral?",
+    "options": [
+      "Diez días hábiles",
+      "Veinte días naturales",
+      "Quince días naturales",
+      "Siete días hábiles ampliables a diez"
+    ],
+    "correct": 2,
+    "law": "IV Convenio Único para el personal laboral de la AGE (IV CUAGE)",
+    "article": "Art. 75.a) IV CUAGE",
+    "explanation": "El artículo 75.a) del IV CUAGE fija quince días naturales de permiso retribuido en caso de matrimonio.",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 351,
+    "block": "comun",
+    "topicId": 3,
+    "topic": "Tema 3: Personal Laboral y IV CUAGE",
+    "question": "De acuerdo con el artículo 53.1.b) del Estatuto de los Trabajadores, al adoptar un despido por causas objetivas debe ponerse a disposición del trabajador simultáneamente a la comunicación escrita una indemnización de:",
+    "options": [
+      "Treinta y tres días por año con un tope máximo de veinticuatro mensualidades",
+      "Cuarenta y cinco días por año con un tope máximo de cuarenta y dos mensualidades",
+      "Doce días por año de servicio trabajados sin ningún límite de mensualidades",
+      "Veinte días por año de servicio con un máximo de doce mensualidades"
+    ],
+    "correct": 3,
+    "law": "Texto Refundido del Estatuto de los Trabajadores (TRLET / RD Leg 2/2015)",
+    "article": "Art. 53.1.b) ET",
+    "explanation": "El despido por causas objetivas conlleva una indemnización de 20 días de salario por año de servicio, con un máximo de 12 mensualidades (art. 53.1.b ET).",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 352,
+    "block": "comun",
+    "topicId": 3,
+    "topic": "Tema 3: Personal Laboral y IV CUAGE",
+    "question": "Conforme al artículo 14.3 del Estatuto de los Trabajadores, las situaciones de incapacidad temporal, nacimiento o adopción que afecten al trabajador durante el periodo de prueba:",
+    "options": [
+      "Interrumpen el cómputo del periodo de prueba siempre que se produzca acuerdo entre ambas partes",
+      "Extinguen automáticamente el contrato laboral sin indemnización",
+      "Anulan el periodo de prueba restante y convierten el contrato en indefinido ese día",
+      "Duplican automáticamente la duración inicial del periodo de prueba sin necesidad de pacto"
+    ],
+    "correct": 0,
+    "law": "Texto Refundido del Estatuto de los Trabajadores (TRLET / RD Leg 2/2015)",
+    "article": "Art. 14.3 ET",
+    "explanation": "Según el art. 14.3 ET, las situaciones de incapacidad temporal, nacimiento, adopción, guarda, acogimiento, riesgo durante embarazo o lactancia y violencia de género interrumpen el cómputo del periodo de prueba siempre que haya acuerdo entre ambas partes.",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 353,
+    "block": "comun",
+    "topicId": 3,
+    "topic": "Tema 3: Personal Laboral y IV CUAGE",
+    "question": "Según el artículo 47 del IV Convenio Único de la AGE, cuando la jornada laboral diaria sea continuada y tenga una duración de al menos seis horas, la pausa reglamentaria de treinta minutos:",
+    "options": [
+      "Debe recuperarse al final de la misma semana laboral",
+      "Se computará como trabajo efectivo",
+      "Solo se disfruta a petición expresa y no cuenta como jornada",
+      "Queda reservada al personal sujeto a turnos nocturnos"
+    ],
+    "correct": 1,
+    "law": "IV Convenio Único para el personal laboral de la AGE (IV CUAGE)",
+    "article": "Art. 47 IV CUAGE",
+    "explanation": "La pausa de 30 minutos durante la jornada continuada de al menos 6 horas se computa como trabajo efectivo (art. 47 IV CUAGE).",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 354,
+    "block": "comun",
+    "topicId": 4,
+    "topic": "Tema 4: Políticas de Igualdad y No Discriminación",
+    "question": "Según el artículo 45.2 de la Ley Orgánica 3/2007, ¿a partir de cuántas personas trabajadoras están obligadas las empresas a elaborar y aplicar un plan de igualdad?",
+    "options": [
+      "Más de doscientos cincuenta trabajadores",
+      "Cien o más trabajadores",
+      "Cincuenta o más trabajadores",
+      "Veinticinco o más trabajadores"
+    ],
+    "correct": 2,
+    "law": "Ley Orgánica 3/2007 para la igualdad efectiva de mujeres y hombres",
+    "article": "Art. 45.2 LO 3/2007",
+    "explanation": "El artículo 45.2 LO 3/2007 establece la obligatoriedad del plan de igualdad para las empresas de cincuenta o más trabajadores.",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 355,
+    "block": "comun",
+    "topicId": 4,
+    "topic": "Tema 4: Políticas de Igualdad y No Discriminación",
+    "question": "De conformidad con el artículo 15.1 de la Ley 4/2023, las empresas de más de cincuenta personas trabajadoras deben contar con un conjunto planificado de medidas para la igualdad LGTBI que incluya:",
+    "options": [
+      "Un registro nominal específico de orientación sexual en los expedientes personales",
+      "Cuotas obligatorias mínimas del veinte por ciento reservadas en cada categoría",
+      "Una comisión arbitral vinculante dependiente del Ministerio del Interior y Justicia",
+      "Un protocolo de actuación frente al acoso o violencia hacia personas LGTBI"
+    ],
+    "correct": 3,
+    "law": "Ley 4/2023 LGTBI y Trans",
+    "article": "Art. 15.1 Ley 4/2023",
+    "explanation": "Las empresas de más de 50 personas trabajadoras deben implantar medidas planificadas pactadas en negociación colectiva incluyendo un protocolo frente al acoso o violencia contra personas LGTBI (art. 15.1 Ley 4/2023).",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 356,
+    "block": "comun",
+    "topicId": 4,
+    "topic": "Tema 4: Políticas de Igualdad y No Discriminación",
+    "question": "Conforme al artículo 21.1 de la Ley Orgánica 1/2004, entre los derechos laborales específicos reconocidos a la trabajadora víctima de violencia de género figura:",
+    "options": [
+      "La reducción o reordenación de su tiempo de trabajo, la movilidad geográfica, el cambio de centro y la suspensión con reserva de puesto",
+      "La exención permanente de cualquier evaluación del desempeño durante toda su vida laboral",
+      "El ascenso automático de grupo profesional sin proceso selectivo",
+      "La sustitución forzosa del centro de trabajo sin solicitud de la afectada"
+    ],
+    "correct": 0,
+    "law": "Ley Orgánica 1/2004 de Medidas de Protección Integral contra la Violencia de Género",
+    "article": "Art. 21.1 LO 1/2004",
+    "explanation": "El artículo 21.1 LO 1/2004 reconoce el derecho a la reducción o reordenación del tiempo de trabajo, movilidad geográfica, cambio de centro, adaptación del puesto y suspensión con reserva.",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 357,
+    "block": "comun",
+    "topicId": 4,
+    "topic": "Tema 4: Políticas de Igualdad y No Discriminación",
+    "question": "Según el artículo 2.m) del RDL 1/2013 (Texto Refundido de Derechos de las Personas con Discapacidad), ¿qué son los «ajustes razonables»?",
+    "options": [
+      "Subvenciones económicas directas destinadas a sustituir la jornada completa",
+      "Las modificaciones y adaptaciones necesarias y adecuadas del ambiente físico, social y actitudinal que no impongan una carga desproporcionada o indebida",
+      "Exclusiones preventivas del puesto cuando existan barreras arquitectónicas",
+      "Permisos no retribuidos obligatorios para realizar rehabilitación médica"
+    ],
+    "correct": 1,
+    "law": "RDL 1/2013 TRLGDPD",
+    "article": "Art. 2.m) RDL 1/2013",
+    "explanation": "Los ajustes razonables son las modificaciones y adaptaciones necesarias y adecuadas a las necesidades específicas de cada caso para garantizar igualdad de condiciones sin carga desproporcionada.",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 358,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "Conforme al artículo 16.2 de la Ley Orgánica 4/2015 de Protección de la Seguridad Ciudadana, cuando no fuere posible lograr la identificación y deban requerirse dependencias policiales, la práctica de las diligencias de identificación no podrá superar en ningún caso:",
+    "options": [
+      "Las veinticuatro horas desde la llegada al puesto",
+      "Las doce horas prorrogables judicialmente",
+      "Las seis horas",
+      "Las dos horas en horario diurno y cuatro en horario nocturno"
+    ],
+    "correct": 2,
+    "law": "Ley Orgánica 4/2015",
+    "article": "Art. 16.2 LO 4/2015",
+    "explanation": "El desplazamiento a dependencias policiales a efectos exclusivos de identificación no puede prolongarse más allá del tiempo estrictamente necesario ni superar en ningún caso las 6 horas.",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 359,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "En un puesto de control de accesos de una dependencia oficial, si una persona con discapacidad visual acude acompañada de su perro de asistencia acreditado:",
+    "options": [
+      "Deberá dejar al animal en el vestíbulo exterior junto al puesto de vigilancia",
+      "Solo podrá acceder los martes y jueves dentro del horario reducido de registro",
+      "Precisa autorización previa por escrito de la Subsecretaría del departamento ministerial",
+      "Accede al edificio con el perro y recibe indicaciones verbales o guiado"
+    ],
+    "correct": 3,
+    "law": "RDL 1/2013 TRLGDPD",
+    "article": "Accesibilidad y Perros de Asistencia",
+    "explanation": "La normativa estatal y autonómica sobre accesibilidad garantiza el libre acceso de personas con discapacidad acompañadas de perros de asistencia o guía a los edificios públicos.",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 360,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "En el registro de visitantes de un edificio administrativo o instalación oficial, ¿qué criterio debe observarse respecto a la exhibición de listados o libros de visitas sobre el mostrador?",
+    "options": [
+      "Mantener ocultos los datos personales ya anotados frente a terceros visitantes en aplicación del principio de confidencialidad y protección de datos",
+      "Colocar el libro abierto hacia el exterior para que cada ciudadano compruebe quién entró antes",
+      "Fotocopiar obligatoriamente el documento de identidad completo sin custodia y apilarlo en la mesa",
+      "Publicar el registro semanal de visitas en el tablón del vestíbulo"
+    ],
+    "correct": 0,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Protección de Datos en Registro de Visitas",
+    "explanation": "Para cumplir con el deber de confidencialidad e integridad de datos personales, el personal de recepción nunca debe dejar visibles los datos de visitantes anteriores a quien acude después.",
+    "sourceType": "original_propia"
+  },
+  {
+    "id": 361,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "Si una persona visitante intenta acceder a una zona de acceso restringido alegando que ya ha estado allí en ocasiones anteriores y sin tarjeta acreditativa:",
+    "options": [
+      "Se le franqueará el paso inmediatamente por deferencia hacia visitas frecuentes",
+      "Se impide el acceso hasta verificar identidad, confirmar cita y dar acreditación",
+      "Se le entregará una llave maestra temporal para que suba directamente al despacho",
+      "Se le pedirá únicamente que deje anotado un teléfono particular en un papel suelto"
+    ],
+    "correct": 1,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Protocolo de Control de Accesos E1",
+    "explanation": "La reiteración de visitas previas no exime del control de acceso: debe verificarse la identidad, confirmarse la cita o autorización del destino y entregarse acreditación visible.",
+    "sourceType": "original_propia"
+  },
+  {
+    "id": 362,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "En la atención presencial a una persona usuaria que acude visiblemente alterada o formulando una queja en el punto de recepción, ¿qué pauta de actuación corresponde al personal E1?",
+    "options": [
+      "Reprocharle su tono de voz en público antes de dejarle hablar",
+      "Ignorarla hasta que abandone el mostrador voluntariamente",
+      "Mantener la calma y un tono sereno, practicar escucha activa sin interrupciones y orientarla hacia la unidad competente o formulario de quejas",
+      "Discutir los argumentos jurídicos del caso como si fuera órgano resolutorio"
+    ],
+    "correct": 2,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Atención a la Ciudadanía E1",
+    "explanation": "Ante visitantes alterados, el personal de recepción mantiene actitud calmada, escucha activa y respeto, canalizando la consulta o queja hacia la unidad competente.",
+    "sourceType": "original_propia"
+  },
+  {
+    "id": 363,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "Si al finalizar la jornada en recepción queda sin recoger una tarjeta de visitante cuyo titular aún figura como «dentro» en el registro de accesos:",
+    "options": [
+      "Se tachará la anotación de entrada sin comprobar nada para cuadrar el parte",
+      "Se esperará al lunes siguiente sin avisar a nadie",
+      "Se archivará el parte como cerrado por rutina al apagar las luces",
+      "Se comunicará de inmediato al responsable de seguridad o vigilancia para comprobar si permanece alguien en las instalaciones antes del cierre"
+    ],
+    "correct": 3,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Cierre Diario de Control de Accesos",
+    "explanation": "Una acreditación de visitante sin devolver indica posible permanencia dentro del inmueble; antes de cerrar el centro debe verificarse mediante el servicio de seguridad.",
+    "sourceType": "original_propia"
+  },
+  {
+    "id": 364,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "Conforme al artículo 21.1.b) de la Ley 43/2010 del Servicio Postal Universal, el peso máximo de los paquetes postales incluidos en el ámbito del servicio postal universal es de:",
+    "options": [
+      "Veinte kilogramos",
+      "Diez kilogramos",
+      "Veinticinco kilogramos",
+      "Treinta kilogramos"
+    ],
+    "correct": 0,
+    "law": "Ley 43/2010 del Servicio Postal Universal",
+    "article": "Art. 21.1.b) Ley 43/2010",
+    "explanation": "Mientras las cartas tienen un límite de 2 kg, los paquetes postales en el servicio postal universal alcanzan hasta 20 kg (art. 21.1.b Ley 43/2010).",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 365,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "Según las disposiciones técnicas derivadas del Real Decreto 487/1997 y la Guía Técnica del INSST sobre manipulación manual de cargas, ¿cuál es el peso máximo recomendado con carácter general en condiciones ideales de levantamiento?",
+    "options": [
+      "Quince kilogramos máximos para todo el personal trabajador sin excepciones",
+      "Veinticinco kilogramos generales (15 kg para proteger a la mayoría)",
+      "Treinta y cinco kilogramos sin ayuda mecánica en cualquier postura laboral",
+      "Cincuenta kilogramos siempre que se empleen guantes de protección lumbar"
+    ],
+    "correct": 1,
+    "law": "Real Decreto 487/1997",
+    "article": "Anexo RD 487/1997 y Guía INSST",
+    "explanation": "La Guía Técnica del RD 487/1997 fija 25 kg como referencia general para no entrañar riesgo dorsolumbar en condiciones ideales (15 kg para proteger a la mayor parte de la población expuesta).",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 366,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "Al recepcionar un paquete externo cuyo embalaje presenta rotura manifiesta, humedad o signos de haber sido manipulado, ¿qué debe hacer el personal auxiliar de recepción antes de firmar el albarán al repartidor?",
+    "options": [
+      "Firmar el albarán «conforme» sin notas y abrir el bulto en solitario para comprobar el daño",
+      "Tirar el embalaje roto en el acto y guardar el contenido suelto",
+      "Dejar constancia expresa por escrito de la anomalía o reserva en el albarán de entrega (o rechazarlo si procede) y avisar al destinatario o responsable",
+      "Esperar dos días hábiles antes de anotar la recepción en el libro"
+    ],
+    "correct": 2,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Recepción de Paquetería con Daños",
+    "explanation": "La firma sin reservas presume entrega en buen estado; ante desperfectos visibles hay que consignar reserva expresa en el albarán o dispositivo de entrega antes de aceptarlo.",
+    "sourceType": "original_propia"
+  },
+  {
+    "id": 367,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "En la gestión de la valija oficial interna entre sedes y centros del organismo, ¿qué elemento acredita la trazabilidad de la saca cerrada durante el trayecto?",
+    "options": [
+      "Una etiqueta adhesiva reutilizada de envíos anteriores sin firma en origen",
+      "Un aviso verbal transmitido directamente por el conductor al llegar al portal",
+      "El sello postal ordinario adherido en el lateral izquierdo del asa del maletín",
+      "Precinto numerado de seguridad junto con su hoja de ruta o albarán"
+    ],
+    "correct": 3,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Custodia de Valija Oficial E1",
+    "explanation": "La valija oficial circula cerrada mediante precinto numerado e identificada por hoja de ruta o albarán de control entre unidades emisora y receptora.",
+    "sourceType": "original_propia"
+  },
+  {
+    "id": 368,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "Según el Real Decreto 486/1997 (Anexo I), durante el almacenamiento temporal de cajas y paquetes recibidos en el área de conserjería o muelle:",
+    "options": [
+      "Deben ubicarse en zona habilitada sin obstruir pasillos, vías de evacuación ni el acceso a extintores o cuadros eléctricos",
+      "Se apilarán preferentemente junto a las puertas de emergencia para tenerlos cerca de la salida",
+      "Pueden superar libremente cualquier altura si se apoyan contra la pared del pasillo",
+      "Se colocarán sobre las rejillas de ventilación para evitar humedad en el suelo"
+    ],
+    "correct": 0,
+    "law": "Real Decreto 486/1997",
+    "article": "Anexo I.A.2 y Anexo I.A.10 RD 486/1997",
+    "explanation": "El RD 486/1997 exige mantener despejadas en todo momento las vías de evacuación, salidas y equipos de emergencia, evitando pilas inestables o que obstaculicen el paso.",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 369,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "En la preparación de un envío de paquetería con varios objetos pesados y documentación en una misma caja, el acondicionamiento correcto exige:",
+    "options": [
+      "Colocar los objetos más pesados arriba para que el fondo no roce con el suelo",
+      "Situar el material más pesado en la base, usar material de relleno para inmovilizar el contenido y precintar en forma de H las solapas",
+      "Dejar huecos libres en el interior para aligerar el volumen total",
+      "Atar únicamente con cinta de papel simple en la solapa central superior"
+    ],
+    "correct": 1,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Embalaje de Paquetería E1",
+    "explanation": "Colocar el peso en la base estabiliza el centro de gravedad, el material amortiguador evita golpes internos y el precintado en H sella uniones y aristas.",
+    "sourceType": "original_propia"
+  },
+  {
+    "id": 370,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "Al transportar cajas apiladas en un carro auxiliar hacia distintas plantas del edificio, ¿qué norma básica de seguridad y conservación de carga debe aplicarse?",
+    "options": [
+      "Tirar del carro de espaldas para controlar mejor los marcos de puertas",
+      "Apilar por encima de la línea de visión para hacer menos viajes",
+      "Empujar el carro hacia delante manteniendo siempre visibilidad del recorrido y colocar las cargas más pesadas en la bandeja inferior",
+      "Bajar tramos cortos de escalera cargando el carro a pulso con las cajas sueltas"
+    ],
+    "correct": 2,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Transporte Interno con Carros E1",
+    "explanation": "Por ergonomía y prevención de choques/atrapamientos, los carros deben empujarse (no tirarse) manteniendo visibilidad completa sobre la carga.",
+    "sourceType": "original_propia"
+  },
+  {
+    "id": 371,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "En la serie A de la norma ISO 216 (DIN 476), ¿qué dimensiones exactas corresponden al formato DIN A2?",
+    "options": [
+      "297 x 420 mm",
+      "594 x 841 mm",
+      "148 x 210 mm",
+      "420 x 594 mm"
+    ],
+    "correct": 3,
+    "law": "Norma ISO 216 / DIN 476",
+    "article": "Serie Principal ISO 216",
+    "explanation": "A0 = 841x1189; A1 = 594x841; A2 = 420x594; A3 = 297x420; A4 = 210x297; A5 = 148x210 mm.",
+    "sourceType": "original_propia",
+    "isTrap": true
+  },
+  {
+    "id": 372,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "Si en una fotocopiadora se desea reducir exactamente un documento original de formato DIN A3 a formato DIN A4 manteniendo la proporción completa, ¿qué porcentaje de escala debe seleccionarse?",
+    "options": [
+      "71 % (1 / √2 ≈ 0,707)",
+      "50 % (la mitad lineal)",
+      "65 % (factor estándar de archivo)",
+      "84 % (reducción proporcional de margen)"
+    ],
+    "correct": 0,
+    "law": "Norma ISO 216 / DIN 476",
+    "article": "Relación de Aspecto √2 en Reprografía",
+    "explanation": "Aunque la superficie de A4 es el 50% de A3, cada lado se reduce en proporción 1/√2 ≈ 70,7% (71% en copiadoras); ampliar A4 a A3 es √2 ≈ 141%.",
+    "sourceType": "original_propia",
+    "isTrap": true
+  },
+  {
+    "id": 373,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "De acuerdo con la norma ISO 216 sobre sobres y carpetas normalizadas de la serie C, ¿qué sobre está diseñado específicamente para albergar un documento DIN A4 sin necesidad de doblarlo?",
+    "options": [
+      "Sobre C5",
+      "Sobre C4",
+      "Sobre C6",
+      "Sobre DL americano"
+    ],
+    "correct": 1,
+    "law": "Norma ISO 216 / DIN 476",
+    "article": "Serie C para Sobres",
+    "explanation": "La serie C aloja al formato homólogo de la serie A sin plegar: C4 (229 x 324 mm) admite A4 (210 x 297 mm) entero; C5 admite A4 doblado por la mitad (A5); C6 admite A4 doblado en cuatro (A6); DL admite A4 en tercios.",
+    "sourceType": "original_propia",
+    "isTrap": true
+  },
+  {
+    "id": 374,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "Conforme a la norma técnica DIN 66399 sobre destrucción de documentos en papel, ¿qué grado de corte ofrecen los niveles altos para documentación confidencial frente a las destructoras básicas de corte en tiras?",
+    "options": [
+      "Nivel P-1 con tiras longitudinales de 12 milímetros",
+      "Destrucción en dos mitades con cizalla manual",
+      "Corte cruzado o en partículas pequeñas (niveles P-3, P-4 o superiores), que impide reconstruir el texto",
+      "Perforado en cuatro taladros antes de desechar la hoja"
+    ],
+    "correct": 2,
+    "law": "Norma DIN 66399",
+    "article": "Clases de Protección y Niveles P DIN 66399",
+    "explanation": "Las destructoras P-1 y P-2 cortan en tiras largas más fáciles de reconstruir; para datos confidenciales/personales (clase 2 de protección) DIN 66399 exige al menos nivel P-3 o P-4 en partículas.",
+    "sourceType": "original_propia"
+  },
+  {
+    "id": 375,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "En encuadernación de documentos oficiales impresos a doble cara, ¿cuál es el método más aconsejable si se prevé actualizar, sustituir o intercalar páginas concretas con posterioridad?",
+    "options": [
+      "Encuadernación térmica encolada definitiva con tapa rígida",
+      "Cosido rústico con lomo fresado y encolado en caliente",
+      "Encuadernación cartoné rígida con lomo plano no manipulable",
+      "Canutillo plástico abrible o sistema de anillas reutilizable"
+    ],
+    "correct": 3,
+    "law": "Buenas Prácticas de Reprografía y Encuadernación E1",
+    "article": "Sistemas de Encuadernación Reversibles",
+    "explanation": "El canutillo de plástico permite abrir las púas y añadir o cambiar hojas sin dañar el documento, a diferencia de la espiral cerrada o la encuadernación térmica/fresada encolada.",
+    "sourceType": "original_propia"
+  },
+  {
+    "id": 376,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "En trabajos de reprografía diaria de oficina, ¿cuál es el gramaje estándar habitual del papel multifunción A4 empleado para copias, borradores y escritos administrativos ordinarios?",
+    "options": [
+      "80 gramos por metro cuadrado (80 g/m²)",
+      "40 gramos por metro cuadrado (papel biblia)",
+      "180 gramos por metro cuadrado (gramaje estándar de cartulina)",
+      "300 gramos por metro cuadrado (gramaje de carpeta rígida)"
+    ],
+    "correct": 0,
+    "law": "Buenas Prácticas de Reprografía y Encuadernación E1",
+    "article": "Gramaje de Soportes de Papel",
+    "explanation": "El papel estándar de oficina es de 80 g/m²; a partir de ~160–180 g/m² suele considerarse cartulina y por encima de 250–300 g/m² se emplea para portadas/cubiertas.",
+    "sourceType": "original_propia"
+  },
+  {
+    "id": 377,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "Si al retirar un juego de documentos recién impresos en una máquina multifunción compartida aparece un documento ajeno de carácter reservado olvidado en la bandeja de salida:",
+    "options": [
+      "Se deja encima de la papelera abierta para que lo vea quien pase",
+      "Se protege su confidencialidad evitando leerlo o difundirlo y se entrega en mano a su titular o al responsable del equipo o unidad",
+      "Se utiliza el reverso de esas hojas como papel sucio para borradores",
+      "Se escanea y reenvía por correo general preguntando de quién es"
+    ],
+    "correct": 1,
+    "law": "Buenas Prácticas de Reprografía y Encuadernación E1",
+    "article": "Confidencialidad en Equipos de Impresión",
+    "explanation": "Nunca se debe usar papel impreso con datos como papel de borrador ni exponer documentos olvidados: se custodia y entrega discretamente al propietario o responsable.",
+    "sourceType": "original_propia"
+  },
+  {
+    "id": 378,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "Según el artículo 31 del Reglamento Postal (RD 1829/1999), para que surta fecha fehaciente de presentación un escrito dirigido por un ciudadano a un órgano de las Administraciones Públicas a través de Correos, ¿cómo debe presentarse?",
+    "options": [
+      "Cerrado herméticamente con lacre sin exhibir el contenido al empleado postal",
+      "Por correo ordinario depositado directamente en cualquier buzón callejero exterior",
+      "En sobre abierto para sellar fecha, oficina y hora en la primera hoja",
+      "Mediante tarjeta postal sin certificado ni acuse formal de entrega"
+    ],
+    "correct": 2,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 31 RD 1829/1999",
+    "explanation": "El artículo 31 RD 1829/1999 exige presentar la solicitud en sobre abierto para que el empleado postal selle en la cabecera de la primera hoja oficina, fecha, lugar, hora y minuto antes de cerrarlo.",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 379,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "Conforme al artículo 41.5 de la Ley 39/2015 y el artículo 43.a) del Reglamento Postal (RD 1829/1999), si una notificación en papel es rechazada expresamente por el interesado o su representante en el domicilio:",
+    "options": [
+      "Debe repetirse necesariamente un segundo intento a los tres días hábiles",
+      "Se deja la carta sin firma debajo de la puerta del portal",
+      "Se suspende indefinidamente el procedimiento administrativo sancionador",
+      "No procede un segundo intento; se hace constar por escrito el rechazo con las circunstancias del intento y se tiene por efectuado el trámite"
+    ],
+    "correct": 3,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 43.a) RD 1829/1999 / Art. 41.5 Ley 39/2015",
+    "explanation": "Cuando la notificación es rehusada/rechazada por el interesado o representante, no procede segundo intento (art. 43.a RD 1829/1999): se documenta el rechazo y el trámite se tiene por efectuado (art. 41.5 Ley 39/2015).",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 380,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "De acuerdo con el artículo 41.2 del RD 1829/1999 y el artículo 42.2 de la Ley 39/2015, si al entregar una notificación domiciliaria no está el interesado y abre la puerta un familiar de doce años:",
+    "options": [
+      "No puede hacerse cargo válidamente de la notificación, pues la normativa exige ser mayor de catorce años",
+      "Puede recogerla válidamente siempre que sepa leer y escribir su nombre",
+      "Se le entrega solo si aporta autorización notarial previa",
+      "Puede hacerse cargo si tiene más de diez años y reside en la vivienda"
+    ],
+    "correct": 0,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 41.2 RD 1829/1999 / Art. 42.2 Ley 39/2015",
+    "explanation": "En ausencia del interesado en su domicilio, solo puede hacerse cargo válidamente cualquier persona mayor de 14 años que se encuentre en él y haga constar su identidad.",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 381,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "Según el artículo 43 del Reglamento Postal (RD 1829/1999), ¿en cuál de los siguientes supuestos SÍ procede realizar un segundo intento de entrega domiciliaria de una notificación administrativa?",
+    "options": [
+      "Cuando conste que la dirección indicada es incorrecta",
+      "Cuando al primer intento nadie se encuentre presente para hacerse cargo de la notificación",
+      "Cuando el destinatario de la notificación haya fallecido",
+      "Cuando el interesado rechace expresamente la notificación ante el empleado postal"
+    ],
+    "correct": 1,
+    "law": "Real Decreto 1829/1999",
+    "article": "Arts. 42 y 43 RD 1829/1999",
+    "explanation": "Dirección incorrecta, destinatario desconocido, fallecido o notificación rehusada excluyen el segundo intento (art. 43). Cuando simplemente no hay nadie presente en el primer intento, procede repetirlo una vez dentro de los 3 días siguientes (art. 42).",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 382,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "De acuerdo con el artículo 21.1 de la Ley 43/2010 del Servicio Postal Universal, ¿qué servicios accesorios deben formar parte necesariamente del servicio postal universal respecto a cartas y paquetes?",
+    "options": [
+      "Únicamente el envío ordinario sin posibilidad de trazabilidad",
+      "El servicio de mensajería urgente privada puerta a puerta en el mismo día",
+      "La prestación de los servicios de certificado y valor declarado",
+      "El transporte refrigerado de muestras biológicas y mercancías perecederas"
+    ],
+    "correct": 2,
+    "law": "Ley 43/2010 del Servicio Postal Universal",
+    "article": "Art. 21.1 Ley 43/2010",
+    "explanation": "El último inciso del artículo 21.1 Ley 43/2010 determina que el servicio postal universal incluirá igualmente los servicios de certificado y valor declarado accesorios de cartas y paquetes.",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 383,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "En materia de franqueo de correspondencia (artículo 28 del Reglamento Postal, RD 1829/1999), el «franqueo pagado» utilizado habitualmente por grandes remitentes como la Administración se identifica en el sobre mediante:",
+    "options": [
+      "Sellos postales adhesivos recortados y pegados manualmente en cada esquina inferior",
+      "Un sello verde de correo aéreo internacional en todos los envíos administrativos",
+      "La ausencia total de cualquier marca, timbre o inscripción exterior en el sobre",
+      "Cajetín o indicación impresa concertada para depósito en oficina"
+    ],
+    "correct": 3,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 28 RD 1829/1999",
+    "explanation": "El franqueo pagado permite el depósito masivo de envíos sin adherir sellos individuales, sustituyéndolos por un cajetín o indicación impresa concertada con el operador postal.",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 384,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "Conforme a las Condiciones Generales de Correos y normas del Reglamento Postal para la línea de cartas en forma de sobre o tarjeta postal, ¿cuáles son las dimensiones MÍNIMAS admisibles?",
+    "options": [
+      "14 x 9 centímetros",
+      "21 x 15 centímetros",
+      "10 x 5 centímetros",
+      "17 x 10 centímetros"
+    ],
+    "correct": 0,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 13.5 RD 1829/1999 / Dimensiones Cartas",
+    "explanation": "Para cartas y tarjetas postales en formato rectangular las dimensiones mínimas estándar son 14 x 9 cm (tolerancia +/- 2 mm); en formato rollo/tubo la mínima es L + 2D = 17 cm con dimensión mayor >= 10 cm.",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 385,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "En relación con las notificaciones por medios electrónicos reguladas en el artículo 43.2 de la Ley 39/2015, ¿cuándo se entienden rechazadas si el interesado tiene obligación de relacionarse electrónicamente y no accede a su contenido?",
+    "options": [
+      "Al transcurrir cinco días hábiles desde la firma electrónica de la resolución",
+      "Diez días naturales desde su puesta a disposición sin acceso al contenido",
+      "A los quince días hábiles contados desde la publicación en el tablón municipal",
+      "Transcurridas setenta y dos horas desde el envío del aviso informativo al correo electrónico"
+    ],
+    "correct": 1,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 43.2 Ley 39/2015 (Notificación Electrónica)",
+    "explanation": "Cuando la notificación electrónica es obligatoria o fue elegida, se entiende rechazada tras transcurrir 10 días naturales desde su puesta a disposición sin acceso al contenido.",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 386,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "Según el artículo 44 de la Ley 39/2015 sobre notificación infructuosa, cuando los interesados en un procedimiento sean desconocidos, se ignore el lugar o intentada la notificación no se hubiese podido practicar:",
+    "options": [
+      "El expediente se archiva automáticamente por caducidad al día siguiente",
+      "Basta con colgar una copia en el tablón interior del edificio del organismo",
+      "La notificación se hará por medio de un anuncio publicado en el «Boletín Oficial del Estado»",
+      "Se remite por burofax al último domicilio aunque conste derribado"
+    ],
+    "correct": 2,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 44 Ley 39/2015 (TEU)",
+    "explanation": "Cuando la notificación domiciliaria o conocida resulta infructuosa o los interesados son desconocidos, es preceptiva la publicación de anuncio en el BOE (Tablón Edictal Único).",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 387,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "Si al clasificar el correo de entrada en un centro del Ministerio de Defensa aparece una carta particular nominativa dirigida por su nombre propio a un empleado del centro acompañada de la palabra «Personal» o «Confidencial»:",
+    "options": [
+      "El auxiliar debe abrirla con abrecartas y sellar cada folio interior en el registro",
+      "Se deposita abierta en la bandeja general de asuntos comunes del negociado",
+      "Se devuelve a Correos automáticamente por no citar el número de unidad",
+      "Está prohibido abrirla por respeto al secreto de las comunicaciones (art. 18.3 CE), debiendo entregarse cerrada al destinatario"
+    ],
+    "correct": 3,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 18.3 CE / Correspondencia Nominativa",
+    "explanation": "La correspondencia dirigida personalmente a un titular o marcada como confidencial está amparada por el art. 18.3 CE: nunca se abre en registro de entrada y se entrega cerrada en mano.",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 388,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "Conforme al artículo 22.1 de la Ley 43/2010, la obligación de los operadores designados de no interrumpir ni suspender el servicio postal universal salvo fuerza mayor responde al principio de:",
+    "options": [
+      "Continuidad",
+      "Equidad tarifaria",
+      "Neutralidad tecnológica",
+      "Subsidiariedad territorial"
+    ],
+    "correct": 0,
+    "law": "Ley 43/2010 del Servicio Postal Universal",
+    "article": "Art. 22.1 Ley 43/2010",
+    "explanation": "El artículo 22.1 enumera equidad, no discriminación, continuidad, buena fe y adaptación a las necesidades de los usuarios; la continuidad prohíbe interrupciones salvo fuerza mayor.",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 389,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "Según el artículo 4 de la Ley 9/1968 sobre Secretos Oficiales, ¿qué órganos ostentan en exclusiva la competencia para clasificar una materia como «secreto» o «reservado»?",
+    "options": [
+      "Cualquier Subsecretario o Director General dentro de su área ministerial",
+      "Exclusivamente Consejo de Ministros y Junta de Jefes de Estado Mayor",
+      "Los Delegados del Gobierno en las distintas Comunidades Autónomas del Estado",
+      "El Congreso de los Diputados y el Defensor del Pueblo mediante acuerdo conjunto"
+    ],
+    "correct": 1,
+    "law": "Decreto 242/1969",
+    "article": "Art. 4 Ley 9/1968 / Reglamento Secretos Oficiales",
+    "explanation": "Tras la reforma de la Ley 48/1978, la facultad de clasificar materias conforme a la Ley 9/1968 corresponde exclusivamente al Consejo de Ministros y a la Junta de Jefes de Estado Mayor.",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 390,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "Conforme al artículo 14 del Decreto 242/1969 (Reglamento de Secretos Oficiales), ¿cómo deberá custodiarse como mínimo la documentación o material clasificado como «reservado»?",
+    "options": [
+      "En bandejas abiertas sobre la mesa del despacho bajo llave general del pasillo",
+      "En carpetas de cartón sin cierre dentro del archivo ordinario común",
+      "En condiciones equivalentes al grado secreto o en armarios-archivadores metálicos equipados con barras de cierre en acero y candado cambiable tipo combinación",
+      "En estanterías abiertas del cuarto de reprografía debidamente etiquetado"
+    ],
+    "correct": 2,
+    "law": "Decreto 242/1969",
+    "article": "Art. 14 Decreto 242/1969",
+    "explanation": "El artículo 14 exige guardar el material «reservado» como el «secreto» o, como mínimo, en armarios metálicos con barras de cierre de acero y candado cambiable de combinación.",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 391,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "Según el artículo 15 del Decreto 242/1969, ¿con qué periodicidad mínima ordinaria deben cambiarse las combinaciones de las cerraduras de los equipos que custodian materias clasificadas?",
+    "options": [
+      "Cada cinco años naturales completos desde su instalación en oficina",
+      "Únicamente cuando se averíe o sustituya la puerta blindada del armero",
+      "Cada mes por el ordenanza de turno destinado en el registro",
+      "Al menos una vez al año"
+    ],
+    "correct": 3,
+    "law": "Decreto 242/1969",
+    "article": "Art. 15.D) Decreto 242/1969",
+    "explanation": "El artículo 15 del Reglamento obliga a cambiar la combinación como mínimo una vez al año, así como cuando se traslade o retire el visado a quien la conozca o tras reparación.",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 392,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "Conforme al artículo 16 del Decreto 242/1969, en los documentos encuadernados clasificados como libros o folletos, ¿dónde debe constar visiblemente marcada la clasificación asignada?",
+    "options": [
+      "En el exterior de la cubierta frontal, página del título, primera página, última página y contracubierta",
+      "Exclusivamente en el margen inferior del índice final",
+      "Solo en una pegatina removible del embalaje de plástico",
+      "Únicamente en la contraportada trasera para no llamar la atención"
+    ],
+    "correct": 0,
+    "law": "Decreto 242/1969",
+    "article": "Art. 16 Decreto 242/1969",
+    "explanation": "El artículo 16 determina que la clasificación debe figurar estampillada en la cubierta frontal exterior, página de título, primera y última página y contracubierta.",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 393,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "Si durante un recado oficial en el exterior para entregar documentación administrativa el empleado E1 sufre un contratiempo de transporte que le impide llegar antes del cierre de la oficina destinataria:",
+    "options": [
+      "Dejará el sobre oficial en un establecimiento cercano para recogerlo al día siguiente",
+      "Custodiará personalmente la documentación sin abandonarla y contactará de inmediato con su unidad de origen para recibir instrucciones de retorno o custodia segura",
+      "Llevará el maletín oficial a su domicilio particular durante todo el fin de semana sin avisar",
+      "Introducirá los documentos administrativos urgentes por debajo de la persiana cerrada del edificio"
+    ],
+    "correct": 1,
+    "law": "TREBEP / Código de Conducta",
+    "article": "Arts. 52–54 TREBEP y Custodia de Recados E1",
+    "explanation": "La custodia de documentos públicos es personal e indelegable: ante cualquier incidencia en ruta se mantiene bajo control directo del portador y se avisa de inmediato al superior.",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 394,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "Al efectuar la entrega en mano de un documento o expediente en otro organismo oficial durante un recado externo, ¿qué comprobante debe recabar siempre el personal de servicios auxiliares antes de marcharse?",
+    "options": [
+      "Un saludo cordial del conserje de la planta baja al entregar el sobre",
+      "La confirmación verbal de que ya lo tramitarán a lo largo de la semana",
+      "Sello de registro o recibí firmado con fecha e identidad",
+      "Una fotografía privada hecha con el teléfono móvil dentro del despacho interior"
+    ],
+    "correct": 2,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Acuse de Entrega en Recados Externos E1",
+    "explanation": "Todo recado documental debe quedar acreditado mediante sello o recibí firmado con fecha e identificación del receptor para garantizar trazabilidad.",
+    "sourceType": "original_propia"
+  },
+  {
+    "id": 395,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "Según el Anexo I (Sección 1.ª, apartado 4) del Reglamento de Instalaciones de Protección contra Incendios (RD 513/2017), ¿a qué altura debe situarse la parte superior de los extintores portátiles fijados en paramentos verticales?",
+    "options": [
+      "A menos de 40 cm del suelo para facilitar el arrastre",
+      "Por encima de 1,90 m para evitar golpes con carros",
+      "A ras del techo en soportes colgantes",
+      "Entre 80 cm y 120 cm sobre el suelo"
+    ],
+    "correct": 3,
+    "law": "Real Decreto 513/2017",
+    "article": "Anexo I.1.4 RD 513/2017 (RIPCI)",
+    "explanation": "El vigente RIPCI (RD 513/2017) fija que la parte superior del extintor portátil quede situada entre 80 cm y 120 cm sobre el suelo y a un recorrido horizontal máximo de 15 m desde cualquier origen de evacuación.",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 396,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "Conforme al Anexo I del RD 513/2017 (RIPCI), ¿cuál es el recorrido máximo horizontal desde cualquier punto del sector de incendio considerado origen de evacuación hasta el extintor portátil más próximo?",
+    "options": [
+      "15 metros",
+      "25 metros",
+      "30 metros",
+      "10 metros"
+    ],
+    "correct": 0,
+    "law": "Real Decreto 513/2017",
+    "article": "Anexo I.1.4 RD 513/2017 (RIPCI)",
+    "explanation": "El recorrido máximo horizontal hasta un extintor portátil desde cualquier punto considerado origen de evacuación no debe superar los 15 metros.",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 397,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "De acuerdo con el Anexo IV del Real Decreto 486/1997 sobre lugares de trabajo, ¿qué nivel mínimo de iluminación (medido a la altura de la tarea) se exige en zonas donde se ejecuten tareas con exigencias visuales altas (como lectura continua, pantallas y oficinas técnicas)?",
+    "options": [
+      "100 lux",
+      "500 lux",
+      "200 lux",
+      "50 lux"
+    ],
+    "correct": 1,
+    "law": "Real Decreto 486/1997",
+    "article": "Anexo IV RD 486/1997",
+    "explanation": "Anexo IV RD 486/1997: exigencias visuales bajas 100 lux; moderadas 200 lux; altas 500 lux; muy altas 1.000 lux; vías de circulación habituales 50 lux.",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 398,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "Según el Anexo IV del Real Decreto 486/1997, ¿cuál es el nivel mínimo de iluminación obligatorio en las vías de circulación de uso habitual (como pasillos de oficinas y vestíbulos)?",
+    "options": [
+      "10 lux",
+      "25 lux",
+      "50 lux",
+      "150 lux"
+    ],
+    "correct": 2,
+    "law": "Real Decreto 486/1997",
+    "article": "Anexo IV RD 486/1997",
+    "explanation": "En vías de circulación de uso ocasional el mínimo es de 25 lux y en vías de circulación de uso habitual es de 50 lux (medido a nivel del suelo).",
+    "sourceType": "norma_verificada",
+    "isTrap": true
+  },
+  {
+    "id": 399,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "Conforme al Anexo III del Real Decreto 485/1997 sobre señalización de seguridad y salud en el trabajo, ¿qué forma geométrica y colores corresponden a las señales de «salvamento o socorro» (como salidas de emergencia y botiquín)?",
+    "options": [
+      "Forma triangular con fondo amarillo y pictograma negro",
+      "Forma redonda con fondo rojo y banda transversal blanca",
+      "Forma redonda con fondo azul y pictograma blanco",
+      "Forma rectangular o cuadrada con pictograma blanco sobre fondo verde"
+    ],
+    "correct": 3,
+    "law": "Real Decreto 485/1997",
+    "article": "Anexo III RD 485/1997",
+    "explanation": "Verde + forma rectangular/cuadrada = salvamento o socorro (salidas, primeros auxilios). Rojo redondo = prohibición; rojo cuadrado/rectangular = lucha contra incendios; amarillo triangular = advertencia; azul redondo = obligación.",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 400,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "De acuerdo con el Anexo I del Real Decreto 513/2017 (RIPCI) y la norma UNE-EN 2 sobre clases de fuego, ¿qué clase agrupa los fuegos derivados de gases combustibles (como propano, butano o gas natural)?",
+    "options": [
+      "Clase C",
+      "Clase A",
+      "Clase B",
+      "Clase D"
+    ],
+    "correct": 0,
+    "law": "Real Decreto 513/2017",
+    "article": "Anexo I.1.5 RD 513/2017 (UNE-EN 2)",
+    "explanation": "Clase A: sólidos con brasa; Clase B: líquidos o sólidos licuables; Clase C: gases; Clase D: metales; Clase F: aceites y grasas de cocina.",
+    "sourceType": "norma_verificada"
+  },
+  {
+    "id": 401,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "Si al entrar en una dependencia cerrada del centro de trabajo el auxiliar detecta un fuerte olor a gas en el ambiente, ¿qué medida de seguridad inmediata está PROHIBIDA por riesgo grave de explosión?",
+    "options": [
+      "Cerrar la llave general de paso si resulta accesible sin riesgo y abrir ventanas para ventilar",
+      "Accionar interruptores de la luz, timbres eléctricos o encender chispas y llamas",
+      "Evacuar al personal de la zona hacia un punto exterior seguro",
+      "Avisar de inmediato a emergencias y a los responsables de mantenimiento del edificio"
+    ],
+    "correct": 1,
+    "law": "Ley 31/1995 de Prevención de Riesgos Laborales",
+    "article": "Art. 20 Ley 31/1995 (Emergencias ante Fuga de Gas)",
+    "explanation": "Un interruptor eléctrico genera una microchispa capaz de detonar una atmósfera inflamable por gas; ante fuga de gas nunca se tocan interruptores eléctricos ni teléfonos no protegidos dentro de la zona.",
+    "sourceType": "norma_verificada"
   }
 ]

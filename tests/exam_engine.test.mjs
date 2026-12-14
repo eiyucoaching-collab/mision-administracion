@@ -582,9 +582,17 @@ describe('P0 Exam Engine Tests', () => {
     assert.equal(metrics.targetPlazaAchieved, true, 'Objetivo de 3 simulacros >= 42 conseguido');
     assert.equal(metrics.readinessLevel, 'PLAZA_BLINDADA');
 
-    // Comprobamos la cobertura del banco (310 iniciales + 25 nuevas Fugas T2/T8 = 335)
+    // Comprobamos la cobertura del banco (335 + 66 inéditas = 401)
     assert.ok(metrics.bankCoverage);
-    assert.equal(metrics.bankCoverage.totalBank, 335);
+    assert.equal(metrics.bankCoverage.totalBank, 401);
+
+    // Con las preguntas 1..335 vistas, el modo inédito entrega 66 preguntas 100% nuevas (336..401)
+    const allSeenUpTo335 = new Set(Array.from({ length: 335 }, (_, idx) => idx + 1));
+    const freshInedito = createExamPool(QUESTION_BANK, EXAM_MODES.INEDITO, { seenQuestionIds: allSeenUpTo335 });
+    assert.equal(freshInedito.questions.length, 66);
+    assert.equal(freshInedito.questions.filter(q => q.block === 'comun').length, 22);
+    assert.equal(freshInedito.questions.filter(q => q.block === 'especifico').length, 44);
+    assert.ok(freshInedito.questions.every(q => q.id >= 336), 'Todas las preguntas del simulacro inédito deben ser del nuevo lote (336..401)');
   });
 
   it('SPRINT FUGAS: distribución ponderada exacta (35% T2, 30% T8, 20% T3, 15% T1) para 20 y 30 preguntas', () => {
