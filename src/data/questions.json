@@ -9407,7 +9407,7 @@
     "topic": "Tema 8: Correspondencia y Correos",
     "question": "Según el artículo 21 de la Ley 43/2010 del Servicio Postal Universal, ¿qué envíos postales nacionales y transfronterizos están incluidos en el ámbito del servicio postal universal respecto a su peso máximo?",
     "options": [
-      "Envíos ordinarios y certificados de cartas y tarjetas postales hasta 2 kg, y paquetes postales hasta 10 kg",
+      "Envíos ordinarios y certificados de cartas y tarjetas postales hasta 2 kg, y paquetes postales hasta 20 kg",
       "Cartas y tarjetas postales hasta 1 kg y paquetes hasta 5 kg",
       "Cualquier paquete de hasta 50 kg sin límite de dimensiones",
       "Exclusivamente telegramas y burofaxes internacionales"
@@ -9415,7 +9415,7 @@
     "correct": 0,
     "law": "Ley 43/2010 del Servicio Postal Universal",
     "article": "Art. 21.1 Ley 43/2010",
-    "explanation": "El servicio postal universal incluye cartas y tarjetas postales de hasta 2 kg y paquetes postales (con o sin valor comercial) de hasta 10 kg.",
+    "explanation": "El servicio postal universal incluye cartas y tarjetas postales de hasta 2 kg y paquetes postales (con o sin valor comercial) de hasta 20 kg.",
     "sourceType": "norma_verificada",
     "isTrap": true,
     "examSource": "Batería Inédita Final 17-D"

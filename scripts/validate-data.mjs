@@ -355,6 +355,28 @@ if (shortestPct < 15 || shortestPct > 48) {
   errors.push(`[SESGO LONGITUD] La opción correcta es la más corta en ${shortestPct.toFixed(1)}%, fuera de la banda admisible (15%–48%).`);
 }
 
+// Comprobar integridad de bloque (comun/especifico) y ausencia de opciones correctas cruzadas/duplicadas
+const seenCorrectMap = new Map();
+const ALLOWED_DUP_PAIRS = new Set(['257:280', '2:402']);
+for (const item of QUESTION_BANK) {
+  const expectedBlock = item.topicId <= 4 ? 'comun' : 'especifico';
+  if (item.block !== expectedBlock) {
+    errors.push(`[BLOQUE INVÁLIDO] Pregunta ID ${item.id} (topicId=${item.topicId}) tiene block="${item.block}", esperado "${expectedBlock}".`);
+  }
+  const corText = (item.options?.[item.correct] || '').trim().toLowerCase();
+  if (corText.length > 25) {
+    if (seenCorrectMap.has(corText)) {
+      const prevId = seenCorrectMap.get(corText);
+      const pairKey = `${Math.min(prevId, item.id)}:${Math.max(prevId, item.id)}`;
+      if (!ALLOWED_DUP_PAIRS.has(pairKey)) {
+        errors.push(`[OPCIÓN CORRECTA DUPLICADA/CRUZADA] IDs ${prevId} y ${item.id} comparten la misma opción correcta: "${corText.slice(0, 60)}..."`);
+      }
+    } else {
+      seenCorrectMap.set(corText, item.id);
+    }
+  }
+}
+
 if (errors.length > 0) {
   console.error(`❌ SE ENCONTRARON ${errors.length} ERRORES DE INTEGRIDAD:`);
   errors.slice(0, 20).forEach(err => console.error(`  - ${err}`));
