@@ -582,9 +582,9 @@ describe('P0 Exam Engine Tests', () => {
     assert.equal(metrics.targetPlazaAchieved, true, 'Objetivo de 3 simulacros >= 42 conseguido');
     assert.equal(metrics.readinessLevel, 'PLAZA_BLINDADA');
 
-    // Comprobamos la cobertura del banco (335 + 66 inéditas = 401)
+    // Comprobamos la cobertura del banco (401 + 132 inéditas = 533)
     assert.ok(metrics.bankCoverage);
-    assert.equal(metrics.bankCoverage.totalBank, 401);
+    assert.equal(metrics.bankCoverage.totalBank, QUESTION_BANK.length);
 
     // Con las preguntas 1..335 vistas, el modo inédito entrega 66 preguntas 100% nuevas (336..401)
     const allSeenUpTo335 = new Set(Array.from({ length: 335 }, (_, idx) => idx + 1));

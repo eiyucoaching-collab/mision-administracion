@@ -7661,7 +7661,2556 @@ export const QUESTION_BANK = [
     "article": "Art. 20 Ley 31/1995 (Emergencias ante Fuga de Gas)",
     "explanation": "Un interruptor eléctrico genera una microchispa capaz de detonar una atmósfera inflamable por gas; ante fuga de gas nunca se tocan interruptores eléctricos ni teléfonos no protegidos dentro de la zona.",
     "sourceType": "norma_verificada"
+  },
+  {
+    "id": 402,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "Conforme al artículo 1.1 de la Constitución Española, ¿cuáles son los valores superiores del ordenamiento jurídico que propugna España?",
+    "options": [
+      "La libertad, la igualdad, la fraternidad y la legalidad",
+      "La solidaridad, la equidad, la democracia y la seguridad jurídica",
+      "La libertad, la justicia, la igualdad y el pluralismo político",
+      "La unidad nacional, la justicia, el pluralismo sindical y la igualdad"
+    ],
+    "correct": 2,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 1.1 CE",
+    "explanation": "El art. 1.1 CE enumera exactamente cuatro valores superiores: libertad, justicia, igualdad y pluralismo político.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 403,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "Según el artículo 14 de la Constitución Española, los españoles son iguales ante la ley, sin que pueda prevalecer discriminación alguna por razón de:",
+    "options": [
+      "Afiliación política, ideología o patrimonio inmobiliario exclusivamente",
+      "Edad, estado civil, profesión o vecindad administrativa exclusivamente",
+      "Nacionalidad extranjera, lengua cooficial o renta declarada",
+      "Nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social"
+    ],
+    "correct": 3,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 14 CE",
+    "explanation": "El art. 14 CE prohíbe la discriminación por nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 404,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "De acuerdo con el artículo 17.2 de la Constitución Española, la detención preventiva no podrá durar más del tiempo estrictamente necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, y en todo caso, en el plazo máximo de:",
+    "options": [
+      "72 horas",
+      "48 horas",
+      "24 horas",
+      "36 horas"
+    ],
+    "correct": 0,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 17.2 CE",
+    "explanation": "El detenido debe ser puesto en libertad o a disposición de la autoridad judicial en el plazo máximo de 72 horas.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 405,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "Según el artículo 53.2 de la Constitución Española, ¿qué derechos y libertades son susceptibles de recurso de amparo ante el Tribunal Constitucional?",
+    "options": [
+      "Todos los principios rectores de la política social y económica del Capítulo III",
+      "Arts. 14, 15 a 29 y la objeción de conciencia del art. 30.2",
+      "Únicamente el derecho a la vida (art. 15) y a la tutela judicial efectiva (art. 24)",
+      "Los derechos de la Sección 2.ª del Capítulo II (arts. 30 a 38) en su totalidad"
+    ],
+    "correct": 1,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 53.2 CE",
+    "explanation": "El recurso de amparo protege el art. 14, los arts. 15 a 29 y la objeción de conciencia del art. 30.2.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 406,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "Conforme al artículo 62 de la Constitución Española, corresponde al Rey:",
+    "options": [
+      "Dirigir la política interior y exterior y la Administración civil y militar",
+      "Aprobar los Presupuestos Generales del Estado mediante Real Decreto",
+      "Sancionar leyes, expedir decretos y conferir empleos",
+      "Ejercer la potestad legislativa ordinaria en caso de disolución de las Cámaras"
+    ],
+    "correct": 2,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 62 CE",
+    "explanation": "El art. 62 CE atribuye al Rey sancionar y promulgar leyes, expedir decretos acordados en Consejo de Ministros y conferir empleos civiles y militares.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 407,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "Según el artículo 68.4 de la Constitución Española, el Congreso de los Diputados es elegido por:",
+    "options": [
+      "Tres años",
+      "Seis años",
+      "Cinco años",
+      "4 años"
+    ],
+    "correct": 3,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 68.4 CE",
+    "explanation": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 408,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "De acuerdo con el artículo 78.1 de la Constitución Española, en cada Cámara habrá una Diputación Permanente compuesta por un mínimo de:",
+    "options": [
+      "21 miembros",
+      "15 miembros",
+      "25 miembros",
+      "30 miembros"
+    ],
+    "correct": 0,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 78.1 CE",
+    "explanation": "Cada Cámara contará con una Diputación Permanente de un mínimo de 21 miembros que representarán a los grupos parlamentarios en proporción a su importancia numérica.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 409,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "Según el artículo 86.2 de la Constitución Española, los Decretos-leyes deberán ser inmediatamente sometidos a debate y votación de totalidad al Congreso de los Diputados en el plazo de:",
+    "options": [
+      "Los quince días siguientes a su promulgación",
+      "Los treinta días siguientes a su promulgación",
+      "Los veinte días siguientes a su publicación",
+      "Los sesenta días siguientes a su entrada en vigor"
+    ],
+    "correct": 1,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 86.2 CE",
+    "explanation": "El Congreso debe pronunciarse expresamente sobre su convalidación o derogación en el plazo de los 30 días siguientes a su promulgación.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 410,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "Conforme al artículo 91 de la Constitución Española, el Rey sancionará las leyes aprobadas por las Cortes Generales en el plazo de:",
+    "options": [
+      "Diez días",
+      "Veinte días",
+      "Quince días",
+      "Treinta días"
+    ],
+    "correct": 2,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 91 CE",
+    "explanation": "El Rey sancionará en el plazo de quince días las leyes aprobadas por las Cortes Generales, y las promulgará y ordenará su inmediata publicación.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 411,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "Según el artículo 159.1 de la Constitución Española, el Tribunal Constitucional se compone de:",
+    "options": [
+      "10 miembros nombrados por el Rey",
+      "9 miembros nombrados por el Consejo General del Poder Judicial",
+      "15 miembros nombrados por el Congreso",
+      "12 miembros nombrados por el Rey"
+    ],
+    "correct": 3,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 159.1 CE",
+    "explanation": "El Tribunal Constitucional se compone de 12 miembros nombrados por el Rey (4 a propuesta del Congreso, 4 del Senado, 2 del Gobierno y 2 del CGPJ).",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 412,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "De acuerdo con el artículo 167.1 de la Constitución Española, los proyectos de reforma constitucional ordinaria deberán ser aprobados por una mayoría de:",
+    "options": [
+      "Tres quintos de cada una de las Cámaras",
+      "Dos tercios de cada una de las Cámaras",
+      "Mayoría absoluta de cada una de las Cámaras",
+      "Tres cuartos del Congreso y mayoría absoluta del Senado"
+    ],
+    "correct": 0,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 167.1 CE",
+    "explanation": "La reforma ordinaria (art. 167 CE) exige mayoría de tres quintos de cada una de las Cámaras.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 413,
+    "block": "comun",
+    "topicId": 1,
+    "topic": "Tema 1: Constitución Española de 1978",
+    "question": "Según el artículo 116.4 de la Constitución Española, el estado de sitio será declarado por:",
+    "options": [
+      "Decreto del Consejo de Ministros por un plazo máximo de 15 días",
+      "Mayoría absoluta del Congreso a propuesta del Gobierno",
+      "Decreto del Gobierno previa autorización del Congreso por mayoría simple",
+      "El Rey, refrendado por el Presidente del Senado"
+    ],
+    "correct": 1,
+    "law": "Constitución Española de 1978",
+    "article": "Art. 116.4 CE",
+    "explanation": "El estado de sitio lo declara la mayoría absoluta del Congreso de los Diputados a propuesta exclusiva del Gobierno, determinando su ámbito, duración y condiciones.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 414,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Conforme al artículo 1.2 de la Ley 50/1997, del Gobierno, el Gobierno se compone de:",
+    "options": [
+      "El Consejo de Ministros y los Subsecretarios de cada Departamento",
+      "El Presidente, los Ministros y los Secretarios de Estado obligatoriamente",
+      "El Presidente, los Vicepresidentes en su caso y los Ministros",
+      "El Presidente, los Delegados del Gobierno y los Ministros"
+    ],
+    "correct": 2,
+    "law": "Ley 50/1997 del Gobierno",
+    "article": "Art. 1.2 Ley 50/1997",
+    "explanation": "El Gobierno se compone del Presidente, del Vicepresidente o Vicepresidentes, en su caso, y de los Ministros. Los Secretarios de Estado son órganos superiores de la AGE, no miembros del Gobierno.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 415,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Según el artículo 21.3 de la Ley 50/1997, el Gobierno en funciones limitará su gestión al despacho ordinario de los asuntos públicos, absteniéndose de adoptar otras medidas salvo:",
+    "options": [
+      "Autorización expresa del Senado por mayoría absoluta",
+      "Informe vinculante del Consejo de Estado",
+      "Aprobación previa del Tribunal de Cuentas",
+      "Urgencia o interés general debidamente acreditados"
+    ],
+    "correct": 3,
+    "law": "Ley 50/1997 del Gobierno",
+    "article": "Art. 21.3 Ley 50/1997",
+    "explanation": "El Gobierno en funciones solo puede salirse del despacho ordinario en casos de urgencia debidamente acreditados o razones de interés general expresamente acreditadas.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 416,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Conforme al artículo 21.4 de la Ley 50/1997, ¿qué facultad NO podrá ejercer en ningún caso el Presidente del Gobierno en funciones?",
+    "options": [
+      "Proponer la disolución de Cámaras o cuestión de confianza",
+      "Convocar y presidir las reuniones del Consejo de Ministros",
+      "Representar al Gobierno en funciones en actos protocolarios",
+      "Coordinar la actuación ordinaria de los Ministros en funciones"
+    ],
+    "correct": 0,
+    "law": "Ley 50/1997 del Gobierno",
+    "article": "Art. 21.4 Ley 50/1997",
+    "explanation": "El Presidente en funciones no puede proponer al Rey la disolución de las Cámaras, plantear la cuestión de confianza ni proponer la convocatoria de referéndum consultivo.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 417,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Según el artículo 10.1 de la Ley 40/2015, ¿qué técnica permite a los órganos superiores avocar para sí el conocimiento de uno o varios asuntos cuya resolución corresponda ordinariamente o por delegación a sus órganos administrativos dependientes?",
+    "options": [
+      "La encomienda de gestión",
+      "La avocación",
+      "La delegación de firma",
+      "La suplencia"
+    ],
+    "correct": 1,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 10.1 Ley 40/2015",
+    "explanation": "La avocación consiste en atraer hacia el órgano superior el conocimiento de un asunto concreto que corresponde a un órgano dependiente, mediante acuerdo motivado.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 418,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Conforme al artículo 12.1 de la Ley 40/2015, la delegación de firma:",
+    "options": [
+      "Altera la competencia del órgano delegante y requiere publicación en el BOE siempre",
+      "Solo puede efectuarse entre Administraciones Públicas distintas",
+      "No altera la competencia ni exige publicación para su validez",
+      "Exige autorización previa del Consejo de Ministros"
+    ],
+    "correct": 2,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 12.1 y 12.2 Ley 40/2015",
+    "explanation": "La delegación de firma no altera la competencia del órgano delegante ni requiere publicación para su validez, debiendo hacerse constar la autoridad de procedencia.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 419,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Según el artículo 13.1 de la Ley 40/2015, en los supuestos de vacante, ausencia o enfermedad, así como en los casos en que haya sido declarada su abstención o recusación, los titulares de los órganos administrativos podrán ser:",
+    "options": [
+      "Avocados por el órgano inmediatamente inferior",
+      "Delegados automáticamente en el Secretario General Técnico",
+      "Sustituidos mediante encomienda de gestión privada",
+      "Suplencia temporal por quien designe el órgano competente"
+    ],
+    "correct": 3,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 13.1 Ley 40/2015",
+    "explanation": "Es la figura de la suplencia (art. 13 Ley 40/2015): no implica alteración de la competencia y no requiere publicación para su validez.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 420,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "De acuerdo con el artículo 17.3 de la Ley 40/2015, las convocatorias de los órganos colegiados serán remitidas a sus miembros a través de medios electrónicos con una antelación mínima de:",
+    "options": [
+      "Dos días de antelación mínima",
+      "24 horas, salvo urgencia",
+      "Cinco días hábiles en todo caso",
+      "Diez días naturales"
+    ],
+    "correct": 0,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 17.3 Ley 40/2015",
+    "explanation": "El art. 17.3 de la Ley 40/2015 fija que, salvo que no resulte posible, las convocatorias se remitirán por medios electrónicos con una antelación mínima de dos días.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 421,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Conforme al artículo 18.1 de la Ley 40/2015, de cada sesión que celebre un órgano colegiado se levantará acta por el Secretario, que se aprobará:",
+    "options": [
+      "Únicamente al año siguiente en la memoria anual",
+      "En la misma sesión o en la siguiente",
+      "Por el Consejo de Ministros en el plazo de diez días",
+      "Sin necesidad de constancia de los asistentes ni del orden del día"
+    ],
+    "correct": 1,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 18.1 y 18.2 Ley 40/2015",
+    "explanation": "El acta de cada sesión podrá aprobarse en la misma reunión o en la inmediata siguiente.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 422,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Según el artículo 55.3 de la Ley 40/2015, en la organización central de la Administración General del Estado, tienen la condición de órganos superiores:",
+    "options": [
+      "Los Subsecretarios y los Secretarios Generales Técnicos",
+      "Los Directores Generales y los Subdirectores Generales",
+      "Ministros y Secretarios de Estado",
+      "Los Delegados del Gobierno en las Comunidades Autónomas"
+    ],
+    "correct": 2,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 55.3 Ley 40/2015",
+    "explanation": "Son órganos superiores de la organización central exclusivamente los Ministros y los Secretarios de Estado. Los demás (Subsecretarios, Secretarios Generales, SGT, DG y SDG) son órganos directivos.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 423,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Conforme al artículo 55.4 de la Ley 40/2015, los Secretarios Generales tienen categoría de:",
+    "options": [
+      "Director General",
+      "Ministro sin cartera",
+      "Secretario de Estado",
+      "Rango de Subsecretario"
+    ],
+    "correct": 3,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 55.4 Ley 40/2015",
+    "explanation": "Los Secretarios Generales tienen categoría de Subsecretario, y los Secretarios Generales Técnicos tienen categoría de Director General.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 424,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Según el artículo 55.4 de la Ley 40/2015, los Secretarios Generales Técnicos tienen categoría de:",
+    "options": [
+      "Rango de Director General",
+      "Subsecretario",
+      "Subdirector General",
+      "Secretario de Estado"
+    ],
+    "correct": 0,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 55.4 Ley 40/2015",
+    "explanation": "Los Secretarios Generales Técnicos tienen categoría de Director General y dependen directamente del Subsecretario.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 425,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "De acuerdo con el artículo 65.1 de la Ley 40/2015, los Secretarios Generales Técnicos tienen competencias sobre servicios comunes que les atribuya el Real Decreto de estructura y, en todo caso, las relativas a:",
+    "options": [
+      "La dirección de las Fuerzas y Cuerpos de Seguridad del Estado",
+      "Producción normativa, asistencia jurídica y publicaciones",
+      "La representación exterior del Ministerio ante la Unión Europea",
+      "El nombramiento de los Delegados del Gobierno"
+    ],
+    "correct": 1,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 65.1 Ley 40/2015",
+    "explanation": "Los Secretarios Generales Técnicos ejercen en todo caso competencias sobre producción normativa, asistencia jurídica y publicaciones.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 426,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Según el artículo 67.2 de la Ley 40/2015, los Subdirectores Generales serán nombrados, respetando los principios de igualdad, mérito y capacidad, entre:",
+    "options": [
+      "Cualquier ciudadano español con titulación universitaria sin vínculo previo",
+      "Personal laboral fijo del grupo E1 con cinco años de antigüedad",
+      "Funcionarios de carrera del Subgrupo A1",
+      "Altos cargos políticos de libre designación sin requisito de titulación"
+    ],
+    "correct": 2,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 67.2 Ley 40/2015",
+    "explanation": "Los Subdirectores Generales son nombrados entre funcionarios de carrera del Subgrupo A1.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 427,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Conforme al artículo 74 de la Ley 40/2015, en cada provincia existirá un Subdelegado del Gobierno bajo la inmediata dependencia del Delegado del Gobierno en la respectiva Comunidad Autónoma, que será nombrado por éste mediante:",
+    "options": [
+      "Real Decreto del Consejo de Ministros entre cualquier ciudadano",
+      "Elección directa por los Alcaldes de la provincia",
+      "Orden del Ministro de Defensa a propuesta del Congreso",
+      "Libre designación entre funcionarios del Subgrupo A1"
+    ],
+    "correct": 3,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 74 Ley 40/2015",
+    "explanation": "El Subdelegado del Gobierno es nombrado por el Delegado del Gobierno por libre designación entre funcionarios de carrera del Subgrupo A1 (en las CCAA uniprovinciales asume sus funciones el propio Delegado, salvo excepciones).",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 428,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Según el artículo 59.1 de la Ley 40/2015, ¿cómo se crean, modifican y suprimen las Subsecretarías, las Secretarías Generales, las Secretarías Generales Técnicas y las Direcciones Generales?",
+    "options": [
+      "Real Decreto del Consejo de Ministros",
+      "Por Ley Orgánica de las Cortes Generales",
+      "Por Orden Ministerial conjunta de los Subsecretarios",
+      "Por Decreto del Presidente del Senado"
+    ],
+    "correct": 0,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 59.1 Ley 40/2015",
+    "explanation": "Se crean, modifican y suprimen por Real Decreto del Consejo de Ministros, a iniciativa del Ministro interesado y a propuesta del Ministro de Hacienda y Administraciones Públicas.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 429,
+    "block": "comun",
+    "topicId": 2,
+    "topic": "Tema 2: El Gobierno y la AGE",
+    "question": "Conforme al artículo 11.1 de la Ley 40/2015, la realización de actividades de carácter material o técnico de la competencia de los órganos administrativos podrá ser encomendada a otros órganos o Entidades de Derecho Público mediante:",
+    "options": [
+      "Avocación administrativa",
+      "Encomienda de gestión",
+      "Suplencia orgánica",
+      "Conflicto de atribuciones"
+    ],
+    "correct": 1,
+    "law": "Ley 40/2015 de Régimen Jurídico del Sector Público",
+    "article": "Art. 11.1 Ley 40/2015",
+    "explanation": "La encomienda de gestión permite encargar actividades materiales o técnicas por razones de eficacia o falta de medios técnicos, sin suponer cesión de la titularidad de la competencia.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 430,
+    "block": "comun",
+    "topicId": 3,
+    "topic": "Tema 3: Personal Laboral y IV CUAGE",
+    "question": "Según el artículo 8 del IV Convenio Único para el personal laboral de la AGE (IV CUAGE), ¿en qué grupo profesional se encuadran las personas trabajadoras con titulación de Técnico de Formación Profesional de Grado Medio o Bachiller (o equivalente) que realizan tareas de apoyo administrativo o técnico?",
+    "options": [
+      "Grupo profesional E0",
+      "Grupo profesional M1",
+      "Grupo profesional E1",
+      "Grupo profesional E2"
+    ],
+    "correct": 2,
+    "law": "IV Convenio Único para el personal laboral de la AGE (IV CUAGE)",
+    "article": "Art. 8 y Anexo II IV CUAGE",
+    "explanation": "En el IV CUAGE, el grupo profesional E1 agrupa los puestos que requieren titulación de Técnico de Grado Medio, Bachiller o equivalente (como E1 Servicios Administrativos).",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 431,
+    "block": "comun",
+    "topicId": 3,
+    "topic": "Tema 3: Personal Laboral y IV CUAGE",
+    "question": "Conforme al artículo 32 del IV Convenio Único de la AGE, ¿cuál es la duración máxima del período de prueba para el personal laboral fijo de los grupos profesionales E1 y E2?",
+    "options": [
+      "Seis meses en todo caso",
+      "Dos años",
+      "Tres meses",
+      "Un mes"
+    ],
+    "correct": 3,
+    "law": "IV Convenio Único para el personal laboral de la AGE (IV CUAGE)",
+    "article": "Art. 32 IV CUAGE",
+    "explanation": "El art. 32 del IV CUAGE establece un período de prueba de 3 meses para los grupos M3 y M2, y de 1 mes para el resto de grupos profesionales (M1, E2 y E1).",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 432,
+    "block": "comun",
+    "topicId": 3,
+    "topic": "Tema 3: Personal Laboral y IV CUAGE",
+    "question": "Según el artículo 47 del IV Convenio Único de la AGE, la jornada ordinaria de trabajo del personal laboral en cómputo anual será equivalente a:",
+    "options": [
+      "37,5 horas semanales en cómputo anual",
+      "42 horas semanales obligatorias en todo el territorio",
+      "30 horas semanales con carácter general",
+      "45 horas semanales incluyendo sábados"
+    ],
+    "correct": 0,
+    "law": "IV Convenio Único para el personal laboral de la AGE (IV CUAGE)",
+    "article": "Art. 47 IV CUAGE",
+    "explanation": "La duración de la jornada general ordinaria en la AGE es de 37 horas y media semanales de trabajo efectivo de promedio en cómputo anual.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 433,
+    "block": "comun",
+    "topicId": 3,
+    "topic": "Tema 3: Personal Laboral y IV CUAGE",
+    "question": "Conforme al artículo 75 del IV Convenio Único de la AGE, por fallecimiento, accidente o enfermedad graves, hospitalización o intervención quirúrgica sin hospitalización que precise reposo domiciliario del cónyuge, pareja de hecho o parientes hasta el primer grado por consanguinidad o afinidad, corresponden:",
+    "options": [
+      "Dos días hábiles en todos los casos",
+      "3 días en misma localidad y 5 días en distinta",
+      "Un día natural no retribuido",
+      "Quince días naturales en todo caso"
+    ],
+    "correct": 1,
+    "law": "IV Convenio Único para el personal laboral de la AGE (IV CUAGE)",
+    "article": "Art. 75.b) IV CUAGE",
+    "explanation": "El art. 75.b) del IV CUAGE recoge 3 días hábiles en la misma localidad y 5 días hábiles en distinta localidad para primer grado (y la ampliación del RDL 5/2023 fija 5 días en el ET).",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 434,
+    "block": "comun",
+    "topicId": 3,
+    "topic": "Tema 3: Personal Laboral y IV CUAGE",
+    "question": "Según el artículo 75.e) del IV Convenio Único de la AGE, por traslado de domicilio sin cambio de residencia corresponden al personal laboral:",
+    "options": [
+      "Tres días hábiles",
+      "Cinco días naturales",
+      "Un día",
+      "Medio día no retribuido"
+    ],
+    "correct": 2,
+    "law": "IV Convenio Único para el personal laboral de la AGE (IV CUAGE)",
+    "article": "Art. 75.e) IV CUAGE",
+    "explanation": "Por traslado de domicilio sin cambio de residencia corresponde un día de permiso retribuido.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 435,
+    "block": "comun",
+    "topicId": 3,
+    "topic": "Tema 3: Personal Laboral y IV CUAGE",
+    "question": "De acuerdo con el artículo 81.2 del IV Convenio Único de la AGE, el personal laboral fijo en situación de excedencia voluntaria por interés particular permanecerá en esta situación por un período mínimo continuado de:",
+    "options": [
+      "Seis meses",
+      "Cinco años",
+      "Dos años",
+      "Un año continuado"
+    ],
+    "correct": 3,
+    "law": "IV Convenio Único para el personal laboral de la AGE (IV CUAGE)",
+    "article": "Art. 81.2 IV CUAGE",
+    "explanation": "En el IV CUAGE, la excedencia voluntaria por interés particular exige 1 año de antigüedad previa y tiene una duración mínima continuada de 1 año (sin máximo prefijado, con preaviso de 1 mes para el reingreso).",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 436,
+    "block": "comun",
+    "topicId": 3,
+    "topic": "Tema 3: Personal Laboral y IV CUAGE",
+    "question": "Conforme al artículo 89 del IV Convenio Único de la AGE, las faltas disciplinarias del personal laboral se clasifican en:",
+    "options": [
+      "Leves, graves y muy graves",
+      "Simples y complejas",
+      "Menores, intermedias y extraordinarias",
+      "Ordinarias y penales"
+    ],
+    "correct": 0,
+    "law": "IV Convenio Único para el personal laboral de la AGE (IV CUAGE)",
+    "article": "Art. 89 IV CUAGE",
+    "explanation": "El régimen disciplinario del IV CUAGE clasifica las faltas cometidas por el personal laboral en leves, graves y muy graves.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 437,
+    "block": "comun",
+    "topicId": 3,
+    "topic": "Tema 3: Personal Laboral y IV CUAGE",
+    "question": "Según el artículo 92 del IV Convenio Único de la AGE, ¿cuál es el plazo de prescripción de las faltas muy graves del personal laboral?",
+    "options": [
+      "A los diez días",
+      "60 días desde su conocimiento y 6 meses desde su comisión",
+      "A los cinco años desde su comisión",
+      "Al año desde su denuncia ante el juzgado"
+    ],
+    "correct": 1,
+    "law": "IV Convenio Único para el personal laboral de la AGE (IV CUAGE)",
+    "article": "Art. 92 IV CUAGE / Art. 60.2 ET",
+    "explanation": "En el ámbito laboral (ET y IV CUAGE), las faltas leves prescriben a los 10 días, las graves a los 20 días y las muy graves a los 60 días desde que la Administración tuvo conocimiento y, en todo caso, a los 6 meses de haberse cometido.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 438,
+    "block": "comun",
+    "topicId": 3,
+    "topic": "Tema 3: Personal Laboral y IV CUAGE",
+    "question": "Conforme al artículo 53 del TREBEP (Principios éticos de los empleados públicos), los empleados públicos:",
+    "options": [
+      "Pueden aceptar cualquier regalo de proveedores privados si es inferior a 100 euros",
+      "Deben priorizar los intereses de su sindicato sobre los generales",
+      "Rechazarán cualquier regalo, favor o servicio en condiciones ventajosas que vaya más allá de los usos habituales, sociales y de cortesía",
+      "No están sujetos al deber de sigilo respecto a las materias que conozcan por razón del cargo"
+    ],
+    "correct": 2,
+    "law": "TREBEP / Código de Conducta",
+    "article": "Art. 53.6 TREBEP",
+    "explanation": "El art. 53.6 del TREBEP obliga a rechazar regalos o favores en condiciones ventajosas más allá de los usos habituales, sociales y de cortesía.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 439,
+    "block": "comun",
+    "topicId": 3,
+    "topic": "Tema 3: Personal Laboral y IV CUAGE",
+    "question": "Según el artículo 54.4 del TREBEP (Principios de conducta), los empleados públicos mantendrán actualizada su formación y cualificación, y:",
+    "options": [
+      "Podrán ausentarse sin justificación si recuperan las horas al mes siguiente",
+      "Podrán utilizar los bienes públicos para fines particulares fuera de horario",
+      "Solo obedecerán órdenes verbales si están firmadas por un Ministro",
+      "Observarán las normas sobre seguridad y salud laboral"
+    ],
+    "correct": 3,
+    "law": "TREBEP / Código de Conducta",
+    "article": "Art. 54.4 y 54.5 TREBEP",
+    "explanation": "Entre los principios de conducta del art. 54 TREBEP figura expresamente observar las normas sobre seguridad y salud laboral y administrar austeramente los recursos públicos.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 440,
+    "block": "comun",
+    "topicId": 4,
+    "topic": "Tema 4: Políticas de Igualdad y No Discriminación",
+    "question": "Según el artículo 7.1 de la Ley Orgánica 3/2007, constituye acoso sexual:",
+    "options": [
+      "Rechazar regalos o favores más allá de la cortesía",
+      "Cualquier trato menos favorable por razón de edad o nacionalidad",
+      "Únicamente las agresiones físicas tipificadas como delito grave en el Código Penal",
+      "La diferencia salarial entre dos categorías profesionales distintas"
+    ],
+    "correct": 0,
+    "law": "Ley Orgánica 3/2007 para la igualdad efectiva de mujeres y hombres",
+    "article": "Art. 7.1 LO 3/2007",
+    "explanation": "El art. 7.1 LO 3/2007 define así el acoso sexual (y el 7.2 el acoso por razón de sexo).",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 441,
+    "block": "comun",
+    "topicId": 4,
+    "topic": "Tema 4: Políticas de Igualdad y No Discriminación",
+    "question": "Conforme al artículo 14 de la Ley Orgánica 3/2007, ¿qué criterio debe regir la presencia de mujeres y hombres en los órganos de selección y valoración de personal de las Administraciones Públicas?",
+    "options": [
+      "El criterio de antigüedad en el cuerpo exclusivamente",
+      "El principio de presencia equilibrada",
+      "La designación exclusiva por sorteo entre el grupo A1",
+      "La paridad estricta del 70% de un sexo y 30% del otro"
+    ],
+    "correct": 1,
+    "law": "Ley Orgánica 3/2007 para la igualdad efectiva de mujeres y hombres",
+    "article": "Art. 53 y 14 LO 3/2007",
+    "explanation": "La LO 3/2007 exige el principio de presencia equilibrada de mujeres y hombres en los tribunales y órganos de selección de las Administraciones Públicas.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 442,
+    "block": "comun",
+    "topicId": 4,
+    "topic": "Tema 4: Políticas de Igualdad y No Discriminación",
+    "question": "Según el artículo 42.1 del RDL 1/2013 (Texto Refundido de Derechos de las Personas con Discapacidad), las empresas públicas y privadas que empleen a un número de 50 o más trabajadores vendrán obligadas a que de entre ellos, al menos, el:",
+    "options": [
+      "1% sean trabajadores con discapacidad",
+      "5% sean trabajadores con discapacidad",
+      "2% sean trabajadores con discapacidad",
+      "10% sean trabajadores con discapacidad"
+    ],
+    "correct": 2,
+    "law": "RDL 1/2013 TRLGDPD",
+    "article": "Art. 42.1 RDL 1/2013",
+    "explanation": "Las empresas de 50 o más trabajadores tienen la obligación de reservar al menos un 2% de la plantilla para personas con discapacidad (en el empleo público la cuota de reserva de oferta de empleo es de al menos el 7%).",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 443,
+    "block": "comun",
+    "topicId": 4,
+    "topic": "Tema 4: Políticas de Igualdad y No Discriminación",
+    "question": "De acuerdo con el artículo 21 de la Ley Orgánica 1/2004 de Medidas de Protección Integral contra la Violencia de Género, la trabajadora víctima de violencia de género tendrá derecho a:",
+    "options": [
+      "El ascenso automático de grupo profesional",
+      "Una indemnización fija del Ministerio de Defensa sin necesidad de acreditación",
+      "La exención permanente de cualquier deber laboral sin solicitud previa",
+      "La reducción de la jornada de trabajo con disminución proporcional del salario o a la reordenación del tiempo de trabajo"
+    ],
+    "correct": 3,
+    "law": "Ley Orgánica 1/2004 de Medidas de Protección Integral contra la Violencia de Género",
+    "article": "Art. 21.1 LO 1/2004",
+    "explanation": "El art. 21.1 LO 1/2004 reconoce a la trabajadora víctima de violencia de género el derecho a reducción de jornada (con disminución proporcional de salario), reordenación del tiempo, movilidad geográfica, suspensión con reserva o extinción.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 444,
+    "block": "comun",
+    "topicId": 4,
+    "topic": "Tema 4: Políticas de Igualdad y No Discriminación",
+    "question": "Según el artículo 2.k) del RDL 1/2013, ¿qué se entiende por «accesibilidad universal»?",
+    "options": [
+      "Al menos el 2% de la plantilla",
+      "La gratuidad del transporte público para mayores de 65 años",
+      "La instalación de ascensores exclusivamente en edificios de más de cinco plantas",
+      "La reserva de plazas de aparcamiento en centros comerciales privados únicamente"
+    ],
+    "correct": 0,
+    "law": "RDL 1/2013 TRLGDPD",
+    "article": "Art. 2.k) RDL 1/2013",
+    "explanation": "La accesibilidad universal garantiza que entornos, productos y servicios sean comprensibles, utilizables y practicables con seguridad, comodidad y autonomía.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 445,
+    "block": "comun",
+    "topicId": 4,
+    "topic": "Tema 4: Políticas de Igualdad y No Discriminación",
+    "question": "Conforme al artículo 2.1 de la Ley 15/2022, integral para la igualdad de trato y la no discriminación, nadie podrá ser discriminado por razón de:",
+    "options": [
+      "Únicamente sexo y raza",
+      "Reducción de jornada o reordenación del tiempo",
+      "Exclusivamente afiliación sindical y estado civil",
+      "Solo por discapacidad física reconocida superior al 65%"
+    ],
+    "correct": 1,
+    "law": "Ley 15/2022",
+    "article": "Art. 2.1 Ley 15/2022",
+    "explanation": "La Ley 15/2022 amplía expresamente los motivos protegidos frente a la discriminación, incluyendo enfermedad o condición de salud, edad, situación socioeconómica, lengua, etc.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 446,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "En el puesto de control de accesos de un edificio del Ministerio de Defensa, ¿qué debe comprobar el personal de servicios administrativos antes de entregar una tarjeta de identificación de \"VISITA\"?",
+    "options": [
+      "Únicamente la palabra verbal del visitante sin pedir documento alguno",
+      "El saldo bancario y el certificado de antecedentes penales del visitante",
+      "La identidad mediante documento oficial vigente, el motivo de la visita y la autorización o confirmación de la unidad o persona visitada",
+      "Solo si lleva corbata o indumentaria formal"
+    ],
+    "correct": 2,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Protocolo Control de Accesos AGE/Defensa",
+    "explanation": "Todo acceso de personal ajeno exige verificar identidad con documento oficial, registrar datos mínimos y confirmar la visita con la unidad receptora.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 447,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "Conforme al artículo 5.1.c) del Reglamento General de Protección de Datos (RGPD), ¿qué principio exige que los datos recogidos en el libro o sistema de registro de visitas sean adecuados, pertinentes y limitados a lo necesario?",
+    "options": [
+      "Principio de portabilidad absoluta",
+      "Principio de conservación indefinida",
+      "Principio de publicidad registral",
+      "Principio de minimización de datos"
+    ],
+    "correct": 3,
+    "law": "Reglamento General de Protección de Datos (RGPD) / LOPDGDD 3/2018",
+    "article": "Art. 5.1.c) RGPD",
+    "explanation": "El principio de minimización obliga a solicitar únicamente los datos estrictamente necesarios (nombre, apellidos, DNI/identificación, hora entrada/salida y persona visitada), sin fotocopiar innecesariamente el DNI salvo habilitación legal.",
+    "sourceType": "original_propia",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 448,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "Según el artículo 22.3 de la LOPDGDD (LO 3/2018), ¿cuál es el plazo máximo general de conservación de las imágenes captadas por las cámaras de videovigilancia de control de accesos antes de su supresión (salvo para acreditar actos ilícitos)?",
+    "options": [
+      "Un mes",
+      "7 días naturales",
+      "Seis meses",
+      "Un año completo"
+    ],
+    "correct": 0,
+    "law": "Reglamento General de Protección de Datos (RGPD) / LOPDGDD 3/2018",
+    "article": "Art. 22.3 LOPDGDD 3/2018",
+    "explanation": "Los datos de videovigilancia serán suprimidos en el plazo máximo de un mes desde su captación, salvo cuando hubieran de ser conservados para acreditar la comisión de actos que atenten contra la integridad de personas, bienes o instalaciones.",
+    "sourceType": "original_propia",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 449,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "De acuerdo con el artículo 22.4 de la LOPDGDD 3/2018, el deber de información respecto a la existencia de cámaras de videovigilancia en un acceso oficial se cumple mediante:",
+    "options": [
+      "La entrega de un contrato de 20 páginas a cada peatón que pase por la acera",
+      "Cartel informativo visible con responsable y derechos",
+      "Una publicación anual en el Boletín Oficial de la Provincia únicamente",
+      "No existe obligación de informar si las cámaras son interiores"
+    ],
+    "correct": 1,
+    "law": "Reglamento General de Protección de Datos (RGPD) / LOPDGDD 3/2018",
+    "article": "Art. 22.4 LOPDGDD 3/2018",
+    "explanation": "Basta con colocar el cartel informativo homologado en lugar visible con los datos del responsable y dónde ejercer los derechos RGPD.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 450,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "Si un visitante acude al centro y exige acceder sin identificarse alegando que \"solo va a dejar un sobre en la primera planta\", ¿cómo debe actuar el auxiliar de control de accesos?",
+    "options": [
+      "Dejarle pasar si promete volver en cinco minutos",
+      "Retenerle físicamente esposado hasta que llegue la policía",
+      "Impedir el acceso al interior sin identificación ni autorización, ofreciéndose a recoger el sobre o avisar a la unidad destinataria conforme al protocolo",
+      "Entregarle su propia tarjeta de empleado público para agilizar el trámite"
+    ],
+    "correct": 2,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Protocolo de Seguridad y Accesos",
+    "explanation": "Nadie ajeno al centro puede acceder a zonas restringidas sin acreditación ni registro; tampoco se cede nunca una tarjeta de empleado.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 451,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "Cuando un visitante finaliza su gestión y abandona el edificio oficial, ¿cuál es el procedimiento correcto en el control de accesos?",
+    "options": [
+      "Permitir que se lleve la tarjeta de \"VISITA\" como recuerdo",
+      "Dejar la tarjeta dentro de una caja abierta sin anotar la salida",
+      "Borrar inmediatamente todo el registro del día",
+      "Recoger la tarjeta acreditativa de visitante, anotar la hora exacta de salida en el registro y, si dejó algún objeto depositado en consigna, devolvérselo previa comprobación"
+    ],
+    "correct": 3,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Control de Salida de Visitas",
+    "explanation": "Registrar la hora de salida y recuperar la acreditación es esencial para saber en todo momento quién permanece dentro del edificio (especialmente ante una evacuación).",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 452,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "En un edificio con arco detector de metales y escáner de rayos X para paquetería y bolsos, ¿qué objetos de los visitantes deben pasar obligatoriamente por la cinta del escáner?",
+    "options": [
+      "Bolsos, mochilas, maletines, paquetes y objetos metálicos o electrónicos portados, manteniendo al margen marcapasos respecto al arco magnético según protocolo sanitario",
+      "Solo las maletas de más de 20 kg",
+      "Únicamente las llaves del coche",
+      "Los alimentos líquidos exclusivamente"
+    ],
+    "correct": 0,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Inspección de Accesos y Equipos",
+    "explanation": "Las personas con marcapasos o dispositivos médicos sensibles no deben cruzar el arco detector magnético, realizándose control alternativo.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 453,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "¿Qué diferencia fundamental existe entre la acreditación de «VISITA» y la de «CONTRATA / MANTENIMIENTO» en un organismo público?",
+    "options": [
+      "No existe diferencia; ambas dan acceso libre a despachos clasificados",
+      "La de visita suele limitar el acceso al día y zona de la cita, mientras que la de contrata autoriza el acceso temporal a las zonas técnicas donde realiza trabajos bajo supervisión y cumpliendo la coordinación de actividades empresariales",
+      "La de contrata exime de mostrar el DNI en portería",
+      "La de visita permite pernoctar en el edificio"
+    ],
+    "correct": 1,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Tipología de Acreditaciones",
+    "explanation": "Distinguir colores/tipos de acreditación permite identificar visualmente si alguien está en una zona autorizada o requiere acompañamiento.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 454,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "Si un ciudadano entra en la recepción muy alterado y alzando la voz por un retraso en su trámite, ¿qué técnica de atención inicial es la más adecuada?",
+    "options": [
+      "Contestar en el mismo tono para imponer autoridad",
+      "Ignorarle y seguir mirando el ordenador hasta que se marche",
+      "Mantener la calma y una postura abierta sin invadir su espacio personal, escuchar activamente sin interrumpir, validar su malestar sin darle la razón si no procede y reconducir con tono pausado hacia una solución o responsable",
+      "Cerrar la puerta con llave para que no salga"
+    ],
+    "correct": 2,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Atención al Ciudadano en Situaciones de Tensión",
+    "explanation": "La desescalada verbal (calma, escucha activa, tono firme pero sereno, distancia de seguridad) reduce el conflicto y evita incidentes.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 455,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "Conforme al artículo 16.1 de la Ley Orgánica 4/2015, de Protección de la Seguridad Ciudadana, ¿quiénes tienen la competencia legal para requerir la identificación coercitiva en la vía pública o trasladar a dependencias policiales a efectos de identificación?",
+    "options": [
+      "Cualquier auxiliar de servicios administrativos de un Ministerio",
+      "Los repartidores de paquetería urgente",
+      "Los ordenanzas de colegios públicos exclusivamente",
+      "Los agentes de las Fuerzas y Cuerpos de Seguridad"
+    ],
+    "correct": 3,
+    "law": "Ley Orgánica 4/2015",
+    "article": "Art. 16.1 LO 4/2015",
+    "explanation": "El personal auxiliar verifica la identidad para autorizar la entrada a un recinto, pero las potestades de identificación coercitiva y traslado a dependencias policiales (máx. 6 h) corresponden exclusivamente a las Fuerzas y Cuerpos de Seguridad.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 456,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "¿Qué debe hacerse con las llaves maestras o de dependencias sensibles custodiadas en el mostrador de control o conserjería?",
+    "options": [
+      "Guardarlas en un armario o llavero de seguridad cerrado bajo llave, entregándolas únicamente a personal autorizado y registrando fecha, hora, persona que la retira y hora de devolución",
+      "Dejarlas colgadas a la vista en un panel sin cerradura junto a la puerta de la calle",
+      "Entregarlas a cualquier visitante que diga venir de parte de un funcionario",
+      "Hacer copias de repuesto en una ferretería por iniciativa propia sin autorización"
+    ],
+    "correct": 0,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Custodia y Control de Llaves",
+    "explanation": "El control estricto de llaves (armario cerrado y libro de registro de entrega/devolución) es básico en el puesto de conserjería/acceso.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 457,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "En la apertura matinal de un edificio oficial, si el auxiliar detecta una ventana forzada o una cerradura manipulada antes de que llegue el resto del personal, ¿qué debe hacer primero?",
+    "options": [
+      "Entrar solo a revisar todas las habitaciones para ver si falta algún ordenador",
+      "No tocar ni alterar posibles indicios, no acceder a la zona afectada por seguridad y avisar de inmediato a Seguridad / Fuerzas y Cuerpos de Seguridad y a su superior jerárquico",
+      "Limpiar los cristales rotos para que no se note al abrir al público",
+      "Llamar a un cerrajero particular pagándolo de su bolsillo"
+    ],
+    "correct": 1,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Incidencias en Apertura de Edificios",
+    "explanation": "Ante indicios de intrusión, prima la seguridad personal y preservar la escena para las fuerzas de seguridad.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 458,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "¿Cuál es la conducta correcta respecto a la orientación de la pantalla del puesto de control de accesos donde aparece el listado de visitantes del día?",
+    "options": [
+      "Orientarla hacia el público para que los visitantes puedan leer el DNI y nombre de quienes entraron antes",
+      "Imprimir el listado y pegarlo en la puerta principal",
+      "Orientarla hacia el mostrador y bloquear la sesión al ausentarse",
+      "Dejar la sesión abierta sin contraseña durante todo el turno de noche"
+    ],
+    "correct": 2,
+    "law": "Reglamento General de Protección de Datos (RGPD) / LOPDGDD 3/2018",
+    "article": "Art. 5.1.f) y 32 RGPD",
+    "explanation": "El principio de integridad y confidencialidad exige evitar que terceros no autorizados visualicen datos personales de otros visitantes.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 459,
+    "block": "especifico",
+    "topicId": 5,
+    "topic": "Tema 5: Control de Accesos y Visitas",
+    "question": "Si en un control de accesos se presenta una persona con discapacidad visual acompañada de un perro guía debidamente acreditado, ¿cuál es la actuación procedente?",
+    "options": [
+      "Prohibir la entrada del perro por tratarse de un edificio administrativo",
+      "Exigir una tasa municipal especial por acceso animal",
+      "Obligar a dejar el perro atado en la acera exterior",
+      "Permitir el acceso de la persona usuaria acompañada de su perro guía en igualdad de condiciones, sin coste ni restricción injustificada"
+    ],
+    "correct": 3,
+    "law": "RDL 1/2013 TRLGDPD",
+    "article": "Accesibilidad y Perros de Asistencia",
+    "explanation": "La normativa de accesibilidad y derechos de las personas con discapacidad garantiza el acceso con perro guía o de asistencia a edificios y dependencias públicas.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 460,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "Al recibir un bulto de una empresa de mensajería en el registro o recepción, ¿qué comprobación debe hacerse ANTES de firmar el albarán o PDA del repartidor?",
+    "options": [
+      "Comprobar que el destinatario y domicilio corresponden al organismo, verificar el número de bultos frente al albarán y revisar el estado exterior del embalaje",
+      "Firmar primero sin mirar el paquete para no hacer esperar al transportista",
+      "Abrir todos los paquetes personales del personal delante del repartidor",
+      "Pagar en efectivo el porte aunque venga a portes pagados"
+    ],
+    "correct": 0,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Recepción de Paquetería y Albaranes",
+    "explanation": "La firma del albarán sin reservas implica conformidad con el estado aparente y el número de bultos recibidos.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 461,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "Si un paquete llega con la caja claramente aplastada o humedecida, pero el destinatario no está presente para abrirlo en ese momento, ¿qué debe anotar el auxiliar en el albarán o dispositivo del repartidor?",
+    "options": [
+      "Firmar \"Conforme\" y ya reclamar el mes siguiente",
+      "Hacer constar expresamente una reserva escrita en el albarán antes de firmar, o rechazarlo si viene abierto o con derrame peligroso",
+      "Tachar el nombre del destinatario",
+      "No firmar nada y quedarse con el paquete a la fuerza"
+    ],
+    "correct": 1,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Reservas en Albarán de Entrega",
+    "explanation": "Sin reserva escrita en el momento de la entrega, la reclamación posterior por daños aparentes ante el transportista suele ser rechazada.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 462,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "¿Qué caracteriza específicamente a la «valija oficial» o «valija interna» entre sedes o unidades de un mismo Ministerio u organismo?",
+    "options": [
+      "Se envía siempre sin sobre ni cierre, sujeta con una goma elástica",
+      "Solo puede contener paquetes comerciales privados de los empleados",
+      "Es un envase o saca reutilizable destinada al transporte regular de documentación y expedientes internos entre dependencias",
+      "Requiere sello de correos ordinario en cada hoja interior"
+    ],
+    "correct": 2,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Gestión de Valija Oficial",
+    "explanation": "La valija agiliza y asegura el circuito regular de documentación interna entre sedes del organismo mediante sacas o envases cerrados y etiquetados.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 463,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "¿Cuál de los siguientes indicios debe hacer sospechar al auxiliar que un paquete o sobre recibido puede ser peligroso (amenaza NRBQ o artefacto)?",
+    "options": [
+      "Que traiga el logotipo impreso de un proveedor habitual del organismo",
+      "Que venga en formato DIN A4 estándar",
+      "Que llegue antes de las 10:00 de la mañana",
+      "Manchas aceitosas o decoloración en el envoltorio, olor extraño, peso excesivo o desequilibrado para su tamaño, cables/baterías visibles o exceso exagerado de cinta adhesiva y sellos sin remitente claro"
+    ],
+    "correct": 3,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Protocolo ante Paquetes Sospechosos",
+    "explanation": "Los signos clásicos de paquete sospechoso son: sin remitente o remitente incoherente, exceso de franqueo/cinta, manchas aceitosas, olor anómalo, peso asimétrico o rigidez/cables.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 464,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "Ante la detección de un paquete con claros indicios de ser sospechoso o contener polvo desconocido, ¿qué acción está TERMINANTEMENTE PROHIBIDA?",
+    "options": [
+      "Sumergirlo en agua, abrirlo en otra sala o sacudirlo para ver qué lleva dentro",
+      "No manipularlo, no agitarlo, aislar la estancia y avisar a Seguridad / emergencias",
+      "Evitar que otras personas se acerquen al bulto",
+      "Lavarse las manos si se tocó el exterior antes de detectar el indicio"
+    ],
+    "correct": 0,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Actuación ante Paquete Sospechoso",
+    "explanation": "Nunca debe abrirse, agitarse, golpearse ni mojarse un paquete sospechoso; se deja quieto, se evacua/acordona la zona y se avisa a Seguridad.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 465,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "Según la Guía Técnica del INSST para el Real Decreto 487/1997 sobre manipulación manual de cargas, ¿cuál es el peso máximo recomendado en condiciones ideales de levantamiento para la población trabajadora general?",
+    "options": [
+      "10 kg",
+      "25 kg",
+      "35 kg",
+      "50 kg"
+    ],
+    "correct": 1,
+    "law": "Real Decreto 487/1997",
+    "article": "Art. 3 y Guía Técnica RD 487/1997",
+    "explanation": "En condiciones ideales, el peso máximo recomendado con carácter general es de 25 kg (15 kg para mujeres, trabajadores jóvenes o mayores, y hasta 40 kg solo para trabajadores sanos y entrenados en tareas esporádicas).",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 466,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "De acuerdo con la misma Guía Técnica del Real Decreto 487/1997, cuando se manipulan cargas manualmente, ¿cuál es la postura correcta al recoger una caja pesada del suelo?",
+    "options": [
+      "Mantener las piernas totalmente rectas y doblar la espalda en ángulo de 90 grados",
+      "Girar bruscamente el tronco mientras se eleva el peso",
+      "Aproximarse a la carga, separar los pies para dar una postura estable, doblar las rodillas manteniendo la espalda recta y levantar con la fuerza de las piernas pegando la carga al cuerpo",
+      "Sujetar la caja con los brazos totalmente extendidos lejos del pecho"
+    ],
+    "correct": 2,
+    "law": "Real Decreto 487/1997",
+    "article": "Anexo y Guía Técnica RD 487/1997",
+    "explanation": "Doblar las rodillas, mantener la espalda recta, pegar la carga al cuerpo y evitar giros de tronco previene lesiones dorsolumbares.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 467,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "Cuando un paquete tiene marcada en su etiqueta la palabra «FRÁGIL» o el pictograma de una copa rota junto a dos flechas hacia arriba, ¿qué significa?",
+    "options": [
+      "Que puede apilarse debajo de cajas metálicas pesadas",
+      "Que debe almacenarse a la intemperie bajo la lluvia",
+      "Que contiene material radiactivo",
+      "Que su contenido es delicado y debe colocarse siempre en la posición indicada por las flechas, sin voltearlo ni apilar cargas encima"
+    ],
+    "correct": 3,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Simbología de Embalaje (ISO 780)",
+    "explanation": "Las dos flechas verticales indican \"Este lado hacia arriba\" y la copa indica contenido frágil que no debe recibir golpes ni peso encima.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 468,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "En la preparación de un envío de paquetería oficial con material delicado o documentación en cajas, ¿qué material de relleno y cierre es el adecuado?",
+    "options": [
+      "Rellenar los huecos con material amortiguador, cerrar las solapas en forma de \"H\" con cinta de precinto resistente y colocar etiqueta clara de origen y destino",
+      "Dejar la caja medio vacía para que los objetos reboten libremente",
+      "Atar la caja únicamente con un cordel fino de algodón sin cinta adhesiva",
+      "Escribir la dirección con lápiz blando sobre cinta transparente brillante"
+    ],
+    "correct": 0,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Embalaje y Flejado de Paquetes",
+    "explanation": "El sellado en \"H\" (junta central y bordes laterales) y la amortiguación interior evitan aperturas accidentales y roturas durante el transporte.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 469,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "¿Para qué sirve el «flejado» (colocación de tiras plásticas o metálicas tensadas alrededor de una caja o palé)?",
+    "options": [
+      "Para decorar el paquete con los colores del Ministerio",
+      "Para reforzar la resistencia del embalaje, asegurar que no se abra en tránsito o agrupar varios bultos de forma compacta y segura",
+      "Para sustituir la etiqueta de dirección postal",
+      "Para impermeabilizar papel sin envolver"
+    ],
+    "correct": 1,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Técnicas de Embalaje",
+    "explanation": "El fleje da cohesión mecánica a cajas pesadas o agrupaciones paletizadas.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 470,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "Si en la unidad de paquetería/cartería interna se recibe un paquete dirigido a un funcionario que está de vacaciones o en comisión de servicio de larga duración, ¿qué debe hacer el auxiliar?",
+    "options": [
+      "Dejarlo tirado en el pasillo frente a su despacho cerrado",
+      "Abrir el paquete para ver si es urgente",
+      "Custodiarlo en lugar seguro, registrar su recepción y avisar al responsable de su unidad o secretaría para que decida si debe recogerse o esperar a su regreso",
+      "Devolverlo automáticamente sin preguntar a nadie el mismo día"
+    ],
+    "correct": 2,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Distribución Interna de Paquetería",
+    "explanation": "Nunca se dejan paquetes desatendidos en pasillos ni se abren paquetes nominales ajenos; se custodian y se avisa a la unidad.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 471,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "¿Qué diferencia existe entre «portes pagados» y «portes debidos» en un envío de paquetería?",
+    "options": [
+      "En portes pagados paga el destinatario al recibir el paquete",
+      "No existe ninguna diferencia contable ni operativa",
+      "Portes debidos significa que el paquete es gratuito para siempre",
+      "En portes pagados el envío ya ha sido abonado por el remitente en origen; en portes debidos el importe del transporte debe abonarse en destino al entregarse"
+    ],
+    "correct": 3,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Condiciones Económicas de Envío",
+    "explanation": "Un auxiliar no debe abonar un envío a portes debidos salvo autorización previa expresa de la unidad destinataria o caja pagadora.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 472,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "En la clasificación y almacenaje temporal de paquetería dentro del almacén o cuarto de valija, ¿cómo deben colocarse las cajas en las estanterías?",
+    "options": [
+      "Las más pesadas y voluminosas en los estantes inferiores y las más ligeras en los estantes superiores, sin sobresalir del borde",
+      "Las más pesadas en los estantes más altos y las ligeras abajo",
+      "Bloqueando las salidas de emergencia para ahorrar espacio",
+      "Apiladas directamente sobre charcos de limpieza"
+    ],
+    "correct": 0,
+    "law": "Real Decreto 486/1997",
+    "article": "Seguridad en Almacenamiento y Estanterías",
+    "explanation": "Colocar el peso abajo da estabilidad a la estantería y evita lesiones al bajar cargas por encima de los hombros.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 473,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "Cuando se realiza un envío de valija oficial con documentación urgente entre dos sedes del Ministerio, ¿qué documento suele acompañar a la saca para dejar trazabilidad de entrega y recogida?",
+    "options": [
+      "Una factura proforma de aduanas",
+      "Una hoja de ruta o relación de entrega/control de valija con fecha, origen, destino, número de sacas/precinto y firma de quien entrega y recibe",
+      "El título académico del ordenanza",
+      "Una instancia general del ciudadano"
+    ],
+    "correct": 1,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Trazabilidad de Valija Oficial",
+    "explanation": "La hoja de ruta o albarán interno permite verificar en qué punto de la cadena se encuentra cada envío.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 474,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "Si una máquina transpaleta manual se utiliza para mover un palé pesado de cajas de folios en el muelle o almacén, ¿cómo debe circular el operario?",
+    "options": [
+      "Bajando rampas de espaldas dejando que el palé le empuje",
+      "A máxima velocidad corriendo por los pasillos de oficinas",
+      "Tirando de la carga con visibilidad del recorrido, sin superar la capacidad máxima de la transpaleta y sin transportar nunca personas encima de las horquillas",
+      "Con las horquillas elevadas a 30 cm del suelo en las curvas"
+    ],
+    "correct": 2,
+    "law": "Real Decreto 487/1997",
+    "article": "Uso Seguro de Transpaletas",
+    "explanation": "Las horquillas deben ir lo más bajas posible al desplazarse y nunca se debe ir delante de la carga en pendientes descendentes.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 475,
+    "block": "especifico",
+    "topicId": 6,
+    "topic": "Tema 6: Paquetería y Valija Oficial",
+    "question": "En un envío urgente mediante mensajería externa contratada por el organismo, ¿qué dato resulta imprescindible verificar en la etiqueta antes de entregar el paquete al mensajero?",
+    "options": [
+      "El grupo sanguíneo del conserje",
+      "La fecha de nacimiento del remitente",
+      "El número de afiliación a la Seguridad Social del destinatario",
+      "Dirección completa, código postal y código de seguimiento"
+    ],
+    "correct": 3,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Etiquetado de Envíos",
+    "explanation": "Un código postal erróneo o la falta de teléfono/unidad de contacto provoca devoluciones o retrasos críticos en mensajería.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 476,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "Según la norma ISO 216 (DIN 476), ¿qué relación matemática constante guardan entre sí el lado mayor y el lado menor de cualquier formato de la serie A?",
+    "options": [
+      "1 : √2",
+      "1 : 1 (cuadrado perfecto)",
+      "1 : 2 (el doble exactamente)",
+      "2 : 3"
+    ],
+    "correct": 0,
+    "law": "Norma ISO 216 / DIN 476 (Formatos de Papel)",
+    "article": "ISO 216 / DIN 476",
+    "explanation": "La proporción 1:√2 garantiza que al doblar o cortar una hoja por la mitad de su lado largo se mantenga exactamente la misma proporción.",
+    "sourceType": "original_propia",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 477,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "De acuerdo con la norma ISO 216 (DIN 476), ¿cuáles son las dimensiones exactas del formato DIN A4?",
+    "options": [
+      "297 × 420 mm",
+      "210 × 297 mm",
+      "148 × 210 mm",
+      "420 × 594 mm"
+    ],
+    "correct": 1,
+    "law": "Norma ISO 216 / DIN 476 (Formatos de Papel)",
+    "article": "ISO 216 Serie A",
+    "explanation": "A4 = 210 × 297 mm. (A3 = 297 × 420 mm; A5 = 148 × 210 mm; A2 = 420 × 594 mm).",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 478,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "¿Cuántos pliegos de tamaño DIN A5 se obtienen al cortar una hoja completa de formato DIN A3?",
+    "options": [
+      "2 pliegos",
+      "8 pliegos",
+      "4 pliegos",
+      "16 pliegos"
+    ],
+    "correct": 2,
+    "law": "Norma ISO 216 / DIN 476 (Formatos de Papel)",
+    "article": "ISO 216 Serie A",
+    "explanation": "Cada salto numérico duplica o divide por 2: un A3 equivale a 2 A4, y cada A4 equivale a 2 A5, por lo que 1 A3 = 4 A5.",
+    "sourceType": "original_propia",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 479,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "¿Cuál es el tamaño aproximado de un pliego base DIN A0 y qué superficie ocupa exactamente?",
+    "options": [
+      "594 × 841 mm y 0,5 m²",
+      "420 × 594 mm y 0,25 m²",
+      "1000 × 1414 mm y 2 m²",
+      "841 × 1189 mm y 1 m²"
+    ],
+    "correct": 3,
+    "law": "Norma ISO 216 / DIN 476 (Formatos de Papel)",
+    "article": "ISO 216 Serie A",
+    "explanation": "El formato A0 mide 841 × 1189 mm y tiene una superficie de 1 metro cuadrado.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 480,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "En reprografía y correo administrativo, ¿para qué se utiliza principalmente la serie C (ej. C4, C5, C6) de la norma ISO 269 / DIN 476?",
+    "options": [
+      "Para sobres destinados a alojar hojas de la serie A del mismo número sin doblar",
+      "Para planos de arquitectura de gran tamaño",
+      "Para cartulinas de encuadernación térmica únicamente",
+      "Para etiquetas de código de barras de cajas"
+    ],
+    "correct": 0,
+    "law": "Norma ISO 216 / DIN 476 (Formatos de Papel)",
+    "article": "ISO 216 / ISO 269 Serie C",
+    "explanation": "La serie C es la media geométrica entre A y B, diseñada para que un sobre C4 (229 × 324 mm) contenga cómodamente un A4 (210 × 297 mm) sin doblar.",
+    "sourceType": "original_propia",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 481,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "¿Qué formato de sobre es el adecuado para introducir una hoja DIN A4 doblada por la mitad (tamaño A5)?",
+    "options": [
+      "Sobre C4",
+      "Sobre C5",
+      "Sobre C6 (114 × 162 mm)",
+      "Sobre A6"
+    ],
+    "correct": 1,
+    "law": "Norma ISO 216 / DIN 476 (Formatos de Papel)",
+    "article": "ISO 269 Serie C",
+    "explanation": "C5 aloja un A5 sin doblar (= A4 doblado una vez). C6 aloja un A6 (= A4 doblado en cuatro).",
+    "sourceType": "original_propia",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 482,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "Si queremos ampliar un documento original tamaño DIN A4 al tamaño DIN A3 en una fotocopiadora, ¿qué porcentaje de zoom debemos seleccionar?",
+    "options": [
+      "120%",
+      "200%",
+      "141%",
+      "71%"
+    ],
+    "correct": 2,
+    "law": "Norma ISO 216 / DIN 476 (Formatos de Papel)",
+    "article": "Escala de Ampliación Reprográfica",
+    "explanation": "Para pasar de A4 a A3 (un paso arriba en la serie A) se multiplica linealmente por √2 ≈ 1,414 = 141%. Para reducir de A3 a A4 se usa 1/√2 ≈ 71%.",
+    "sourceType": "original_propia",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 483,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "En una fotocopiadora o impresora láser multifunción, si necesitamos reducir un plano DIN A3 para que quepa en un folio DIN A4, ¿qué porcentaje de escala aplicaremos?",
+    "options": [
+      "50%",
+      "25%",
+      "141%",
+      "71%"
+    ],
+    "correct": 3,
+    "law": "Norma ISO 216 / DIN 476 (Formatos de Papel)",
+    "article": "Escala de Reducción Reprográfica",
+    "explanation": "De A3 a A4 la reducción lineal es 70,7% (71% en los equipos). De A3 a A5 (dos pasos) sería 50%.",
+    "sourceType": "original_propia",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 484,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "¿Qué función cumple la «unidad de fusión» o «fusor» en una impresora láser o fotocopiadora electrofotográfica?",
+    "options": [
+      "Aplicar calor y presión mediante rodillos para fijar permanentemente el polvo de tóner sobre el papel",
+      "Perforar las hojas para poner el gusanillo",
+      "Escanear el original mediante luz LED",
+      "Contar el número de copias realizadas por departamento"
+    ],
+    "correct": 0,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Funcionamiento de Fotocopiadoras",
+    "explanation": "Por eso las hojas recién impresas en láser salen calientes y nunca debe introducirse papel con grapas, clips o plásticos no aptos para altas temperaturas en el fusor.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 485,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "Cuando se produce un atasco de papel en la zona del fusor de una fotocopiadora, ¿qué precaución de seguridad debe tomar el auxiliar antes de retirar el papel?",
+    "options": [
+      "Meter un destornillador metálico con la máquina encendida",
+      "Apagar el equipo si es necesario o seguir las palancas señalizadas en verde/naranja y esperar unos segundos para evitar quemaduras en los rodillos calientes del fusor, tirando suavemente sin rasgar el papel",
+      "Rociar agua sobre los rodillos para enfriarlos rápido",
+      "Golpear la bandeja lateral hasta que salga el folio"
+    ],
+    "correct": 1,
+    "law": "Ley 31/1995 de Prevención de Riesgos Laborales",
+    "article": "Mantenimiento Básico y Seguridad en Reprografía",
+    "explanation": "Los rodillos del fusor alcanzan altas temperaturas (180–200 °C); además, rasgar el papel deja restos dentro que provocan nuevos atascos.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 486,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "En trabajos de encuadernación de expedientes administrativos, ¿cuál es la principal ventaja de la encuadernación en «espiral / canutillo plástico» frente al «encolado térmico (fresado)»?",
+    "options": [
+      "Es más resistente al agua",
+      "No requiere perforar las hojas previamente",
+      "Permite abrir el documento completamente 360° o añadir y sustituir hojas fácilmente sin dañar el lomo",
+      "Solo sirve para documentos de menos de 5 hojas"
+    ],
+    "correct": 2,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Técnicas de Encuadernación",
+    "explanation": "El canutillo plástico y la espiral permiten apertura plana y comodidad de lectura; el canutillo además permite reabrirse para actualizar hojas.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 487,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "Según la norma DIN 66399 sobre destrucción segura de documentos en papel (categoría P), ¿qué nivel se recomienda habitualmente para documentación con datos personales sensibles o información confidencial administrativa?",
+    "options": [
+      "Nivel P-1 (tiras anchas de hasta 12 mm)",
+      "No existe ninguna norma sobre tamaño de partícula",
+      "Nivel P-0 (romper el folio en dos mitades a mano)",
+      "Nivel P-4 o superior"
+    ],
+    "correct": 3,
+    "law": "Norma DIN 66399 (Niveles de Destrucción de Soportes de Información)",
+    "article": "Norma DIN 66399",
+    "explanation": "P-1 y P-2 son corte en tiras (baja seguridad). Para datos personales y documentación confidencial se exige corte cruzado/partículas P-3, P-4 o P-5 (y P-6/P-7 para secretos oficiales).",
+    "sourceType": "original_propia",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 488,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "¿Qué gramaje tiene habitualmente el papel estándar de oficina empleado para impresión y fotocopias diarias en DIN A4?",
+    "options": [
+      "80 g/m²",
+      "30 g/m²",
+      "250 g/m²",
+      "400 g/m²"
+    ],
+    "correct": 0,
+    "law": "Norma ISO 216 / DIN 476 (Formatos de Papel)",
+    "article": "Gramajes Estándar de Papel",
+    "explanation": "El papel estándar de oficina es de 80 g/m² (entre 75 y 90 g/m²); a partir de 160–250 g/m² se consideran cartulinas.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 489,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "En una fotocopiadora profesional, ¿para qué sirve la función de «clasificado» o «intercalado» (Collate)?",
+    "options": [
+      "Para imprimir solo las páginas pares",
+      "Para generar juegos completos y ordenados cuando se imprimen varias copias de un documento multipágina, en lugar de agrupar todas las páginas 1 juntas y luego todas las 2",
+      "Para cambiar automáticamente el tóner negro por cian",
+      "Para borrar los encabezados del documento"
+    ],
+    "correct": 1,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Opciones de Reprografía",
+    "explanation": "El intercalado/clasificado entrega cada ejemplar ordenado de principio a fin, ahorrando alzarlo a mano.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 490,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "¿Qué riesgo grave presenta el uso de una guillotina manual de palanca en la sala de reprografía si no se utiliza correctamente?",
+    "options": [
+      "Sobrecalentamiento de la red eléctrica",
+      "Emisión de radiación ionizante",
+      "Atrapamiento o corte grave en dedos y manos; debe usarse siempre con la pantalla protectora bajada y dejar la cuchilla bloqueada abajo con el seguro puesto al terminar",
+      "Desmagnetización de las tarjetas de acceso"
+    ],
+    "correct": 2,
+    "law": "Ley 31/1995 de Prevención de Riesgos Laborales",
+    "article": "Seguridad con Guillotinas y Cizallas",
+    "explanation": "La regla de oro en guillotinas: nunca retirar la guarda protectora y dejar siempre la cuchilla bajada y bloqueada al finalizar.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 491,
+    "block": "especifico",
+    "topicId": 7,
+    "topic": "Tema 7: Reprografía y Formatos DIN",
+    "question": "Si al imprimir por ambas caras (dúplex) un documento apaisado, las páginas pares salen boca abajo respecto a las impares, ¿qué ajuste de impresión debemos cambiar?",
+    "options": [
+      "Cambiar el tamaño de papel a A0",
+      "Desactivar el modo blanco y negro",
+      "Aumentar el gramaje en la bandeja 1",
+      "Cambiar el volteo de \"Voltear por el borde largo\" a \"Voltear por el borde corto\""
+    ],
+    "correct": 3,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Configuración Dúplex en Impresión",
+    "explanation": "En vertical suele voltearse por el borde largo; en apaisado, para leer como cuaderno vertical o calendario, debe elegirse borde corto o largo según el encuadernado.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 492,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "Según el artículo 21 de la Ley 43/2010 del Servicio Postal Universal, ¿qué envíos postales nacionales y transfronterizos están incluidos en el ámbito del servicio postal universal respecto a su peso máximo?",
+    "options": [
+      "Envíos ordinarios y certificados de cartas y tarjetas postales hasta 2 kg, y paquetes postales hasta 10 kg",
+      "Cartas y tarjetas postales hasta 1 kg y paquetes hasta 5 kg",
+      "Cualquier paquete de hasta 50 kg sin límite de dimensiones",
+      "Exclusivamente telegramas y burofaxes internacionales"
+    ],
+    "correct": 0,
+    "law": "Ley 43/2010 del Servicio Postal Universal",
+    "article": "Art. 21.1 Ley 43/2010",
+    "explanation": "El servicio postal universal incluye cartas y tarjetas postales de hasta 2 kg y paquetes postales (con o sin valor comercial) de hasta 10 kg.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 493,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "Conforme al artículo 22.1 de la Ley 43/2010, el servicio postal universal se prestará de forma permanente en todo el territorio nacional y a precios asequibles para todos los usuarios. Además, ¿con qué frecuencia mínima de recogida y entrega debe realizarse en días laborables?",
+    "options": [
+      "Una vez por semana",
+      "5 días a la semana como mínimo",
+      "Tres días alternos al mes",
+      "Únicamente los lunes y jueves"
+    ],
+    "correct": 1,
+    "law": "Ley 43/2010 del Servicio Postal Universal",
+    "article": "Art. 24 Ley 43/2010",
+    "explanation": "El operador designado debe efectuar al menos una recogida y una entrega en el domicilio de cada persona física o jurídica todos los días laborables, al menos cinco días a la semana.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 494,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "Según el artículo 14 del Real Decreto 1829/1999 (Reglamento Postal), ¿qué envíos postales garantizan la constancia de su imposición, entrega bajo firma del destinatario o persona autorizada y trazabilidad individualizada?",
+    "options": [
+      "Las cartas ordinarias sin certificar",
+      "Los impresos publicitarios sin dirección",
+      "Los envíos certificados",
+      "Las tarjetas postales con franqueo ordinario"
+    ],
+    "correct": 2,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 14 y 32 RD 1829/1999",
+    "explanation": "El carácter certificado aporta resguardo de admisión y entrega bajo firma, permitiendo además añadir aviso de recibo (Acuse de Recibo).",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 495,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "¿Qué valor añadido aporta el «Burofax» con certificación de texto frente a una carta certificada tradicional?",
+    "options": [
+      "Es más barato que una carta ordinaria",
+      "No requiere identificar al destinatario",
+      "Permite enviar objetos metálicos pesados de hasta 20 kg",
+      "Acredita fehacientemente ante terceros no solo el envío y la entrega, sino también el contenido literal exacto del documento enviado"
+    ],
+    "correct": 3,
+    "law": "Real Decreto 1829/1999",
+    "article": "Servicios Telegráficos y Burofax",
+    "explanation": "Una carta certificada acredita el envío/entrega de un sobre cerrado, pero no su contenido; el burofax con certificación de texto acredita también el contenido íntegro.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 496,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "Conforme al artículo 42.2 de la Ley 39/2015 y el Reglamento Postal (RD 1829/1999), cuando una notificación administrativa en papel se practica en el domicilio del interesado y nadie se hace cargo de ella, ¿cuándo debe repetirse el intento de entrega?",
+    "options": [
+      "Una sola vez en hora distinta dentro de los 3 días siguientes",
+      "A la misma hora exactamente al día siguiente",
+      "Diez veces durante el mes siguiente",
+      "No se repite nunca; se devuelve en el primer intento"
+    ],
+    "correct": 0,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 42 RD 1829/1999 / Art. 42.2 Ley 39/2015",
+    "explanation": "Si el primer intento antes de las 15:00 h resulta infructuoso, el segundo se realizará después de las 15:00 h (y viceversa, con margen de al menos 3 horas) dentro de los 3 días siguientes.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 497,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "Según el artículo 42.2 de la Ley 39/2015, si el primer intento de notificación administrativa en domicilio se realizó antes de las quince horas, el segundo intento deberá realizarse:",
+    "options": [
+      "También antes de las quince horas",
+      "Después de las quince horas, dejando en todo caso al menos un margen de diferencia de tres horas entre ambos intentos",
+      "A las 23:00 horas de la noche",
+      "Al mes siguiente a la misma hora"
+    ],
+    "correct": 1,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 42.2 Ley 39/2015",
+    "explanation": "Esta regla garantiza que si el ciudadano trabaja por la mañana se intente por la tarde (o viceversa), con un mínimo de 3 horas de diferencia.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 498,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "En la gestión de correspondencia de salida de un organismo público, ¿qué significa el sistema de «franqueo pagado»?",
+    "options": [
+      "Que el destinatario paga los sellos al cartero en su casa",
+      "Que los envíos son gratuitos por ley sin facturación alguna",
+      "Que el organismo remitente tiene autorización del operador postal para estampar el cajetín de \"Franqueo Pagado\" en los envíos y liquidar periódicamente el importe según albarán de entrega",
+      "Que se pegan sellos usados de cartas anteriores"
+    ],
+    "correct": 2,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 18 y ss. RD 1829/1999 (Sistemas de Franqueo)",
+    "explanation": "El franqueo pagado y las máquinas de franquear evitan pegar sellos manuales en envíos masivos o institucionales.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 499,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "De acuerdo con el artículo 28 del Reglamento Postal (RD 1829/1999), ¿qué ocurre si un envío postal ordinario se deposita con franqueo insuficiente?",
+    "options": [
+      "Se destruye en el buzón inmediatamente",
+      "Pasa a ser certificado automáticamente",
+      "Se entrega al remitente sin abrir con multa penal",
+      "Debe cursarse a destino gravado con la tasa correspondiente, salvo que se trate de envíos masivos o publicitarios no admitidos"
+    ],
+    "correct": 3,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 28 RD 1829/1999",
+    "explanation": "El art. 28 del Reglamento Postal regula la insuficiencia de franqueo con tasa por el doble de la diferencia (salvo excepciones).",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 500,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "Al recibir la correspondencia de entrada dirigida a una unidad administrativa concreta sin indicación de \"Confidencial\" ni \"Personal\", ¿cuál es el orden correcto de operaciones en el Registro/Cartería?",
+    "options": [
+      "Clasificar los envíos, abrir el resto con cuidado sin dañar el contenido, sellar fecha de entrada y distribuir a las unidades",
+      "Tirar los sobres antes de comprobar el remitente",
+      "Leer las cartas personales de los funcionarios en voz alta",
+      "Guardarlas en un cajón sin registrar durante una semana"
+    ],
+    "correct": 0,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Tratamiento de Correspondencia de Entrada",
+    "explanation": "Las cartas marcadas como \"Personal\", \"Confidencial\" o \"Privado\" nunca se abren en cartería/registro; se entregan cerradas a su destinatario.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 501,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "En el sobre de una carta oficial en español, ¿en qué esquina debe colocarse obligatoriamente el franqueo (sello o estampación de máquina de franquear)?",
+    "options": [
+      "Esquina inferior izquierda",
+      "Esquina superior derecha",
+      "Esquina superior izquierda",
+      "En el reverso sobre la solapa"
+    ],
+    "correct": 1,
+    "law": "Real Decreto 1829/1999",
+    "article": "Normalización de Envíos Postales",
+    "explanation": "Esquina superior derecha: franqueo. Esquina superior izquierda (o reverso): remitente. Zona inferior derecha: destinatario.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 502,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "Si una carta ordinaria dirigida a un Ministerio tiene un sobre con ventanilla transparente, ¿qué requisito debe cumplir el documento doblado en su interior?",
+    "options": [
+      "Que aparezca el texto completo de la carta por la ventanilla",
+      "Que la ventanilla esté en el reverso del sobre",
+      "Que a través de la ventanilla sea perfectamente visible exclusivamente la dirección completa del destinatario, sin quedar tapada al moverse la hoja",
+      "Que lleve un sello pegado encima del plástico transparente"
+    ],
+    "correct": 2,
+    "law": "Real Decreto 1829/1999",
+    "article": "Normalización de Sobres con Ventanilla",
+    "explanation": "La dirección del destinatario debe quedar nítida y legible dentro de la ventanilla para su lectura óptica automática.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 503,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "Según el artículo 4 del Reglamento Postal (RD 1829/1999), el secreto de las comunicaciones postales implica que los empleados y operadores postales:",
+    "options": [
+      "Pueden abrir cualquier carta para comprobar faltas de ortografía",
+      "Solo protegen las cartas certificadas, no las ordinarias",
+      "Deben publicar diariamente la lista de cartas recibidas",
+      "No pueden facilitar ningún dato relativo a la existencia del envío postal, a su clase, a sus circunstancias exteriores, a la identidad del remitente y del destinatario ni a sus direcciones, salvo las excepciones legales"
+    ],
+    "correct": 3,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 4 RD 1829/1999 / Art. 18.3 CE",
+    "explanation": "El secreto de las comunicaciones postales (art. 18.3 CE y art. 4 RD 1829/1999) protege tanto el contenido como la propia existencia y datos del envío.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 504,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "¿Qué es un «apartado postal» o «apartado de correos»?",
+    "options": [
+      "Un casillero numerado instalado en una oficina postal donde el titular recibe su correspondencia para recogerla allí en lugar de en su domicilio físico",
+      "Un buzón callejero rojo para depositar cartas urgentes",
+      "La última página de un telegrama internacional",
+      "Un sello especial de valor filatélico"
+    ],
+    "correct": 0,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 37 RD 1829/1999",
+    "explanation": "Muchos organismos oficiales disponen de Apartado Oficial de Correos para agilizar la recogida matinal de grandes volúmenes de correspondencia.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 505,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "¿Cuál es el plazo ordinario de permanencia en lista en la oficina de Correos de un envío certificado o notificación cuyo destinatario estuvo ausente y recibió aviso de llegada?",
+    "options": [
+      "2 días naturales",
+      "7 días naturales (para notificaciones administrativas) o 15 días naturales",
+      "60 días hábiles en todos los casos",
+      "24 horas exactas"
+    ],
+    "correct": 1,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 43 y 32 RD 1829/1999",
+    "explanation": "Las notificaciones administrativas permanecen 7 días naturales en lista tras el aviso; los certificados ordinarios, 15 días naturales (salvo que el remitente fije otro plazo).",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 506,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "En la redacción de un aviso de recibo (Acuse de Recibo) en papel, ¿qué debe devolverse finalmente al organismo remitente como prueba de entrega?",
+    "options": [
+      "La carta entera abierta",
+      "El DNI original del destinatario",
+      "La cartulina o documento del Aviso de Recibo debidamente cumplimentado con la fecha, hora y firma del receptor",
+      "El sobre vacío roto"
+    ],
+    "correct": 2,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 32 y 41 RD 1829/1999",
+    "explanation": "El aviso de recibo firmado vuelve al remitente como justificante documental de la fecha exacta de recepción.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 507,
+    "block": "especifico",
+    "topicId": 8,
+    "topic": "Tema 8: Correspondencia y Correos",
+    "question": "¿Qué ocurre jurídicamente según el artículo 41.5 de la Ley 39/2015 cuando el interesado o su representante rechaza la notificación de una actuación administrativa?",
+    "options": [
+      "Se anula automáticamente el procedimiento sancionador",
+      "Se suspende el plazo durante cinco años",
+      "El cartero debe dejar la carta debajo del felpudo como válida",
+      "Se hará constar en el expediente, especificándose las circunstancias del intento de notificación y el medio, dando por efectuado el trámite y siguiéndose el procedimiento"
+    ],
+    "correct": 3,
+    "law": "Real Decreto 1829/1999",
+    "article": "Art. 41.5 Ley 39/2015 / Art. 43 RD 1829/1999",
+    "explanation": "El rechazo por el interesado o su representante no paraliza el procedimiento: se da por efectuado el trámite.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 508,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "Según el artículo 4 de la Ley 9/1968, sobre Secretos Oficiales, ¿a quién corresponde la facultad de declarar una materia como «clasificada» (calificación de secreto o reservado en el ámbito estatal)?",
+    "options": [
+      "Exclusivamente al Consejo de Ministros y a la Junta de Jefes de Estado Mayor",
+      "A cualquier Jefe de Negociado u ordenanza",
+      "A los Alcaldes de capital de provincia",
+      "A los Delegados Sindicales del centro"
+    ],
+    "correct": 0,
+    "law": "Ley 9/1968 sobre Secretos Oficiales",
+    "article": "Art. 4 Ley 9/1968",
+    "explanation": "La competencia para calificar materias clasificadas está estrictamente restringida por el art. 4 de la Ley 9/1968 al Consejo de Ministros y a la Junta de Jefes de Estado Mayor.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 509,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "Conforme al artículo 2 del Decreto 242/1969 (Reglamento de Secretos Oficiales), las materias clasificadas solo pueden ser conocidas por:",
+    "options": [
+      "Cualquier funcionario público que pase por el registro",
+      "Las personas expresamente facultadas para ello por razón de su cargo o función y con la habilitación de seguridad requerida",
+      "Todos los ciudadanos que lo soliciten por transparencia",
+      "Los familiares directos de los altos cargos"
+    ],
+    "correct": 1,
+    "law": "Decreto 242/1969",
+    "article": "Art. 2 Decreto 242/1969",
+    "explanation": "En seguridad de la información rige la \"necesidad de conocer\" (need-to-know) además de la habilitación personal de seguridad.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 510,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "¿Cómo debe realizarse el traslado físico o transporte en mano de documentación clasificada fuera de la unidad o entre edificios oficiales según el Decreto 242/1969?",
+    "options": [
+      "En una carpeta transparente abierta bajo el brazo",
+      "Enviándolo por correo electrónico personal gratuito",
+      "En doble sobre opaco cerrado, acompañado de recibo de entrega",
+      "Metido en una bolsa de plástico transparente junto al almuerzo"
+    ],
+    "correct": 2,
+    "law": "Decreto 242/1969",
+    "article": "Art. 16 y ss. Decreto 242/1969",
+    "explanation": "El doble sobre evita que terceros que manipulan el envío exterior sepan siquiera que contiene materia clasificada; el recibo interior acredita la recepción por la persona autorizada.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 511,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "Si durante un recado oficial en mano se transporta documentación reservada o confidencial y el auxiliar sufre una detención o imprevisto en la vía pública, ¿cuál es su obligación prioritaria respecto al sobre?",
+    "options": [
+      "Dejar el maletín en una cafetería mientras va al baño",
+      "Abrirlo en el autobús para leerlo",
+      "Entregárselo a un desconocido para que lo guarde",
+      "No perder nunca de vista ni abandonar el sobre o maletín bajo ningún concepto, manteniéndolo bajo su custodia personal directa hasta entregarlo al destinatario autorizado o devolverlo al registro de origen"
+    ],
+    "correct": 3,
+    "law": "Ley 9/1968 sobre Secretos Oficiales",
+    "article": "Custodia en Traslado de Documentos",
+    "explanation": "Quien traslada un documento clasificado o oficial es responsable personal de su custodia ininterrumpida hasta obtener firma de recepción.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 512,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "Según el artículo 9 de la Ley 9/1968, cuando una materia clasificada permita prever que pueda llegar a conocimiento de personas no autorizadas o se produzca su extravío, el personal que lo advierta deberá:",
+    "options": [
+      "Ponerlo en conocimiento inmediato de la autoridad o jefe competente para adoptar medidas de protección e investigación",
+      "Ocultarlo para evitar una sanción administrativa",
+      "Publicar un anuncio en prensa buscando el documento",
+      "Fotocopiar otro parecido para sustituirlo"
+    ],
+    "correct": 0,
+    "law": "Ley 9/1968 sobre Secretos Oficiales",
+    "article": "Art. 9 Ley 9/1968",
+    "explanation": "La comunicación inmediata de cualquier brecha, pérdida o compromiso de seguridad es obligatoria para minimizar el daño.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 513,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "En la realización de recados oficiales fuera del centro (entrega de escritos en otros Ministerios, registros, bancos o juzgados), ¿qué debe llevar siempre consigo el personal auxiliar?",
+    "options": [
+      "Únicamente su teléfono móvil personal",
+      "Su acreditación oficial del centro, el documento en sobre cerrado/carpeta de traslado y el volante o copia de registro para recabar el sello/recibí de entrada",
+      "Dinero en efectivo propio por si acaso",
+      "Las llaves maestras de todo su edificio"
+    ],
+    "correct": 1,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Protocolo de Recados Externos",
+    "explanation": "Sin copia sellada o justificante de presentación, el organismo de origen no puede acreditar que el documento se entregó en plazo.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 514,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "Cuando el personal auxiliar recibe un encargo verbal o escrito para realizar un recado oficial urgente, ¿qué datos esenciales debe confirmar antes de salir?",
+    "options": [
+      "El signo del zodiaco del destinatario",
+      "El salario del jefe de la unidad destinataria",
+      "Dirección exacta, persona o registro destinatario, horario de cierre del registro de destino, si requiere espera de respuesta/firma y orden de prioridad si lleva varios encargos",
+      "Si el edificio tiene cafetería"
+    ],
+    "correct": 2,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Planificación de Recados Oficiales",
+    "explanation": "Confirmar horarios de registro (ej. 9:00–14:00 h) y si requiere \"esperar respuesta\" evita desplazamientos fallidos.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 515,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "Respecto al tratamiento de un documento clasificado como «SECRETO» frente a uno de «DIFUSIÓN LIMITADA»:",
+    "options": [
+      "Ambos tienen exactamente el mismo nivel de restricción",
+      "«SECRETO» puede destruirse tirándolo entero a la papelera común",
+      "«DIFUSIÓN LIMITADA» significa que puede publicarse en redes sociales",
+      "«SECRETO» es el grado máximo de clasificación, mientras que «DIFUSIÓN LIMITADA» es el grado inferior dentro de la escala"
+    ],
+    "correct": 3,
+    "law": "Ley 9/1968 sobre Secretos Oficiales",
+    "article": "Escala de Grados de Clasificación",
+    "explanation": "De mayor a menor: 1) Secreto, 2) Reservado, 3) Confidencial, 4) Difusión Limitada.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 516,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "Según el Decreto 242/1969, ¿qué requisito es indispensable para poder reproducir (fotocopiar o escanear) un documento clasificado como Secreto o Reservado?",
+    "options": [
+      "Contar con autorización expresa de la autoridad clasificadora o competente, registrar cada copia numerada y destruir correctamente los borradores o copias defectuosas",
+      "Hacerlo en cualquier copistería comercial de la calle",
+      "Hacer siempre 10 copias de seguridad sin numerar",
+      "Sacarle una foto con el móvil particular"
+    ],
+    "correct": 0,
+    "law": "Decreto 242/1969",
+    "article": "Art. 18 Decreto 242/1969",
+    "explanation": "Las copias de documentos clasificados están estrictamente prohibidas sin autorización expresa y control numérico de ejemplares.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 517,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "Al atender llamadas telefónicas o recados para un superior ausente en una dependencia del Ministerio de Defensa, ¿qué dato debe anotarse en la nota de aviso o recado?",
+    "options": [
+      "Solo el nombre de pila sin teléfono ni motivo",
+      "Fecha y hora de la llamada, nombre completo y organismo/empresa de quien llama, teléfono de contacto, motivo resumido y grado de urgencia",
+      "La opinión personal del auxiliar sobre la llamada",
+      "No se debe anotar nada; basta con confiar en la memoria"
+    ],
+    "correct": 1,
+    "law": "Buenas Prácticas Operativas y Seguridad en Dependencias Oficiales",
+    "article": "Toma de Recados Telefónicos",
+    "explanation": "Un recado incompleto sin fecha, hora o teléfono de retorno impide gestionar la respuesta.",
+    "sourceType": "original_propia",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 518,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "¿Qué deber básico incumple un empleado público que comenta en un transporte público o con amigos detalles sobre expedientes o visitas oficiales que ha presenciado en su trabajo?",
+    "options": [
+      "El deber de puntualidad",
+      "El deber de residencia",
+      "El deber de sigilo y confidencialidad",
+      "Ninguno, si no dice los apellidos completos"
+    ],
+    "correct": 2,
+    "law": "TREBEP / Código de Conducta",
+    "article": "Art. 53.12 TREBEP",
+    "explanation": "El art. 53.12 del TREBEP exige guardar secreto de las materias clasificadas u otras cuya difusión esté prohibida legalmente, y mantener la debida discreción sobre los asuntos conocidos por razón del cargo.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 519,
+    "block": "especifico",
+    "topicId": 9,
+    "topic": "Tema 9: Recados y Documentos Clasificados",
+    "question": "Para destruir un documento clasificado obsoleto o sobrante cuya destrucción haya sido autorizada formalmente, ¿cuál es el método correcto?",
+    "options": [
+      "Tirarlo arrugado al contenedor azul de reciclaje de la calle",
+      "Usarlo por la cara en blanco para imprimir borradores públicos",
+      "Venderlo al peso como papel usado",
+      "Destruirlo mediante trituradora de alta seguridad o incineración controlada levantando el acta de destrucción correspondiente"
+    ],
+    "correct": 3,
+    "law": "Decreto 242/1969",
+    "article": "Art. 21 Decreto 242/1969 / DIN 66399",
+    "explanation": "La destrucción de documentación clasificada requiere reducirla a partículas ilegibles y dejar constancia en acta; nunca se recicla como papel ordinario ni se reutiliza la cara inversa.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 520,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "Según el artículo 29.2 de la Ley 31/1995 de Prevención de Riesgos Laborales, ¿cuál es una obligación expresa de cada trabajador en materia de prevención?",
+    "options": [
+      "Usar adecuadamente los medios con que desarrollen su actividad, no poner fuera de funcionamiento los dispositivos de seguridad e informar de inmediato de cualquier situación que entrañe un riesgo",
+      "Pagar de su salario los equipos de protección individual",
+      "Redactar el Plan de Autoprotección de todo el Ministerio",
+      "Realizar las inspecciones técnicas de los ascensores"
+    ],
+    "correct": 0,
+    "law": "Ley 31/1995 de Prevención de Riesgos Laborales",
+    "article": "Art. 29.2 Ley 31/1995",
+    "explanation": "El trabajador debe usar correctamente máquinas y EPIs, no anular dispositivos de seguridad y comunicar de inmediato cualquier anomalía o riesgo.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 521,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "De acuerdo con el artículo 21.2 de la Ley 31/1995 de Prevención de Riesgos Laborales, en caso de peligro grave, inminente e inevitable, el trabajador tendrá derecho a:",
+    "options": [
+      "Ser sancionado por abandono del puesto",
+      "Interrumpir su actividad y, si fuera necesario, abandonar de inmediato el lugar de trabajo, sin que pueda exigírsele que reanude su actividad mientras persista el peligro",
+      "Continuar trabajando hasta que llegue una orden escrita por correo",
+      "Desconectar las alarmas de incendio para evitar pánico"
+    ],
+    "correct": 1,
+    "law": "Ley 31/1995 de Prevención de Riesgos Laborales",
+    "article": "Art. 21.2 y 21.4 Ley 31/1995",
+    "explanation": "Ante riesgo grave e inminente el trabajador puede interrumpir su trabajo y evacuar sin sufrir perjuicio alguno salvo mala fe o negligencia grave.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 522,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "Según el Anexo III del Real Decreto 486/1997 (Lugares de Trabajo), ¿cuál es el rango de temperatura ambiental obligatorio en locales cerrados donde se realicen trabajos sedentarios propios de oficinas o similares?",
+    "options": [
+      "Entre 10 °C y 20 °C",
+      "Entre 25 °C y 35 °C",
+      "Entre 17 °C y 27 °C",
+      "Entre 5 °C y 15 °C"
+    ],
+    "correct": 2,
+    "law": "Real Decreto 486/1997 sobre disposiciones mínimas de seguridad y salud en los lugares de trabajo",
+    "article": "Anexo III.3.a) RD 486/1997",
+    "explanation": "Trabajos sedentarios (oficinas): 17 a 27 °C. Trabajos ligeros (conserjería activa, almacén ligero): 14 a 25 °C.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 523,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "Conforme al Anexo III del Real Decreto 486/1997, ¿cuál debe ser la humedad relativa en los locales de trabajo cerrados (salvo en locales donde existan riesgos por electricidad estática)?",
+    "options": [
+      "Entre el 10% y el 25%",
+      "Inferior al 15%",
+      "Superior al 90% siempre",
+      "Entre el 30% y el 70%"
+    ],
+    "correct": 3,
+    "law": "Real Decreto 486/1997 sobre disposiciones mínimas de seguridad y salud en los lugares de trabajo",
+    "article": "Anexo III.3.b) RD 486/1997",
+    "explanation": "La humedad relativa general debe estar entre el 30% y el 70% (con límite inferior del 50% donde haya riesgo de electricidad estática).",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 524,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "Según el Anexo I del Real Decreto 486/1997, ¿cuál es la anchura mínima obligatoria de las puertas exteriores y de los pasillos en los lugares de trabajo?",
+    "options": [
+      "Puertas exteriores 80 cm y pasillos 1 metro",
+      "Puertas 60 cm y pasillos 70 cm",
+      "Puertas 1,5 metros y pasillos 3 metros en todo caso",
+      "No existe anchura mínima reglamentaria"
+    ],
+    "correct": 0,
+    "law": "Real Decreto 486/1997 sobre disposiciones mínimas de seguridad y salud en los lugares de trabajo",
+    "article": "Anexo I.A.5 RD 486/1997",
+    "explanation": "El Anexo I del RD 486/1997 fija una anchura mínima de 80 cm para puertas exteriores y de 1 metro para pasillos.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 525,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "De acuerdo con el Anexo IV del Real Decreto 486/1997, ¿qué nivel mínimo de iluminación se exige en las zonas donde se ejecuten tareas con exigencias visuales BAJAS (como archivos de consulta esporádica o salas de calderas)?",
+    "options": [
+      "50 lux",
+      "100 lux",
+      "500 lux",
+      "1.000 lux"
+    ],
+    "correct": 1,
+    "law": "Real Decreto 486/1997 sobre disposiciones mínimas de seguridad y salud en los lugares de trabajo",
+    "article": "Anexo IV RD 486/1997",
+    "explanation": "Escala RD 486/1997: Vías de circulación habituales = 50 lux; Exigencias visuales bajas = 100 lux; Moderadas = 200 lux; Altas (oficinas/pantallas) = 500 lux; Muy altas = 1.000 lux.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 526,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "Según el Real Decreto 485/1997 sobre señalización de seguridad y salud en el trabajo, ¿qué significa una señal en forma de panel con pictograma blanco sobre fondo VERDE (rectangular o cuadrada)?",
+    "options": [
+      "Prohibición o material contra incendios",
+      "Advertencia de peligro eléctrico o tóxico",
+      "Señal de salvamento o auxilio",
+      "Obligación de usar casco"
+    ],
+    "correct": 2,
+    "law": "Real Decreto 485/1997 de Señalización",
+    "article": "Anexo I y III RD 485/1997",
+    "explanation": "Colores de seguridad: Rojo = prohibición / peligro-alarma / lucha contra incendios; Amarillo = advertencia; Azul = obligación; Verde = salvamento o auxilio.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 527,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "Conforme al Real Decreto 485/1997, ¿qué forma geométrica y colores corresponden a una señal de OBLIGACIÓN (ej. uso obligatorio de guantes o protección auditiva)?",
+    "options": [
+      "Triangular amarilla con borde negro",
+      "Cuadrada roja con pictograma blanco",
+      "Redonda blanca con banda transversal roja",
+      "Redonda azul con pictograma blanco"
+    ],
+    "correct": 3,
+    "law": "Real Decreto 485/1997 de Señalización",
+    "article": "Anexo III RD 485/1997",
+    "explanation": "Las señales de obligación son redondas con fondo azul y pictograma blanco (el azul cubre al menos el 50% de la superficie).",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 528,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "Según el Real Decreto 513/2017 (RIPCI), ¿a qué altura máxima respecto al suelo debe quedar la parte superior de los extintores portátiles cuando están fijados en paramentos verticales?",
+    "options": [
+      "Entre 80 cm y 120 cm como máximo",
+      "Entre 2,00 m y 2,50 m",
+      "A ras de suelo obligatoriamente",
+      "A 3 metros de altura para que no los toquen los niños"
+    ],
+    "correct": 0,
+    "law": "Real Decreto 513/2017",
+    "article": "Anexo I RIPCI RD 513/2017",
+    "explanation": "Los extintores deben colocarse de modo que la parte superior quede situada entre 80 cm y 120 cm sobre el suelo, visibles y accesibles (y a máx. 15 m de cualquier punto de evacuación).",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 529,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "En la clasificación de fuegos (norma UNE-EN 2 / RIPCI), un fuego que afecta a papel, madera, cartón o tejidos (combustibles sólidos que dejan brasa) pertenece a la:",
+    "options": [
+      "Clase B",
+      "Clase A",
+      "Clase C",
+      "Clase D"
+    ],
+    "correct": 1,
+    "law": "Real Decreto 513/2017",
+    "article": "Clasificación de Fuegos (UNE-EN 2)",
+    "explanation": "Clase A = sólidos (madera, papel); Clase B = líquidos (gasolina, alcohol); Clase C = gases (butano, gas natural); Clase D = metales; Clase F = aceites y grasas de cocina.",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 530,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "Si se produce un conato de incendio en un cuadro eléctrico o en un servidor informático con tensión, ¿qué agente extintor es el más adecuado porque no conduce la electricidad ni deja residuo conductor?",
+    "options": [
+      "Agua a chorro con manguera BIE",
+      "Espuma física acuosa",
+      "Dióxido de carbono (CO₂)",
+      "Polvo especial clase D para metales exclusivamente"
+    ],
+    "correct": 2,
+    "law": "Real Decreto 513/2017",
+    "article": "Agentes Extintores en Equipos Eléctricos",
+    "explanation": "El CO₂ (nieve carbónica) es un gas inerte no conductor que extingue por sofocación sin estropear componentes electrónicos (precaución: no coger la bocina con la mano desnuda por riesgo de quemadura por frío extremo).",
+    "sourceType": "norma_verificada",
+    "isTrap": true,
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 531,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "Si durante la jornada se queda una persona atrapada dentro del ascensor del edificio oficial, ¿qué actuación debe evitar el personal auxiliar?",
+    "options": [
+      "Mantener comunicación verbal con la persona para tranquilizarla y avisar a la empresa mantenedora del ascensor (o bomberos si hay emergencia médica)",
+      "Registrar la avería para mantenimiento",
+      "Comprobar si funciona el botón de alarma/interfono",
+      "Intentar forzar manualmente las puertas del ascensor entre plantas para sacar a la persona por el hueco sin técnico cualificado"
+    ],
+    "correct": 3,
+    "law": "Ley 31/1995 de Prevención de Riesgos Laborales",
+    "article": "Protocolo ante Avería de Ascensor",
+    "explanation": "Forzar puertas entre plantas es la causa principal de caídas mortales por el hueco del ascensor; solo el mantenedor o bomberos rescatan.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 532,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "En un simulacro o evacuación real por incendio en el edificio, ¿cuál es la regla fundamental respecto a los ascensores y al recorrido de evacuación?",
+    "options": [
+      "NO utilizar nunca los ascensores, evacuar por las escaleras señalizadas sin correr ni retroceder, cerrar las puertas tras de sí sin echar llave y acudir al Punto de Reunión exterior",
+      "Usar el ascensor para bajar más rápido y regresar a recoger el abrigo",
+      "Subir a la última planta y cerrar todas las salidas de emergencia",
+      "Esperar sentado en el despacho hasta que llegue el Jefe de Personal"
+    ],
+    "correct": 0,
+    "law": "Ley 31/1995 de Prevención de Riesgos Laborales",
+    "article": "Plan de Emergencia y Evacuación",
+    "explanation": "En evacuación: no usar ascensores, no retroceder, no correr (caminar rápido y en orden) y concentrarse en el punto de reunión para el recuento.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
+  },
+  {
+    "id": 533,
+    "block": "especifico",
+    "topicId": 10,
+    "topic": "Tema 10: Averías, Incidencias y PRL",
+    "question": "En el registro de incidencias y averías de un edificio administrativo (ej. una loseta suelta en el vestíbulo o un tubo fluorescente parpadeando/fundido en una escalera), ¿qué debe hacer el auxiliar tras comunicar el parte de avería a mantenimiento?",
+    "options": [
+      "No hacer nada más aunque la loseta pueda provocar caídas",
+      "Señalizar o balizar provisionalmente la zona si supone riesgo de tropiezo o caída hasta que se repare",
+      "Arrancar las losetas cercanas para igualar el suelo",
+      "Apagar el resto de luces del edificio"
+    ],
+    "correct": 1,
+    "law": "Ley 31/1995 de Prevención de Riesgos Laborales",
+    "article": "Gestión de Averías y Señalización Provisional",
+    "explanation": "Comunicar la avería por el cauce establecido y señalizar el riesgo inmediato evita accidentes laborales y de visitantes.",
+    "sourceType": "norma_verificada",
+    "examSource": "Batería Inédita Final 17-D"
   }
 ];
-
-export default QUESTION_BANK;
