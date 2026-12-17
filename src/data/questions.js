@@ -8220,10 +8220,10 @@ export const QUESTION_BANK = [
       "Grupo profesional E1",
       "Grupo profesional E2"
     ],
-    "correct": 2,
+    "correct": 3,
     "law": "IV Convenio Único para el personal laboral de la AGE (IV CUAGE)",
     "article": "Art. 8 y Anexo II IV CUAGE",
-    "explanation": "En el IV CUAGE, el grupo profesional E1 agrupa los puestos que requieren titulación de Técnico de Grado Medio, Bachiller o equivalente (como E1 Servicios Administrativos).",
+    "explanation": "Conforme al art. 8 y Anexo II del IV CUAGE, el grupo profesional E2 exige Bachiller, Técnico de FP de Grado Medio o equivalente, mientras que el grupo E1 exige título de ESO o equivalente (como E1 Servicios Administrativos).",
     "sourceType": "norma_verificada",
     "examSource": "Batería Inédita Final 17-D"
   },
@@ -8408,7 +8408,7 @@ export const QUESTION_BANK = [
     "topic": "Tema 4: Políticas de Igualdad y No Discriminación",
     "question": "Según el artículo 7.1 de la Ley Orgánica 3/2007, constituye acoso sexual:",
     "options": [
-      "Rechazar regalos o favores más allá de la cortesía",
+      "Comportamiento verbal o físico de naturaleza sexual que atente contra la dignidad creando un entorno intimidatorio u ofensivo",
       "Cualquier trato menos favorable por razón de edad o nacionalidad",
       "Únicamente las agresiones físicas tipificadas como delito grave en el Código Penal",
       "La diferencia salarial entre dos categorías profesionales distintas"
@@ -8485,7 +8485,7 @@ export const QUESTION_BANK = [
     "topic": "Tema 4: Políticas de Igualdad y No Discriminación",
     "question": "Según el artículo 2.k) del RDL 1/2013, ¿qué se entiende por «accesibilidad universal»?",
     "options": [
-      "Al menos el 2% de la plantilla",
+      "Condición de entornos, productos y servicios para ser comprensibles, utilizables y practicables con seguridad y autonomía",
       "La gratuidad del transporte público para mayores de 65 años",
       "La instalación de ascensores exclusivamente en edificios de más de cinco plantas",
       "La reserva de plazas de aparcamiento en centros comerciales privados únicamente"
@@ -8505,7 +8505,7 @@ export const QUESTION_BANK = [
     "question": "Conforme al artículo 2.1 de la Ley 15/2022, integral para la igualdad de trato y la no discriminación, nadie podrá ser discriminado por razón de:",
     "options": [
       "Únicamente sexo y raza",
-      "Reducción de jornada o reordenación del tiempo",
+      "Nacimiento, origen racial, sexo, religión, edad, discapacidad, orientación sexual, enfermedad, lengua o situación socioeconómica",
       "Exclusivamente afiliación sindical y estado civil",
       "Solo por discapacidad física reconocida superior al 65%"
     ],
