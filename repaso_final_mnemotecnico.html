@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Repaso Final Mnemotécnico · Oposición Defensa E1 (19-D)</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-2: #263349;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --green: #22c55e;
+      --amber: #f59e0b;
+      --red: #ef4444;
+      --purple: #a855f7;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 980px; margin: 0 auto; }
+    header {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 20px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.55rem; color: #fff; }
+    .sub { color: var(--muted); font-size: 0.95rem; margin: 0; }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    button {
+      background: var(--card-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.88rem;
+      transition: transform 0.1s, border-color 0.15s;
+    }
+    button:hover { border-color: var(--accent); transform: translateY(-1px); }
+    button.primary { background: #0284c7; border-color: #38bdf8; color: #fff; }
+    .nav-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    .pill {
+      text-decoration: none;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 600;
+    }
+    .pill:hover { border-color: var(--accent); color: var(--accent); }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    .badge {
+      font-size: 0.72rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .b-red { background: rgba(239,68,68,.18); color: #fca5a5; border: 1px solid rgba(239,68,68,.4); }
+    .b-amber { background: rgba(245,158,11,.18); color: #fcd34d; border: 1px solid rgba(245,158,11,.4); }
+    .b-green { background: rgba(34,197,94,.18); color: #86efac; border: 1px solid rgba(34,197,94,.4); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .mnemo-card {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      cursor: pointer;
+      transition: border-color 0.15s;
+    }
+    .mnemo-card:hover { border-color: var(--accent); }
+    .mnemo-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--amber);
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .mnemo-title {
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+    .mnemo-hook {
+      background: rgba(56, 189, 248, 0.12);
+      border-left: 3px solid var(--accent);
+      padding: 8px 10px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: #bae6fd;
+      margin-bottom: 8px;
+    }
+    .answer-box {
+      font-size: 0.88rem;
+      color: #e2e8f0;
+      border-top: 1px dashed var(--border);
+      padding-top: 8px;
+      margin-top: 8px;
+    }
+    .hidden-ans .answer-box { display: none; }
+    .hidden-ans .tap-hint { display: block; }
+    .tap-hint {
+      display: none;
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-style: italic;
+      margin-top: 6px;
+    }
+    .trap {
+      color: #fca5a5;
+      font-size: 0.82rem;
+      margin-top: 4px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.88rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      text-align: left;
+    }
+    th { background: rgba(15, 23, 42, 0.6); color: var(--accent); }
+    .color-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+    .sig {
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.82rem;
+    }
+    .s-red { background: #dc2626; color: #fff; }
+    .s-yel { background: #eab308; color: #111827; }
+    .s-blu { background: #2563eb; color: #fff; }
+    .s-grn { background: #16a34a; color: #fff; }
+
+    @media print {
+      body { background: #fff; color: #000; padding: 0; }
+      header, section, .mnemo-card { background: #fff !important; color: #000 !important; border-color: #ccc !important; }
+      .toolbar, .nav-pills, .tap-hint { display: none !important; }
+      .hidden-ans .answer-box { display: block !important; }
+      .mnemo-hook { background: #eef6ff !important; color: #0c4a6e !important; }
+      h2, .mnemo-title { color: #0f172a !important; }
+      .trap { color: #991b1b !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🧠 Repaso Final Mnemotécnico · Oposición Defensa E1 (19-D)</h1>
+      <p class="sub">Diseñado a medida sobre tus 26 fallos activos y puntos débiles (T2, T1, T3 y detalles clave del Específico). Lectura de 20 min el viernes 18-D.</p>
+      <div class="toolbar">
+        <button class="primary" onclick="toggleQuizMode()" id="quizBtn">🎯 Activar Modo Autoevaluación (Ocultar respuestas)</button>
+        <button onclick="revealAll()">👁️ Mostrar todas las respuestas</button>
+        <button onclick="window.print()">🖨️ Imprimir / Guardar PDF</button>
+      </div>
+    </header>
+
+    <div class="nav-pills">
+      <a class="pill" href="#t2">🔴 T2: Gobierno y AGE</a>
+      <a class="pill" href="#t1">🟠 T1: Constitución</a>
+      <a class="pill" href="#t34">🟡 T3 y T4: IV CUAGE e Igualdad</a>
+      <a class="pill" href="#esp">🟢 T5–T10: Datos Exactos Específico</a>
+      <a class="pill" href="#tactica">⚡ Regla Táctica 19-D</a>
+    </div>
+
+    <!-- TEMA 2 -->
+    <section id="t2">
+      <h2>Tema 2: El Gobierno y la AGE <span class="badge b-red">Prioridad #1 (56,1%)</span></h2>
+      <div class="grid">
+        <div class="mnemo-card" onclick="toggleCard(this)">
+          <div class="mnemo-tag">Ley 40/2015 · Art. 55.3 y 55.4</div>
+          <div class="mnemo-title">Órganos Superiores vs Directivos y Rangos</div>
+          <div class="mnemo-hook">Regla «MI-SE» + «SG = Sub / SGT = DiGe»</div>
+          <div class="tap-hint">Pulsa para comprobar la regla...</div>
+          <div class="answer-box">
+            <strong>Superiores</strong> solo son <strong>MI</strong>nistros y <strong>SE</strong>cretarios de Estado.<br>
+            Todo lo demás es <strong>Directivo</strong>.<br>
+            • <strong>S</strong>ecretario <strong>G</strong>eneral y <strong>Delegado del Gobierno</strong> = rango <strong>Subsecretario</strong>.<br>
+            • <strong>S</strong>ecretario <strong>G</strong>eneral <strong>T</strong>écnico = rango <strong>Director General</strong>.
+            <div class="trap">⚠️ Trampa: El Secretario de Estado NO es miembro del Gobierno (Art. 1.2 Ley 50/1997: solo Presidente, Vicepresidentes y Ministros).</div>
+          </div>
+        </div>
+
+        <div class="mnemo-card" onclick="toggleCard(this)">
+          <div class="mnemo-tag">Ley 40/2015 · Art. 17.2 y 19.4</div>
+          <div class="mnemo-title">Órganos Colegiados: Quórum y Secretario</div>
+          <div class="mnemo-hook">«P + S + 1/2» y «S de Silencio (sin voto), salvo M de Miembro»</div>
+          <div class="tap-hint">Pulsa para comprobar la regla...</div>
+          <div class="answer-box">
+            • <strong>Quórum válido:</strong> <strong>P</strong>residente + <strong>S</strong>ecretario (o suplentes) + al menos <strong>1/2</strong> de miembros.<br>
+            • <strong>Secretario:</strong> asiste con <strong>voz SIN voto</strong>; si es <strong>M</strong>iembro del órgano, <strong>con voz y voto</strong>.<br>
+            • <strong>Convocatoria electrónica:</strong> mínimo <strong>2 días</strong> antes (Art. 17.3).
+            <div class="trap">⚠️ Trampa: Nunca exige "todos los titulares sin excepción".</div>
+          </div>
+        </div>
+
+        <div class="mnemo-card" onclick="toggleCard(this)">
+          <div class="mnemo-tag">Ley 40/2015 · Art. 9.2 y 12</div>
+          <div class="mnemo-title">¿Qué NO se delega nunca? vs Firma</div>
+          <div class="mnemo-hook">«No delegues NORMAS ni tus propios RECURSOS»</div>
+          <div class="tap-hint">Pulsa para comprobar la regla...</div>
+          <div class="answer-box">
+            Prohibido delegar (Art. 9.2): <strong>disposiciones de carácter general</strong> (normas) y <strong>resolución de recursos</strong> en el mismo órgano que dictó el acto.<br>
+            • <strong>Delegación de firma (Art. 12):</strong> NO altera competencia y NO necesita publicarse en BOE.
+          </div>
+        </div>
+
+        <div class="mnemo-card" onclick="toggleCard(this)">
+          <div class="mnemo-tag">Art. 101.1 CE y Art. 6.1 Ley 50/1997</div>
+          <div class="mnemo-title">Cese del Gobierno y Comisiones Delegadas</div>
+          <div class="mnemo-hook">Cese: «E-C-DiFa» | Comisiones: «RD-CM a propuesta P»</div>
+          <div class="tap-hint">Pulsa para comprobar la regla...</div>
+          <div class="answer-box">
+            • <strong>Cese Gobierno (Art. 101.1 CE):</strong> <strong>E</strong>lecciones generales, pérdida de <strong>C</strong>onfianza, <strong>Di</strong>misión o <strong>Fa</strong>llecimiento del Presidente.<br>
+            • <strong>Comisiones Delegadas y Delegados Gobierno:</strong> <strong>RD del Consejo de Ministros</strong> a propuesta del <strong>Presidente</strong>.<br>
+            • <strong>Subsecretario (Art. 63.1):</strong> representación ordinaria del Ministerio y jefatura superior de todo el personal.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEMA 1 -->
+    <section id="t1">
+      <h2>Tema 1: Constitución Española <span class="badge b-amber">Prioridad #2 (64,5%)</span></h2>
+      <div class="grid">
+        <div class="mnemo-card" onclick="toggleCard(this)">
+          <div class="mnemo-tag">Art. 116 CE · Estados Excepcionales</div>
+          <div class="mnemo-title">Alarma, Excepción y Sitio</div>
+          <div class="mnemo-hook">«A-15-G · E-30-GA · S-Congreso»</div>
+          <div class="tap-hint">Pulsa para comprobar la regla...</div>
+          <div class="answer-box">
+            • <strong>Alarma:</strong> <strong>15 días</strong> · Decreto del <strong>G</strong>obierno (da cuenta al Congreso).<br>
+            • <strong>Excepción:</strong> <strong>30 días</strong> (+30 prórroga) · Decreto del <strong>G</strong>obierno previa <strong>A</strong>utorización del Congreso.<br>
+            • <strong>Sitio:</strong> Mayoría absoluta del <strong>Congreso</strong> a propuesta exclusiva del Gobierno.
+            <div class="trap">⚠️ Art. 169 CE: NO se puede iniciar reforma constitucional en tiempo de <strong>guerra</strong> ni con <strong>Alarma, Excepción o Sitio</strong> vigentes.</div>
+          </div>
+        </div>
+
+        <div class="mnemo-card" onclick="toggleCard(this)">
+          <div class="mnemo-tag">Art. 9.3, 16.1, 13.2 y 81.2 CE</div>
+          <div class="mnemo-title">4 Clásicas que siempre caen</div>
+          <div class="mnemo-hook">«O = Absoluta» · «16 = Orden Público» · «13.2 = 1992»</div>
+          <div class="tap-hint">Pulsa para comprobar la regla...</div>
+          <div class="answer-box">
+            • <strong>Art. 9.3 CE:</strong> NO incluye *"defensa de la competencia"*.<br>
+            • <strong>Art. 16.1 CE (culto/ideología):</strong> única limitación = <strong>orden público protegido por la ley</strong> (NO "derechos de los demás").<br>
+            • <strong>Art. 13.2 CE:</strong> primera reforma (<strong>1992</strong>), sufragio pasivo UE en municipales.<br>
+            • <strong>Art. 81.2 CE (Ley Orgánica):</strong> <strong>mayoría absoluta del Congreso</strong> en votación final sobre el conjunto.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEMA 3 y 4 -->
+    <section id="t34">
+      <h2>Tema 3 y Tema 4: IV CUAGE e Igualdad <span class="badge b-amber">Fijar cifras</span></h2>
+      <div class="grid">
+        <div class="mnemo-card" onclick="toggleCard(this)">
+          <div class="mnemo-tag">IV CUAGE vs TREBEP</div>
+          <div class="mnemo-title">Excedencia, Matrimonio y Prueba</div>
+          <div class="mnemo-hook">«Convenio = 1 año | TREBEP = 5 años»</div>
+          <div class="tap-hint">Pulsa para comprobar la regla...</div>
+          <div class="answer-box">
+            • <strong>Excedencia interés particular (Art. 81 IV CUAGE):</strong> <strong>1 año</strong> continuado (no 5 como el TREBEP de funcionarios) y mínimo 1 año fuera.<br>
+            • <strong>Matrimonio (Art. 75.a):</strong> <strong>15 días naturales</strong>.<br>
+            • <strong>Período de prueba E1/E2 (Art. 32):</strong> <strong>1 mes</strong> (3 meses en M3/M2).<br>
+            • <strong>Libertad expresión (Art. 14.k TREBEP):</strong> limitada por el ordenamiento jurídico (NO ilimitada).
+          </div>
+        </div>
+
+        <div class="mnemo-card" onclick="toggleCard(this)">
+          <div class="mnemo-tag">RDL 1/2013 · LO 3/2007 · Ley 15/2022</div>
+          <div class="mnemo-title">Discapacidad e Igualdad</div>
+          <div class="mnemo-hook">«Ajustes = Sin carga desproporcionada» · «2% vs 7%»</div>
+          <div class="tap-hint">Pulsa para comprobar la regla...</div>
+          <div class="answer-box">
+            • <strong>Ajustes razonables (Art. 2.m RDL 1/2013):</strong> adaptaciones que <strong>no impongan carga desproporcionada</strong>.<br>
+            • <strong>Cuota discapacidad:</strong> <strong>2%</strong> en empresas ≥50 trabajadores (Art. 42) · <strong>7%</strong> en oferta empleo público.<br>
+            • <strong>Ley 15/2022 (Art. 3.1.b):</strong> acceso, promoción, condiciones de trabajo y formación en el empleo público.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESPECÍFICO T5-T10 -->
+    <section id="esp">
+      <h2>Bloque Específico (T5–T10): Datos Exactos <span class="badge b-green">Nivel Plaza (90%)</span></h2>
+      <div class="grid">
+        <div class="mnemo-card" onclick="toggleCard(this)">
+          <div class="mnemo-tag">T5 Accesos · T8 Correos · T9 Secretos</div>
+          <div class="mnemo-title">Horas, Días, Pesos y Secretos</div>
+          <div class="mnemo-hook">«Se Recuerda Con Discreción» (S > R > C > DL)</div>
+          <div class="tap-hint">Pulsa para comprobar la regla...</div>
+          <div class="answer-box">
+            • <strong>T5 Identificación comisaría (Art. 16.2 LO 4/2015):</strong> máx. <strong>6 horas</strong>. Cámaras LOPDGDD: máx. <strong>1 mes</strong>.<br>
+            • <strong>T8 Correos (Ley 43/2010):</strong> no suspender servicio = principio de <strong>Continuidad</strong>. SPU: cartas <strong>2 kg</strong>, paquetes <strong>10 kg</strong>. Notificación: <strong>2 intentos en 3 días</strong> (antes/después de 15h, margen ≥3h), <strong>7 días</strong> en lista (15d certificado).<br>
+            • <strong>T9 Secretos:</strong> <strong>S</strong>ecreto > <strong>R</strong>eservado > <strong>C</strong>onfidencial > <strong>D</strong>ifusión Limitada. Combinaciones cerraduras: <strong>1 vez al año</strong>. Traslado: <strong>doble sobre opaco</strong>.
+          </div>
+        </div>
+
+        <div class="mnemo-card" onclick="toggleCard(this)">
+          <div class="mnemo-tag">T7 Formatos DIN · T6 Cargas</div>
+          <div class="mnemo-title">Medidas DIN, Sobres y Pesos</div>
+          <div class="mnemo-hook">«C4 = A4 entero · 141% sube / 71% baja»</div>
+          <div class="tap-hint">Pulsa para comprobar la regla...</div>
+          <div class="answer-box">
+            • <strong>A0:</strong> 841 × 1189 mm (1 m²) · <strong>A4:</strong> 210 × 297 mm · <strong>1 A3 = 4 A5</strong>.<br>
+            • <strong>Sobres Serie C:</strong> C4 aloja A4 sin doblar; C5 aloja A5 (A4 doblado una vez).<br>
+            • <strong>Zoom:</strong> A4→A3 = <strong>141%</strong> (√2) · A3→A4 = <strong>71%</strong>.<br>
+            • <strong>Cargas (RD 487/1997):</strong> <strong>25 kg</strong> general (15 kg mujeres/jóvenes, 40 kg entrenados).
+          </div>
+        </div>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>T10 PRL · Magnitud (RD 486/1997 y RIPCI)</th>
+            <th>Cifra Exacta</th>
+            <th>Truco Mnemotécnico</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Iluminación</strong> (Anexo IV RD 486/1997)</td>
+            <td>Pasillos <strong>50 lux</strong> · Bajas <strong>100</strong> · Mod <strong>200</strong> · Oficinas/Pantallas <strong>500</strong> · Muy altas <strong>1.000</strong></td>
+            <td>Escala x2 casi exacta: <em>50 - 100 - 200 - 500 - 1000</em></td>
+          </tr>
+          <tr>
+            <td><strong>Temperatura y Humedad</strong> (Anexo III)</td>
+            <td>Sedentarios (oficina): <strong>17–27 °C</strong> · Ligeros: <strong>14–25 °C</strong> · Humedad: <strong>30–70%</strong> (estática 50–70%)</td>
+            <td>Oficina sentada: acaba en 7 (<em>17 a 27</em>)</td>
+          </tr>
+          <tr>
+            <td><strong>Dimensiones y Extintores</strong></td>
+            <td>Puertas ext. <strong>80 cm</strong> · Pasillos <strong>1 m</strong> · Parte sup. extintor: <strong>80–120 cm</strong> (máx. 15 m recorrido)</td>
+            <td>Puerta 80 = Altura mínima extintor 80</td>
+          </tr>
+          <tr>
+            <td><strong>Fuegos (UNE-EN 2)</strong></td>
+            <td><strong>A</strong> sólidos · <strong>B</strong> líquidos · <strong>C</strong> gases · <strong>D</strong> metales · <strong>F</strong> aceites cocina · Eléctrico = <strong>CO₂</strong></td>
+            <td><strong>A</strong>rde papel · <strong>B</strong>encina · <strong>C</strong>ombustible gas · <strong>D</strong>uro metal · <strong>F</strong>ritura</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="color-row">
+        <span class="sig s-red">ROJO = Prohibición / Fuego</span>
+        <span class="sig s-yel">AMARILLO (Triángulo) = Advertencia</span>
+        <span class="sig s-blu">AZUL (Círculo) = Obligación</span>
+        <span class="sig s-grn">VERDE = Salvamento / Salida</span>
+      </div>
+    </section>
+
+    <!-- TÁCTICA -->
+    <section id="tactica">
+      <h2>⚡ Regla Táctica para el Sábado 19-D (10:00 h · AGA San Javier)</h2>
+      <p style="margin:0; font-size:0.93rem;">
+        • <strong>Llegada:</strong> 09:00 h (llamamiento 09:15 h). Lleva DNI/NIE original y 2 bolígrafos azul o negro.<br>
+        • <strong>Dudas 50/50:</strong> <strong>RESPONDE</strong> (tu tasa empírica es del 71–80%, te da muchos puntos netos).<br>
+        • <strong>Riesgo &lt;50% (sin descartar 2):</strong> <strong>DEJA EN BLANCO</strong> (objetivo óptimo: 4–6 blancos, tope 8).<br>
+        • <strong>Revisión final:</strong> te sobrarán ~20 minutos; NO cambies una respuesta marcada como segura salvo error de lectura evidente.
+      </p>
+    </section>
+  </div>
+
+  <script>
+    let quizMode = false;
+    function toggleCard(card) {
+      card.classList.toggle('hidden-ans');
+    }
+    function toggleQuizMode() {
+      quizMode = !quizMode;
+      const cards = document.querySelectorAll('.mnemo-card');
+      cards.forEach(c => c.classList.toggle('hidden-ans', quizMode));
+      document.getElementById('quizBtn').textContent = quizMode
+        ? '📖 Salir de Autoevaluación (Ver todo)'
+        : '🎯 Activar Modo Autoevaluación (Ocultar respuestas)';
+    }
+    function revealAll() {
+      quizMode = false;
+      document.querySelectorAll('.mnemo-card').forEach(c => c.classList.remove('hidden-ans'));
+      document.getElementById('quizBtn').textContent = '🎯 Activar Modo Autoevaluación (Ocultar respuestas)';
+    }
+  </script>
+</body>
+</html>
